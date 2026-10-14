@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Architecte de solution"
+description = "Analyse l'architecture avant le code ; lire codex/agents/architecte-solution.md."

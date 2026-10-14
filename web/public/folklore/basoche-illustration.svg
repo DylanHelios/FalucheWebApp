@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">La Basoche, le droit et le théâtre</title>
+  <desc id="desc">Gravure stylisée associant une balance de justice et un masque de théâtre.</desc>
+  <rect width="720" height="480" fill="#f4ecd8"/>
+  <path d="M34 34h652v412H34z" fill="none" stroke="#c5a059" stroke-width="2"/>
+  <path d="M54 54h612v372H54z" fill="none" stroke="#d4c5a9" stroke-width="1"/>
+  <circle cx="360" cy="233" r="176" fill="none" stroke="#d4c5a9" stroke-width="1"/>
+  <path d="M190 348q170 62 340 0" fill="none" stroke="#800020" stroke-width="3"/>
+  <path d="M360 104v236m-116 0h232m-190-173h148" fill="none" stroke="#2c2c2c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="360" cy="156" r="13" fill="#800020"/>
+  <path d="M286 169l-37 91m37-91l37 91m111-91l-37 91m37-91l37 91" fill="none" stroke="#2c2c2c" stroke-width="2"/>
+  <path d="M216 260q33 63 67 0zm181 0q36 63 73 0z" fill="#c5a059" stroke="#800020" stroke-width="3"/>
+  <path d="M323 203q38 21 74 0v65q-5 41-37 60-32-19-37-60z" fill="#fbf8f1" stroke="#800020" stroke-width="3"/>
+  <path d="M335 237q10-7 19 0m12 0q10-7 19 0m-43 38q18 16 36 0" fill="none" stroke="#800020" stroke-width="3" stroke-linecap="round"/>
+  <path d="M166 93h388M166 387h388" stroke="#c5a059" stroke-width="1"/>
+  <circle cx="360" cy="93" r="4" fill="#800020"/><circle cx="360" cy="387" r="4" fill="#800020"/>
+</svg>

@@ -1,0 +1,8 @@
+name = "orchestrateur"
+description = "Coordonne les demandes qui traversent plusieurs couches du projet."
+model = "gpt-6-astra"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Lire codex/agents/orchestrateur.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills du projet pertinents et rapporter les vérifications réellement effectuées.
+"""

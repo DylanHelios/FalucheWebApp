@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Relecteur"
+description = "Relit un diff et signale les régressions ; lire codex/agents/relecteur.md."

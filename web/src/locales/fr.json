@@ -2,6 +2,7 @@
   "sidebar": {
     "title": "La Faluche",
     "discover": "Découvrir",
+    "more": "À explorer aussi",
     "history": {
       "label": "Histoire de la faluche",
       "origins": "Origines",
@@ -76,5 +77,1613 @@
     "unknown": "Une erreur inconnue est survenue",
     "occurred": "Une erreur est survenue",
     "retry": "Réessayer"
+  },
+  "nav": {
+    "home": "Accueil",
+    "history": "Histoire",
+    "actors": "Acteurs de la faluche",
+    "origins": "Origines",
+    "evolution": "Évolution",
+    "traditions": "Traditions",
+    "bacchus": "Bacchus",
+    "gambrinus": "Gambrinus",
+    "insignes": "Insignes",
+    "emblemes": "Emblèmes",
+    "quiz": "Quiz",
+    "quizEmblemes": "Quiz des emblèmes",
+    "quizInsignes": "Quiz des insignes",
+    "dijon": "Dijon",
+    "localParticularities": "Particularités des villes",
+    "dijonParticularities": "Particularités de Dijon",
+    "dijonQuiz": "Quiz Dijon",
+    "couleurs": "Couleurs de filière",
+    "sciences": "Sciences",
+    "lettres": "Lettres",
+    "commerce": "Commerce",
+    "technique": "Technique",
+    "potager": "Potager",
+    "potagerHistory": "Histoire du potager",
+    "potagerInsignes": "Insignes du potager",
+    "ordres": "Les ordres",
+    "tocards": "Ordre des Tocards",
+    "geraldines": "Ordre des Géraldines",
+    "lucioles": "Ordre des Lucioles",
+    "faluches": "Types de faluches",
+    "lilloise": "Faluche lilloise",
+    "montpellieraines": "Faluche montpelliéraine",
+    "perpignanaise": "Faluche perpignanaise",
+    "tourangelle": "Faluche tourangelle",
+    "marseillaise": "Faluche marseillaise",
+    "alsacienne": "Faluche alsacienne",
+    "rubans": "Rubans",
+    "heraldique": "Héraldique",
+    "folklore": "Autres folklores",
+    "bitard": "Ordre du Vénéré Bitard",
+    "basochards": "Basochards",
+    "gadzarts": "Gadzarts",
+    "blouse": "Blouse troyenne",
+    "germany": "Allemagne",
+    "italy": "Italie",
+    "belgium": "Belgique",
+    "spainPortugal": "Espagne et Portugal",
+    "poland": "Pologne",
+    "rabelais": "Rabelais"
+  },
+  "actors": {
+    "eyebrow": "La communauté et ses rôles",
+    "intro": "Qui rejoint les faluchards, qui accompagne un baptême, qui veille aux traditions ? Sept figures pour comprendre les personnes autour de la Faluche, les croix et la reconnaissance honoris causa.",
+    "indexLabel": "Accéder à un rôle",
+    "readingNote": "Les premières étapes aident à se repérer : chacun peut rester sympathisant. Les fonctions de PM, GC et GM répondent à des choix distincts. Honoris causa est une reconnaissance à part, pas une étape du baptême.",
+    "readRole": "Découvrir ce rôle",
+    "backToIndex": "Tous les acteurs",
+    "detailIndexLabel": "Sur cette page",
+    "relatedLabel": "Découvrir aussi",
+    "roles": {
+      "sympathisant": {
+        "group": "Autour de la communauté",
+        "title": "Sympathisant",
+        "lead": "Découvrir la Faluche, rencontrer ses membres et passer de bons moments avec eux.",
+        "pageLead": "Le sympathisant prend part à la vie falucharde pour rencontrer ses membres, découvrir leurs traditions et passer de bons moments.",
+        "sections": {
+          "meaning": {
+            "title": "Une place dans la communauté",
+            "text": "Une personne étudiante ou non peut apprécier la compagnie des faluchards et participer à leurs événements sans porter la faluche. Elle peut ainsi prendre part à la vie du groupe sans être engagée dans la préparation d’un baptême."
+          },
+          "moments": {
+            "title": "Découvrir à son rythme",
+            "text": "Discussions, rencontres, soirées et événements permettent de découvrir les personnes et le folklore. Aucun programme d’apprentissage, signe distinctif ou rôle dans les baptêmes n’est précisé pour le sympathisant."
+          },
+          "transition": {
+            "title": "S’il souhaite aller plus loin",
+            "text": "Un sympathisant devient impétrant en demandant à un faluchard de devenir son parrain. Il commence alors à apprendre les traditions et à préparer son baptême. À Dijon, l’impétrant a au moins un parrain ou une marraine ; avoir été sympathisant auparavant n’est pas une étape obligatoire."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossaire, p. 8–9 (édition non établie). Code national de la Faluche, 137e anniversaire (2025) : terme non précisé.",
+        "scope": "La formulation du passage vers l’impétrance décrit le parcours demandé ici ; elle n’est pas une citation du glossaire de Dijon."
+      },
+      "impetrant": {
+        "group": "En préparation",
+        "title": "Impétrant",
+        "lead": "Apprendre les traditions et préparer un baptême pour obtenir sa faluche.",
+        "pageLead": "L’impétrant veut rejoindre la communauté falucharde et prépare son baptême avec l’aide d’un parrain ou d’une marraine.",
+        "sections": {
+          "meaning": {
+            "title": "Entrer dans la préparation",
+            "text": "L’impétrant est un étudiant engagé dans l’apprentissage des traditions de la Faluche. À Dijon, il dispose au minimum d’un parrain ou d’une marraine. Demander ce parrainage marque, dans ce parcours, le passage de la simple découverte à la préparation du baptême."
+          },
+          "learning": {
+            "title": "Ce qu’il apprend",
+            "text": "Son PM lui transmet le code, les traditions et les chansons. Il découvre aussi comment la faluche raconte un cursus et une vie étudiante. Les détails historiques des croix aident à comprendre le folklore, mais ne sont pas à connaître par cœur pour le baptême."
+          },
+          "support": {
+            "title": "Une préparation adaptée",
+            "text": "Le PM apprend à connaître sa personnalité et ses limites, l’aide à pratiquer ses chansons et vérifie avec lui qu’il se sent prêt. Le GC peut faire le lien entre les impétrants et le GM. La préparation et les éventuels jeux ne constituent pas une liste d’épreuves nationale uniforme."
+          },
+          "baptism": {
+            "title": "Le baptême et la suite",
+            "text": "Après la déclaration des impétrants, le GM organise leur baptême dans un délai raisonnable de quatre à six mois maximum. Le GM ou son représentant légitime baptise la faluche sous le regard des anciens, puis le serment est récité à la fin. Une fois sa faluche baptisée et portée, l’étudiant est faluchard."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossaire, p. 8 (édition non établie) ; Code national de la Faluche, 137e anniversaire (2025), article XIV, introduction des annexes, annexes 2 (version 2021, p. 2) et 3 (p. 5–6).",
+        "scope": "Le minimum d’un PM vient du glossaire de Dijon ; les responsabilités du PM et du GM viennent des annexes nationales."
+      },
+      "faluchard": {
+        "group": "Après le baptême",
+        "title": "Faluchard",
+        "lead": "Porter sa faluche après le baptême et faire vivre son histoire étudiante.",
+        "pageLead": "Le faluchard porte une faluche baptisée, mémoire visible de son parcours et signe d’appartenance à la communauté.",
+        "sections": {
+          "meaning": {
+            "title": "Après le baptême",
+            "text": "Le faluchard est un étudiant qui porte sa faluche depuis son baptême. Une personne portant une faluche non baptisée est appelée « faluché » à Dijon. Le GM ou son représentant légitime baptise la coiffe sous le regard des anciens."
+          },
+          "faluche": {
+            "title": "Porter une histoire lisible",
+            "text": "La coiffe porte les marques de la vie de l’étudiant, de son cursus et des faits qu’il choisit de raconter selon les règles de la Faluche. Son histoire est rattachée au voyage étudiant à Bologne en 1888 et à son officialisation parisienne le 20 décembre de la même année. Elle se porte lors des manifestations étudiantes, cérémonies, repas, soirées et sorties. Indépendante des appartenances politiques, religieuses et syndicales, elle doit rester représentative de son porteur ; un insigne qui ne l’est pas peut être retiré à la demande du GM."
+          },
+          "conduct": {
+            "title": "Représenter la communauté",
+            "text": "Le faluchard représente la communauté, ses traditions et son histoire. Il respecte les autres ; des actes portant atteinte à une personne ou à la communauté peuvent être examinés par les PM, les croix ou les anciens. La participation aux baptêmes suit aussi les usages locaux."
+          },
+          "transmission": {
+            "title": "Transmettre à son tour",
+            "text": "Tout faluchard peut devenir parrain ou marraine s’il accepte les responsabilités de ce rôle. Il peut transmettre ce qu’il a appris, accueillir de nouveaux venus et participer à la vie de sa communauté. Les fonctions de GC et de GM répondent à une sélection ou à une élection distincte ; elles ne découlent pas automatiquement du baptême."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossaire, p. 8 (édition non établie) ; Code national de la Faluche, 137e anniversaire (2025), articles I–IV, XIII–XV et XVII, annexe 3 p. 5–6.",
+        "scope": "La définition du mot vient du glossaire local ; le port, la coiffe et les responsabilités sont détaillés par les articles nationaux."
+      },
+      "pm": {
+        "group": "Transmission",
+        "title": "Parrain ou marraine (PM)",
+        "lead": "Un faluchard qui accompagne son filleul ou sa filleule.",
+        "pageLead": "Le parrain ou la marraine accompagne une personne avant, pendant et après son baptême ; ce lien repose sur la confiance et la transmission.",
+        "sections": {
+          "commitment": {
+            "title": "Accepter la responsabilité",
+            "text": "Tout faluchard peut être PM. Ce rôle demande une vraie disponibilité : avoir beaucoup de filleuls n’est pas un concours.",
+            "points": {
+              "1": "Accepter seulement si l’on peut réellement accompagner la personne.",
+              "2": "Construire un lien de confiance : connaître ce qu’elle attend de la Faluche et ce qui compte pour elle."
+            }
+          },
+          "before": {
+            "title": "Préparer ensemble",
+            "text": "Le parrainage commence avant le baptême et se construit avec la personne accompagnée.",
+            "points": {
+              "1": "Transmettre le code et les traditions que l’on connaît soi-même.",
+              "2": "Connaître sa personnalité et ses limites pour adapter sa préparation et les gages éventuels.",
+              "3": "Vérifier quelques jours avant le baptême qu’elle connaît son code et ses chansons et qu’elle se sent prête."
+            }
+          },
+          "songs": {
+            "title": "Apprendre les chansons",
+            "text": "Le PM ne demande pas à son filleul ce qu’il ne saurait lui-même faire.",
+            "points": {
+              "1": "Connaître les chansons pour pouvoir aider en cas d’oubli ; garder les paroles à portée de main si utile.",
+              "2": "Encourager la découverte d’autres chansons de la tradition falucharde."
+            }
+          },
+          "during": {
+            "title": "Être présent au baptême",
+            "text": "Le PM accompagne son filleul pendant la cérémonie, tandis que le GM ou son représentant légitime officie.",
+            "points": {
+              "1": "Le soutenir et veiller à son bien-être, notamment s’il a froid ou porte des vêtements mouillés.",
+              "2": "Rester assez sobre pour l’aider et respecter ses limites.",
+              "3": "Éviter que le baptême devienne un concours de consommation ; le PM peut boire à la place de son filleul pour lui éviter de consommer davantage."
+            }
+          },
+          "after": {
+            "title": "Veiller à la fin de la cérémonie",
+            "text": "L’accompagnement continue pendant que le nouveau faluchard profite de la fin de son baptême.",
+            "points": {
+              "1": "L’aider à choisir un surnom qui lui correspond et qu’il apprécie.",
+              "2": "Conserver la bouteille et le bouchon du baptême destinés à la faluche.",
+              "3": "S’assurer que la faluche a bien été baptisée et accompagner le retour du filleul."
+            }
+          },
+          "sewing": {
+            "title": "Aider à coudre la faluche",
+            "text": "Le PM montre comment coudre une faluche solide et lisible, et peut réunir d’autres faluchards pour l’aider.",
+            "points": {
+              "1": "Vérifier que la couture et les insignes suivent les règles de la Faluche.",
+              "2": "Donner l’exemple et rester attentif aux ajouts faits au fil du temps."
+            }
+          },
+          "lasting": {
+            "title": "Garder le lien",
+            "text": "Le rôle ne s’arrête pas au baptême : il accompagne aussi la découverte de la vie falucharde.",
+            "points": {
+              "1": "Informer son filleul des événements, l’y accompagner quand c’est possible et le présenter à d’autres faluchards.",
+              "2": "Lui signaler avec mesure d’éventuels écarts et le conseiller sans se poser en donneur de leçons.",
+              "3": "Rester disponible, y compris lorsqu’il fera ses premiers pas comme PM à son tour."
+            }
+          }
+        },
+        "source": "Code national de la Faluche, 137e anniversaire (2025), annexe 3 « Le rôle des Parrains Marraines », p. 5–6, signée Gala (Paris) ; article XIV. Code Sciences Dijon, glossaire, p. 9 (édition non établie).",
+        "scope": "L’annexe 3 propose dix repères pour accompagner un filleul ; elle ne date pas l’apparition historique du parrainage."
+      },
+      "gc": {
+        "group": "Les croix",
+        "title": "Grand Chambellan (GC)",
+        "lead": "Le faluchard qui assiste le Grand Maître.",
+        "pageLead": "Le Grand Chambellan seconde le GM, relaie les impétrants et contribue à l’accueil, aux baptêmes et à la transmission.",
+        "sections": {
+          "history": {
+            "title": "Les étapes de son histoire",
+            "text": "La croix et la fonction de GC se sont installées par étapes. La date de leur toute première pratique reste non précisée.",
+            "points": {
+              "1": "1986 : une chronologie de transmission situe l’apparition des croix de GM et de GC pendant l’harmonisation des règles faluchardes.",
+              "2": "1997, Montpellier : le GC est officialisé lors du 109e anniversaire de la Faluche.",
+              "3": "2009, Strasbourg : la fonction de GC est inscrite dans les règles nationales lors du 121e anniversaire. Apparition de la croix, reconnaissance de la fonction et inscription dans les règles sont trois repères différents."
+            }
+          },
+          "purpose": {
+            "title": "Pourquoi ce rôle existe-t-il ?",
+            "text": "Le GC seconde le GM dans l’organisation des baptêmes, la transmission et la vie de la communauté. Il peut le remplacer en son absence, faire le lien avec les impétrants et accueillir les nouveaux venus. La raison historique précise de la création du titre reste non précisée."
+          },
+          "appointment": {
+            "title": "Comment devient-on GC ?",
+            "text": "Le GM en exercice choisit le GC qui l’assistera et pourra le remplacer.",
+            "points": {
+              "1": "Être faluchard et pouvoir montrer des qualités proches de celles attendues du GM, puisqu’il peut le remplacer.",
+              "2": "Ne pas être honoris causa, étudiant par correspondance ni faluchard ayant reçu un blâme : ce sont les mêmes exclusions que pour le GM.",
+              "3": "Le statut d’ancien est conseillé avant de prendre la fonction, mais son absence n’interdit pas le choix. Des usages locaux peuvent préciser la nomination."
+            }
+          },
+          "missions": {
+            "title": "Huit missions concrètes",
+            "text": "Au quotidien, le GC apporte son aide au GM et aux membres de la communauté.",
+            "points": {
+              "1": "Aider à organiser et officier les baptêmes.",
+              "2": "Décerner certains insignes selon leurs règles et avec l’accord du GM.",
+              "3": "Faire le lien entre le GM et les impétrants.",
+              "4": "Montrer l’exemple dans la communauté.",
+              "5": "Répondre aux questions sur la Faluche.",
+              "6": "Représenter sa filière et sa ville lorsqu’il voyage.",
+              "7": "Accueillir les nouveaux venus.",
+              "8": "Conseiller le GM et lui proposer des idées."
+            }
+          },
+          "cross": {
+            "title": "Reconnaître la croix du GC",
+            "text": "Sa croix au mérite est non émaillée, sur un ruban aux couleur et matière de la discipline ou de la ville du mandat. Elle reprend le modèle d’une croix au mérite scolaire. Pendant sa fonction, elle pend à gauche de la faluche ; elle se distingue ainsi de la croix blanche émaillée du GM."
+          },
+          "mandate": {
+            "title": "À la fin de sa fonction",
+            "text": "Le GC transmet sa croix au suivant et garde à droite un ruban de rappel orné d’une lune. Sa croix peut lui être retirée s’il manque à ses devoirs, par le GM ou à la demande de la communauté."
+          }
+        },
+        "source": "Code national de la Faluche, 137e anniversaire (2025), article XIII et annexe 2 « Les rôles du GM et du GC », version 2021, p. 4, Archivistes de la Faluche ; Transmission Falucharde, Psykola, p. 20 (date de publication non établie).",
+        "scope": "Le livret date les croix de 1986 ; l’annexe nationale distingue l’officialisation du GC en 1997 et son ajout au code en 2009. Sa première pratique exacte est non précisée, et les usages locaux peuvent différer.",
+        "crossAlt": "Croix au mérite non émaillée de Grand Chambellan.",
+        "crossCaption": "La croix non émaillée portée par le GC pendant son mandat."
+      },
+      "gm": {
+        "group": "Les croix",
+        "title": "Grand Maître (GM)",
+        "lead": "Le faluchard élu pour veiller aux traditions et aux baptêmes.",
+        "pageLead": "Élu par sa communauté, le Grand Maître veille aux traditions, organise les baptêmes et porte la voix des faluchards auprès des autres croix.",
+        "sections": {
+          "history": {
+            "title": "Des anciens au Grand Maître",
+            "text": "La faluche existait bien avant l’organisation actuelle des croix. En 1986, des faluchards ont engagé à Reims une réunification autour de règles communes ; cela ne fixe pas la date de création de la fonction de GM.",
+            "points": {
+              "1": "Avant cette harmonisation, les baptêmes se déroulaient sous le regard des anciens et d’une assemblée de faluchards de la ville.",
+              "2": "1986 : les croix de GM et de GC apparaissent dans une chronologie de transmission. Aujourd’hui, la fonction de GM est prévue dans chaque faculté, école ou ville.",
+              "3": "La croix blanche du GM reprend le modèle de la croix au mérite scolaire. La première date d’apparition de la fonction reste non précisée."
+            }
+          },
+          "purpose": {
+            "title": "À quoi sert le GM ?",
+            "text": "Élu par les faluchards de sa communauté, le GM veille à l’application des règles et à la transmission des traditions. Il organise les baptêmes, prépare sa succession et relie sa communauté aux décisions prises entre croix."
+          },
+          "election": {
+            "title": "Comment devient-on GM ?",
+            "text": "Les faluchards de la faculté, de l’école ou de la ville élisent un GM au vu de ses mérites.",
+            "points": {
+              "1": "Après une profession de foi, la communauté vote. Le GM précédent peut recommander un faluchard, mais ne peut pas nommer directement son successeur.",
+              "2": "Le mandat dure un ou deux ans au maximum afin de permettre le renouvellement ; le GM en fonction organise l’élection suivante.",
+              "3": "Les honoris causa, étudiants par correspondance et faluchards ayant reçu un blâme ne peuvent pas se présenter. Une candidature avant de devenir ancien est déconseillée, mais pas interdite."
+            }
+          },
+          "baptisms": {
+            "title": "Organiser et officier les baptêmes",
+            "text": "Le GM veille à la tenue des baptêmes de sa communauté et à la transmission du serment.",
+            "points": {
+              "1": "Organiser le baptême dans un délai raisonnable de quatre à six mois maximum après la déclaration des impétrants.",
+              "2": "Il officie, ou se fait remplacer par un GC ou trois anciens désignés s’il ne le peut pas.",
+              "3": "La faluche est baptisée par le GM ou son représentant légitime sous le regard des anciens ; le serment est récité à la fin."
+            }
+          },
+          "traditions": {
+            "title": "Garder les traditions lisibles",
+            "text": "Le GM connaît le code et les décisions nationales, les transmet sans déformer ce avec quoi il est personnellement en désaccord, et veille à leur application.",
+            "points": {
+              "1": "Il recherche l’impartialité, l’exemplarité et, quand le bien-être du groupe l’exige, la sobriété.",
+              "2": "Il modère la multiplication des insignes et particularités pour que la faluche reste lisible entre villes et générations.",
+              "3": "S’il ignore une réponse, il consulte les groupes de travail ou oriente vers les espaces publics du forum des croix."
+            }
+          },
+          "national": {
+            "title": "Faire le lien avec le national",
+            "text": "Le GM représente sa communauté dans les échanges entre croix.",
+            "points": {
+              "1": "Il s’inscrit au forum des croix, transmet les décisions nationales à sa communauté et informe les autres communautés de ce qui la concerne.",
+              "2": "Avant la réunion des croix, il communique l’ordre du jour aux anciens et recueille les choix de sa communauté pour les porter à la réunion.",
+              "3": "Seul le GM actif y siège normalement ; un ancien GM ou son GC peut le remplacer en cas d’empêchement."
+            }
+          },
+          "decisions": {
+            "title": "Décernements et limites",
+            "text": "Le GM veille à l’image de la Faluche. Ses décisions sur les insignes et les sanctions suivent des règles et des limites précises.",
+            "points": {
+              "1": "Il décerne les insignes selon leurs modalités ; avec l’accord d’anciens ou d’autres GM, il peut faire retirer un attribut contraire aux valeurs de la Faluche.",
+              "2": "Un blâme ou un retrait du droit de port nécessite des preuves et un jugement. Le GM n’est ni juge ni avocat et ne saisit pas matériellement la coiffe.",
+              "3": "Ses décisions concernant sa communauté sont annoncées sur le forum des croix. La « lime pour insulte au GM » n’est pas un insigne national."
+            }
+          },
+          "cross": {
+            "title": "Reconnaître la croix du GM",
+            "text": "Sa croix au mérite est émaillée de blanc et portée sur un ruban aux couleur et matière de la discipline ou de la ville du mandat. Son modèle vient de la croix au mérite scolaire. Pendant sa fonction, elle pend à gauche de la faluche."
+          },
+          "mandate": {
+            "title": "Après le mandat",
+            "text": "Le GM transmet la croix à son successeur puis ne garde à droite qu’un ruban de rappel orné d’un soleil.",
+            "points": {
+              "1": "La fonction n’est pas acquise définitivement : un manquement grave peut mener, après discussions, à une destitution votée par la filière.",
+              "2": "En cas de difficulté, la communauté peut saisir le Très Grand Conseil par le forum des croix."
+            }
+          }
+        },
+        "source": "Code national de la Faluche, 137e anniversaire (2025), préambule, articles III, XIII et XIV, annexe 2 « Les rôles du GM et du GC », version 2021, p. 2–4, Archivistes de la Faluche ; Transmission Falucharde, Psykola, p. 20 (date de publication non établie).",
+        "scope": "Le livret situe l’apparition des croix en 1986 ; ni ce récit ni l’annexe 2 ne fixent une première date certaine pour la fonction de GM. Les pratiques locales peuvent différer.",
+        "crossAlt": "Croix au mérite blanche émaillée de Grand Maître.",
+        "crossCaption": "La croix blanche émaillée portée par le GM pendant son mandat."
+      },
+      "honoris-causa": {
+        "group": "Reconnaissance à part",
+        "title": "Honoris causa",
+        "lead": "Une faluche d’honneur offerte pour remercier une personne proche de la communauté.",
+        "pageLead": "L’honoris causa reconnaît l’aide apportée à une communauté falucharde. Sa place dépend des usages locaux : ce n’est pas une étape entre impétrant et faluchard.",
+        "sections": {
+          "meaning": {
+            "title": "Une reconnaissance honorifique",
+            "text": "Le nom désigne à la fois une faluche d’honneur et la personne qui la reçoit. Il s’adresse généralement à quelqu’un qui n’a jamais fait d’études supérieures, mais qui a beaucoup aidé des faluchards. Une personne ayant étudié peut porter une faluche liée à son propre parcours, même longtemps après ses études."
+          },
+          "history": {
+            "title": "Comment cette pratique a évolué",
+            "text": "L’expression apparaît dans la Faluche au milieu des années 1990 pour remercier des personnes extérieures aux études supérieures. Les villes ont ensuite discuté de sa place sans établir de statut unique pour toutes les communautés.",
+            "points": {
+              "1": "Au 118e anniversaire, la possibilité d’offrir une faluche d’honneur à une personne non étudiante suscite un débat ; la décision reste aux villes.",
+              "2": "Les discussions reprennent aux 119e, 120e et 122e anniversaires sans créer de statut commun.",
+              "3": "Au 125e anniversaire, une limite est retenue : une personne honoris causa ne peut avoir ni parrain ou marraine, ni fillot ou fillote."
+            }
+          },
+          "recognition": {
+            "title": "À qui et comment l’offrir ?",
+            "text": "La faluche honoris causa remercie une aide réelle apportée à l’intérêt commun. Elle ne se demande pas pour soi-même et ne répond pas à une liste de critères identique dans toutes les villes.",
+            "points": {
+              "1": "L’aide peut prendre des formes diverses : lieu prêté pour un événement, matériel, don, temps consacré à l’organisation, accueil ou trajets assurés pour des faluchards.",
+              "2": "La communauté apprécie l’engagement de la personne dans son contexte local ; la faluche d’honneur n’est pas une consolation pour ne pas avoir eu de faluche étudiante.",
+              "3": "La volonté de l’offrir doit être collective, plutôt que celle de quelques faluchards seulement."
+            }
+          },
+          "ceremony": {
+            "title": "Remise et baptême éventuel",
+            "text": "La remise remercie la personne pour ce qu’elle a fait. Elle ne demande normalement ni période d’impétrance ni épreuves de baptême.",
+            "points": {
+              "1": "Connaître les traditions est souhaitable, sans préparation ni apprentissage du code imposés comme pour un impétrant.",
+              "2": "Très exceptionnellement, une communauté peut choisir de baptiser la coiffe : le serment est récité lors d’une petite cérémonie.",
+              "3": "Après ce baptême exceptionnel, la personne devient falucharde ; elle ne peut toujours pas avoir de parrain, marraine ou fillot."
+            }
+          },
+          "place": {
+            "title": "Quelle place dans la communauté ?",
+            "text": "Une faluche d’honneur habituellement non baptisée ne donne pas à son porteur le même rôle qu’à un faluchard. La façon d’accueillir cette personne dans les événements varie selon les villes.",
+            "points": {
+              "1": "Elle n’entre pas dans une relation de parrainage ou de filiation falucharde.",
+              "2": "Elle ne participe pas aux décisions de la ville, notamment aux élections du GM ou d’autres représentants.",
+              "3": "Le titre honoris causa ne permet pas de devenir GC ou GM ; ces fonctions ont leurs propres conditions d’accès."
+            }
+          },
+          "faluche": {
+            "title": "Une coiffe qui varie selon les villes",
+            "text": "La faluche honoris causa n’a pas une seule apparence nationale. Sa couleur, sa couture et ses rubans témoignent des usages de la communauté qui l’offre.",
+            "points": {
+              "1": "On rencontre des velours amarante, bordeaux, orange, blancs ou noirs, souvent avec un circulaire blanc portant la mention honorifique brodée en or.",
+              "2": "Les écussons et rubans varient selon les villes. Une coiffe non baptisée se distingue généralement par l’absence de bouchon à l’arrière.",
+              "3": "À Dijon, elle est décrite avec des passants et un circulaire en satin blanc brodé d’or ; seul un faluchard peut y ajouter une couture, un insigne ou un pin’s."
+            }
+          }
+        },
+        "source": "Code national de la Faluche, 137e anniversaire (2025), annexe 5 « Les Honoris Causa », p. 12–14 ; Code de la faluche Sciences Dijon, glossaire, p. 8 (édition non établie).",
+        "scope": "L’annexe 5 décrit des pratiques répandues mais précise que le statut et ses formes sont laissés aux communautés locales. La présentation de Dijon est un exemple local."
+      }
+    },
+    "afterwordEyebrow": "Pour continuer",
+    "afterwordTitle": "Lire les rôles dans leur contexte",
+    "afterwordText": "La découverte peut mener à une préparation, puis au baptême et à la vie falucharde. Certains faluchards transmettent ensuite comme PM ou exercent une fonction de croix. Honoris causa remercie, par une autre voie, une personne proche de la communauté.",
+    "traditionsLink": "Explorer les traditions",
+    "insignesLink": "Voir les insignes décernés"
+  },
+  "categories": {
+    "autodecerne": "Autodécernés",
+    "circulaire": "Cursus et circulaire",
+    "gm": "Insignes décernés par une croix",
+    "partenaire": "Décernés par un partenaire",
+    "elu": "Ruban d’élu",
+    "region": "Régionaux",
+    "potager": "Potager",
+    "historique": "Anciens insignes",
+    "satin": "Satin",
+    "velours": "Velours",
+    "variable": "Selon la filière"
+  },
+  "common": {
+    "skipToContent": "Aller au contenu principal",
+    "brandTagline": "Le code et ses histoires",
+    "menu": "Ouvrir le menu",
+    "breadcrumb": "Fil d’Ariane",
+    "article": "article",
+    "reference": "Référence",
+    "originalReference": "Référence française originale",
+    "placement": "Positionnement",
+    "search": "Rechercher",
+    "searchPlaceholder": "Nom, discipline, signification…",
+    "categories": "Catégories",
+    "all": "Tout voir",
+    "loading": "Chargement des données…",
+    "loadError": "Impossible de charger les données locales. Réessayez.",
+    "results_one": "{{count}} résultat",
+    "results_other": "{{count}} résultats",
+    "nationalCode": "Code national · 137e anniversaire",
+    "localCode": "Code local · Dijon",
+    "sourceNeeded": "Source à documenter",
+    "backHome": "Retour à l’accueil",
+    "comingSoon": "Rubrique en préparation",
+    "waitingDescription": "Cette rubrique est annoncée dans la navigation, mais son contenu documenté n’est pas encore disponible.",
+    "waitingSource": "Aucune règle ou histoire non sourcée n’est publiée ici.",
+    "notFound": "Page introuvable",
+    "notFoundText": "Cette adresse ne correspond à aucune page du site.",
+    "footer": "FalucheWebApp · Sources du dépôt · Code national 137 et particularités de Dijon",
+    "expand": "Déployer",
+    "award": "Attribution",
+    "iconography": "Représentation de l’insigne",
+    "falseInsignia": "Faux insigne",
+    "close": "Fermer",
+    "clickToOpenNavigation": "Cliquer pour ouvrir la navigation",
+    "clickToCloseNavigation": "Cliquer pour fermer la navigation",
+    "sidebarTitle": "Navigation",
+    "sidebarDescription": "Menu de navigation mobile.",
+    "collapse": "Replier",
+    "imageUnavailable": "Image indisponible",
+    "material": "Matière"
+  },
+  "catalogue": {
+    "insignesIntro": "Explorez les insignes du code national 137, leur sens et leur emplacement. Les usages locaux se trouvent dans la vue Dijon.",
+    "emblemesIntro": "Les couleurs et emblèmes du circulaire représentent les filières. Les règles affichées proviennent des articles VI et VII du code 137.",
+    "historiqueIntro": "Ces insignes sont cités parmi les usages autrefois décernés dans l’annexe 4 §3 du code 137. Ils sont présentés pour l’histoire et ne figurent pas dans les quiz des règles courantes.",
+    "elu": {
+      "intro": "Les insignes du ruban d’élu racontent les mandats de représentation étudiante prévus par l’article X du code 137.",
+      "ribbonTitle": "Un ruban jaune à extrémité libre",
+      "ribbonText": "Le ruban jaune va du frontal à l’occipital. Son extrémité occipitale reste libre : les insignes sont placés sur ce pendentif.",
+      "mandateTitle": "Un insigne par mandat",
+      "mandateText": "Les grenouilles distinguent les conseils d’UFR et d’université ; les tortues, le CROUS et le CNOUS. Les autres conseils sont indiqués par leurs initiales (CNESER, OVE, COMUE…). Les étoiles représentent les vice-présidences étudiantes : celle du VPE CROUS se porte sur ruban rouge. Le glaive et la balance indiquent le conseil disciplinaire."
+    },
+    "partenaire": {
+      "intro": "L’article VIII donne la signification des insignes sexuels ; l’annexe 4 précise qui les décerne.",
+      "meaningTitle": "La signification de l’insigne",
+      "meaningText": "L’épée et la pensée partagent la signification « fin baiseur ». Le code 137 laisse le choix entre ces deux insignes à la personne qui le reçoit. La flèche et la lime gardent leurs significations propres, indiquées sur les fiches.",
+      "awardTitle": "L’appréciation du ou de la partenaire",
+      "awardText": "Le ou la partenaire décerne l’insigne à son appréciation. Une même faluche peut porter plusieurs fois le même insigne. L’annexe permet de mandater un GM, ou de lui rapporter plusieurs témoignages du même fait, pour procéder au décernement. Elle rappelle qu’un insigne ne peut pas être imposé, sauf les exceptions de l’entonnoir et du singe."
+    },
+    "gm": {
+      "intro": "Le catalogue rassemble les insignes décernés par un Grand Maître ou un représentant légitime, ainsi que les décernements particuliers du code 137.",
+      "awardTitle": "Des modalités à lire avec la signification",
+      "awardText": "L’article VIII liste les significations. L’annexe 4 décrit les pratiques de décernement les plus répandues, en laissant aux communautés leurs spécificités. À l’exception de l’entonnoir et du singe, un insigne ne peut pas être imposé. Bacchus peut être retourné ou retiré.",
+      "particularTitle": "Les décernements particuliers",
+      "particularText": "L’abeille se place sur le ruban d’association : un GM ou son représentant légitime la décerne à la demande du président, ou du bureau si le président est concerné. La clé de sol et le mammouth suivent les modalités particulières de l’annexe, détaillées dans leur fiche.",
+      "historyTitle": "Distinguer le code courant de l’historique",
+      "historyText": "L’annexe 4 §3 cite des insignes autrefois décernés, dont la chouette, la chauve-souris et la cocotte en papier. Ils ne sont pas présentés ici comme des règles nationales courantes. Les contradictions entre le corps et les annexes du code 137 portent la mention « à confirmer » et sont exclues des quiz."
+    }
+  },
+  "home": {
+    "eyebrow": "Archives et traditions étudiantes depuis 1888",
+    "title": "La Faluche, mémoire étudiante",
+    "intro": "Parcourez son histoire comme un livre ouvert : des origines aux usages transmis aujourd’hui, puis découvrez ce que racontent rubans, emblèmes et insignes.",
+    "originText": "L’idée d’instaurer une coiffe étudiante est née au retour d’un voyage à Bologne, en juin 1888.",
+    "explore": "Commencer par l’histoire",
+    "contentsLabel": "À feuilleter",
+    "navigationTitle": "Sommaire",
+    "archiveNote": "Le code national 137 (2025) est la référence courante. Le code 136 (2024) reste une source historique."
+  },
+  "history": {
+    "overviewIntro": "Le code national 137 présente la Faluche comme une tradition étudiante française et situe l’origine de l’idée d’une coiffe en 1888.",
+    "overviewHeading": "Ce que dit le code national",
+    "overviewIdentity": "L’article I décrit la Faluche comme une tradition des étudiants de France et le béret comme le symbole de cette appartenance.",
+    "pagesHeading": "Repères et rubriques",
+    "originsCard": "Les deux repères de 1888 explicitement mentionnés à l’article I.",
+    "originsIntro": "L’article I du code national 137 donne deux repères datés autour de l’idée d’une coiffe étudiante et de l’officialisation du béret.",
+    "traditionsCard": "Ce que l’article II du code national énonce sur le port de la Faluche et les appartenances qu’elle ne revendique pas.",
+    "evolutionCard": "La réunification de 1986 et la liste des rencontres datées du code 137.",
+    "evolutionIntro": "Cette chronologie rassemble les repères et rencontres explicitement mentionnés dans le code national 137. Elle ne déduit pas de décisions de la seule tenue d’une rencontre.",
+    "traditionsIntro": "Cette page reprend les énoncés de l’article II du code national 137, sans leur ajouter d’autres usages.",
+    "wearingHeading": "Port lors des manifestations étudiantes",
+    "wearingText": "L’article II indique que la Faluche est portée dans certaines facultés et écoles, de manière habituelle ou exceptionnelle, lors de manifestations étudiantes. Il précise qu’elle n’est pas enlevée devant un professeur, sauf s’il a le rang de recteur.",
+    "affiliationHeading": "Appartenances",
+    "affiliationText": "L’article II indique que la Faluche ne se réclame d’aucune appartenance politique, religieuse ou syndicale.",
+    "bolognaDate": "Juin 1888",
+    "bolognaHeading": "Le retour de Bologne",
+    "bolognaText": "Selon l’article I, l’idée d’instaurer une coiffe est née au retour d’un voyage d’une délégation d’étudiants français aux fêtes du huitième centenaire de l’Université de Bologne.",
+    "officializationDate": "20 décembre 1888",
+    "officializationHeading": "L’officialisation à Paris",
+    "officializationText": "Le code indique que le béret a été créé à l’initiative de l’Association Générale des étudiants de Paris et officialisé par elle au Théâtre Beaumarchais, à Paris.",
+    "scopeNote": "Ces repères reprennent uniquement les éléments de l’article I. Cet article ne détaille pas les étapes intermédiaires ni d’autres hypothèses d’origine.",
+    "bolognaPage": {
+      "title": "De Bologne à Montpellier, 1888–1890",
+      "summary": "Le voyage de 1888, le retour à Paris et l’adoption à Montpellier deux ans plus tard.",
+      "intro": "Le code national situe l’idée de la faluche au retour des fêtes du huitième centenaire de Bologne. Les travaux historiques complètent ce repère et documentent son adoption lors du centenaire de l’Université de Montpellier en 1890."
+    },
+    "revivalPage": {
+      "title": "Du recul au renouveau, 1968–1990",
+      "summary": "Le recul du port, la réunification des faluchards et les premiers travaux de recherche récents.",
+      "intro": "Les sources consultées décrivent un recul du port à partir de la fin des années 1960, puis des signes de reprise à la fin des années 1980. Elles ne permettent pas d’attribuer cette évolution à une cause unique ni d’en dater chaque étape."
+    },
+    "imageCredit": "Crédit :",
+    "research": {
+      "bologna": {
+        "date": "Juin 1888",
+        "title": "Les fêtes du huitième centenaire de Bologne",
+        "text": "L’article I du code national 137 situe la naissance de l’idée d’une coiffe étudiante au retour d’un voyage à ces fêtes. Un article de l’Université de Montpellier précise qu’une délégation française de six étudiants s’y rend. Le code national ne donne pas leurs noms."
+      },
+      "montpellier": {
+        "date": "22–25 mai 1890",
+        "title": "L’adoption lors du centenaire de Montpellier",
+        "text": "Une étude historique universitaire rapporte que la faluche est adoptée par les étudiants de France lors des fêtes du sixième centenaire de l’Université de Montpellier. Ce jalon complète le récit bref de l’article I du code national."
+      },
+      "micareme": {
+        "date": "1896",
+        "title": "La faluche dans une revue de la Mi-Carême",
+        "text": "La couverture dessinée par Paul Merwart montre un étudiant portant la faluche. L’image atteste sa présence dans l’iconographie étudiante parisienne; elle ne permet pas de déduire les usages de toutes les villes.",
+        "imageAlt": "Couverture illustrée d’une revue de la Mi-Carême parisienne de 1896, avec un étudiant portant une faluche.",
+        "imageCaption": "Couverture de revue étudiante publiée à Paris pour la Mi-Carême de 1896."
+      },
+      "alsace": {
+        "date": "1909",
+        "title": "Une forme strasbourgeoise est documentée",
+        "text": "La thèse d’Anthony Canonne date de 1909 l’apparition de la forme strasbourgeoise. Le code national 137 décrit aujourd’hui ses six passants, mais ne donne pas dans cette notice la date de création."
+      },
+      "retreat": {
+        "date": "À partir de la fin des années 1960",
+        "title": "Un recul du port de la faluche",
+        "text": "Les travaux historiques décrivent une forte politisation du milieu étudiant après 1968 et un recul du port de la faluche. Une thèse de 1990 rapporte que la tradition demeure alors dans quelques filières, notamment en médecine et en pharmacie. Ces travaux décrivent une tendance, sans établir une disparition uniforme dans toutes les villes."
+      },
+      "reunification": {
+        "date": "1986",
+        "title": "Une réunification est initiée à Reims",
+        "text": "Le préambule du code national 137 indique qu’une réunification de faluchards est initiée à Reims en 1986. Il rattache cette démarche à l’élaboration d’un socle de règles communes."
+      },
+      "reappearance": {
+        "date": "1988",
+        "title": "Des signes de réapparition sont relevés",
+        "text": "Dans un article publié par la Revue d’histoire de la pharmacie, Georges Dillemann signale la présence de deux étudiants coiffés de la faluche à une cérémonie parisienne de remise de prix. C’est un indice de réapparition dans ce contexte, pas la preuve d’un retour uniforme dans toute la France."
+      },
+      "daniel": {
+        "date": "1990",
+        "title": "La faluche devient un sujet de thèse",
+        "text": "Guy Daniel soutient à Lille une thèse de doctorat en médecine consacrée à l’histoire, au décryptage et à l’analyse de la faluche. Ce travail rassemble l’état des recherches de son époque; il constitue une source historique datée, pas une description de toutes les pratiques actuelles."
+      }
+    },
+    "timeline": {
+      "reunificationText": "Le préambule relie cette réunification à la constitution du présent code afin d’établir un socle de règles communes.",
+      "contextHeading": "Épreuves et vocation du code",
+      "context": "Depuis la fin du XIXe siècle, le préambule évoque plusieurs épreuves : la Grande Guerre, la Seconde Guerre mondiale, la dissolution des associations et le déclin global des traditions. Il indique que le béret est malgré tout devenu un symbole rassemblant de nombreuses générations d’étudiants partageant les mêmes valeurs.",
+      "purpose": "Le préambule présente la vocation du code comme le cadre du fonctionnement et de l’organisation de la Faluche, de l’usage du béret, de ses couleurs et de ses insignes.",
+      "transmission": {
+        "imageAlt": "Page 20 de Transmission falucharde montrant un tableau de repères historiques de 1888 à 1989.",
+        "imageCaption": "Reproduction de la page 20, conservée comme repère visuel pour la transcription ci-dessous.",
+        "bologna": {
+          "title": "Une délégation étudiante découvre l’Orsina à Bologne",
+          "text": "Le 12 juin 1888, une délégation d’étudiants, essentiellement parisiens, se rend au huitième centenaire de l’Université de Bologne. En tenue doctorale, elle rencontre des étudiants d’autres pays européens et se sent peu vêtue en comparaison. Elle adopte alors un couvre-chef typique de la région, l’Orsina, et le rapporte en France."
+        },
+        "alsace": {
+          "title": "Création de la faluche alsacienne",
+          "text": "La page situe la création de la faluche alsacienne en 1909."
+        },
+        "war": {
+          "title": "Déclin pendant l’Occupation",
+          "text": "Le texte décrit un déclin de la faluche sous l’Occupation allemande. Il l’attribue à la perception de la faluche comme symbole d’identité nationale et comme moyen possible de transmettre des messages au moyen des insignes."
+        },
+        "demonstration": {
+          "title": "Des étudiants tués lors d’une manifestation contre l’Occupation",
+          "text": "La page rapporte que des étudiants manifestant contre l’Occupation sont abattus lors de la célébration du 22e anniversaire de l’Armistice."
+        },
+        "may68": {
+          "title": "Un second déclin après Mai 68",
+          "text": "Selon le texte, la faluche connaît un second déclin après Mai 68. Son affiliation et sa volonté de rester apolitique sont alors vues comme un refus de participer aux événements de Mai 68 ; elle est perçue comme le rassemblement d’idées jugées archaïques, combattues par les étudiants."
+        },
+        "safety": {
+          "title": "Création des « sécu de faluche »",
+          "text": "La page indique la création des « sécu de faluche » en 1968."
+        },
+        "codes": {
+          "title": "Réunification des codes à Lille",
+          "text": "Lors de la Convention nationale de la Faluche à Lille, de nouvelles filières souhaitent porter la faluche et des couleurs de circulaire leur sont attribuées. Le texte présente cette réunification comme une synthèse des codes toulousain et lillois."
+        },
+        "nationalCode": {
+          "title": "Apparition du Code national et des croix de Grand Maître et de Grand Chambellan",
+          "text": "La page date de 1986 l’apparition du Code national et des croix de Grand Maître et de Grand Chambellan. Elle indique que les baptêmes se faisaient auparavant sous le regard des anciens et d’une assemblée de faluchards de la ville."
+        },
+        "reims": {
+          "title": "Centenaire de la Faluche à Reims",
+          "text": "Le centenaire de la Faluche est célébré à Reims. C’est le seul anniversaire de la Faluche conservé dans cette frise."
+        },
+        "dijon": {
+          "title": "États généraux de la Faluche à Dijon",
+          "text": "La page rapporte la tenue des États généraux à Dijon. En remerciement du rassemblement de plusieurs villes, Amiens, Rouen et Reims, villes alors décrites comme tisserandes, offrent aux faluchards la possibilité de coudre des rubans de velours à Dijon, possibilité jusque-là offerte uniquement aux villes tisserandes."
+        }
+      },
+      "meetingsPage2": "Rencontres listées à la page physique 2",
+      "meetingsPage3": "Rencontres listées à la page physique 3",
+      "limit": "La liste donne les dates et les villes de ces rencontres. Elle ne décrit pas à elle seule les décisions ou changements attribuables à chacune.",
+      "modificationsHeading": "Modifications énumérées dans l’édition 137",
+      "modificationsIntro": "La page physique 4 du code 137 récapitule des modifications apportées lors de la réunion des croix du 137e anniversaire. Les notices ci-dessous rapportent cette liste avec sa portée ; elles ne complètent pas les éléments que le document ne précise pas.",
+      "modifications": {
+        "owl": {
+          "title": "Insigne chouette",
+          "text": "La liste annonce le retrait de l’insigne chouette, au titre de l’article XIII.",
+          "limit": "Ce retrait ne permet pas de conclure au retrait de la chouette bicéphale, distincte et toujours citée parmi les emblèmes des classes préparatoires."
+        },
+        "articleXvii": {
+          "title": "Intitulé de l’article XVII",
+          "text": "La liste annonce une modification de l’intitulé de l’article XVII.",
+          "limit": "Elle ne donne ni l’ancien ni le nouvel intitulé."
+        },
+        "turnip": {
+          "title": "Terminologie du navet",
+          "text": "La liste annonce le remplacement de la terminologie du navet par « sodomie ».",
+          "limit": "Cette formulation est attribuée à la liste des modifications de l’édition 137."
+        },
+        "edelweiss": {
+          "title": "Edelweiss",
+          "text": "La liste ajoute l’edelweiss comme insigne de la région Savoie, selon les anciennes provinces.",
+          "limit": "La portée indiquée est celle de la région Savoie selon les anciennes provinces ; aucune équivalence avec un découpage administratif actuel n’est ajoutée."
+        },
+        "scissors": {
+          "title": "Ciseaux",
+          "text": "La liste précise qu’ils désignent la couture intégrale de sa propre faluche ou de celle d’une autre personne, y compris le béret de velours noir. Le nombre de faluches cousues peut être indiqué en exposant.",
+          "limit": "Le nombre est facultatif ; la précision porte sur la couture intégrale."
+        },
+        "swordThought": {
+          "title": "Épée et pensée",
+          "text": "La liste précise que la personne qui reçoit l’insigne choisit entre l’épée et la pensée selon son identité de genre.",
+          "limit": "Aucune attribution automatique selon une catégorie de genre n’est ajoutée."
+        },
+        "grapeLeaf": {
+          "title": "Feuille de vigne",
+          "text": "La liste précise sa signification comme la perte de virginité dans la vie falucharde.",
+          "limit": "Le contexte « dans la vie falucharde » est conservé."
+        },
+        "engineering": {
+          "title": "Écoles d’ingénieurs",
+          "text": "La liste annonce un circulaire refait en bleu roy et noir.",
+          "limit": "Les deux couleurs sont indiquées conjointement ; aucune proportion ni disposition n’est précisée."
+        }
+      },
+      "announcementsHeading": "Travaux annoncés dans le document 2025",
+      "announcementsIntro": "Le préambule de l’édition 137 formule des perspectives pour le 138e anniversaire :",
+      "announcements": {
+        "annexes": "l’ajout de plusieurs annexes, selon l’avancement des groupes de travail ;",
+        "epicene": "la constitution d’un groupe de travail chargé de proposer un code en écriture neutre, qualifiée d’épicène, destiné à remplacer cette édition."
+      },
+      "announcementsLimit": "Cette source décrit des annonces faites en 2025 ; elle n’établit pas leur état ultérieur.",
+      "titles": {
+        "reunification": "Réunification initiée",
+        "centenary": "Centenaire de la Faluche",
+        "states-general": "États Généraux de la Faluche",
+        "convention": "Convention Nationale de la Faluche",
+        "congress": "Congrès National de la Faluche"
+      },
+      "events": {
+        "1986": {
+          "date": "1986 (jour et mois non indiqués dans le préambule)",
+          "city": "Reims"
+        },
+        "1988": {
+          "date": "25–26 juin 1988",
+          "city": "Reims"
+        },
+        "1989": {
+          "date": "23–25 juin 1989",
+          "city": "Dijon"
+        },
+        "1990": {
+          "date": "22–24 juin 1990",
+          "city": "Lille"
+        },
+        "1991": {
+          "date": "23–25 juin 1991",
+          "city": "Clermont-Ferrand"
+        },
+        "1992": {
+          "date": "24–26 juin 1992",
+          "city": "Poitiers"
+        },
+        "1993": {
+          "date": "3–5 juillet 1993",
+          "city": "Nancy"
+        },
+        "1994": {
+          "date": "1–3 juillet 1994",
+          "city": "Toulouse"
+        },
+        "1995": {
+          "date": "30 juin–2 juillet 1995",
+          "city": "Paris"
+        },
+        "1996": {
+          "date": "28–30 juin 1996",
+          "city": "Orléans"
+        },
+        "1997": {
+          "date": "27–29 juin 1997",
+          "city": "Montpellier"
+        },
+        "1998": {
+          "date": "2–4 juillet 1998",
+          "city": "Reims"
+        },
+        "1999": {
+          "date": "25–27 juin 1999",
+          "city": "Grenoble"
+        },
+        "2000": {
+          "date": "30 juin–2 juillet 2000",
+          "city": "Lille"
+        },
+        "2001": {
+          "date": "29 juin–1 juillet 2001",
+          "city": "Poitiers"
+        },
+        "2002": {
+          "date": "28–30 juin 2002",
+          "city": "Paris"
+        },
+        "2003": {
+          "date": "27–29 juin 2003",
+          "city": "Bordeaux"
+        },
+        "2004": {
+          "date": "2–4 juillet 2004",
+          "city": "Toulouse"
+        },
+        "2005": {
+          "date": "8–10 juillet 2005",
+          "city": "Lyon"
+        },
+        "2006": {
+          "date": "7–9 juillet 2006",
+          "city": "Onzain"
+        },
+        "2007": {
+          "date": "29 juin–1 juillet 2007",
+          "city": "Montpellier"
+        },
+        "2008": {
+          "date": "4–6 juillet 2008",
+          "city": "Reims"
+        },
+        "2009": {
+          "date": "3–5 juillet 2009",
+          "city": "Strasbourg"
+        },
+        "2010": {
+          "date": "2–4 juillet 2010",
+          "city": "Grenoble"
+        },
+        "2011": {
+          "date": "8–10 juillet 2011",
+          "city": "Aix-en-Provence"
+        },
+        "2012": {
+          "date": "6–8 juillet 2012",
+          "city": "Paris"
+        },
+        "2013": {
+          "date": "5–7 juillet 2013",
+          "city": "Nantes"
+        },
+        "2014": {
+          "date": "4–6 juillet 2014",
+          "city": "Toulouse"
+        },
+        "2015": {
+          "date": "3–5 juillet 2015",
+          "city": "Rouen"
+        },
+        "2016": {
+          "date": "1–3 juillet 2016",
+          "city": "Lille"
+        },
+        "2017": {
+          "date": "30 juin–2 juillet 2017",
+          "city": "Montpellier"
+        },
+        "2018": {
+          "date": "6–8 juillet 2018",
+          "city": "Reims"
+        },
+        "2019": {
+          "date": "5–7 juillet 2019",
+          "city": "Grenoble"
+        },
+        "2020": {
+          "date": "11–13 septembre 2020",
+          "city": "Nancy"
+        },
+        "2021": {
+          "date": "2–4 juillet 2021",
+          "city": "Troyes"
+        },
+        "2022": {
+          "date": "17–19 juin 2022",
+          "city": "Valence"
+        },
+        "2023": {
+          "date": "6–9 juillet 2023",
+          "city": "Belfort"
+        },
+        "2024": {
+          "date": "5–7 juillet 2024",
+          "city": "Toulouse"
+        },
+        "2025": {
+          "date": "13–15 juin 2025",
+          "city": "Lyon"
+        }
+      }
+    },
+    "journey": {
+      "kicker": "Une histoire à parcourir",
+      "title": "La Faluche, au fil du temps",
+      "lead": "Un voyage à travers les dates, les sources et les récits qui ont façonné cette coiffe étudiante. Faites défiler la frise, puis suivez les pistes qui vous intéressent.",
+      "start": "Commencer le voyage",
+      "sectionsLabel": "Parcours historique",
+      "yourPath": "Votre parcours",
+      "timelineHeading": "Les moments qui ont marqué la Faluche",
+      "timelineIntro": "Chaque étape ouvre une page pour aller plus loin. Les repères à retenir résument ce parcours de lecture ; les autres prolongent l’exploration.",
+      "readingNote": "Avant de partir",
+      "levelNote": "« À retenir » et « Pour explorer » sont des repères éditoriaux de ce site, pas des obligations du code national ni d’un baptême.",
+      "learn": "À retenir",
+      "optional": "Pour explorer",
+      "jumpLabel": "Aller à une date de la frise",
+      "source": "Source",
+      "readChapter": "Lire le chapitre",
+      "fullTimeline": "Explorer la chronologie complète",
+      "traditionsHeading": "Une tradition, plusieurs façons de la raconter",
+      "exploreTraditions": "Découvrir les traditions",
+      "figuresHeading": "Les figures de la Faluche",
+      "figuresIntro": "Mythe, légende et littérature : trois portraits transmis par les livrets, avec leurs versions et leurs sources.",
+      "discoverFigure": "Découvrir",
+      "figures": {
+        "bacchus": "Le vin, le festoiement et un récit mythologique.",
+        "gambrinus": "La bière et la légende du héros du houblon.",
+        "rabelais": "L’écrivain et médecin raconté dans deux livrets."
+      },
+      "originsLead": "Deux moments de 1888 apparaissent dans l’article I du code national : le retour de Bologne et l’officialisation du béret à Paris.",
+      "continue": "Poursuivre la lecture",
+      "traditionsLead": "L’article II donne quelques repères précis sur le port de la Faluche et les appartenances dont elle ne se réclame pas.",
+      "traditionsScope": "Cette page reprend l’article II du code national, 137e anniversaire (2025). Les autres usages ne sont pas précisés par cet article.",
+      "versionsHeading": "Lire les versions conservées",
+      "versionsIntro": "Les deux livrets sont présentés séparément ; ouvrez chaque version pour lire le texte transcrit et sa provenance.",
+      "date1976": "1976",
+      "date1988": "1988",
+      "date1989": "1989",
+      "sources": "Sources"
+    },
+    "sections": {
+      "milestones": "Repères historiques",
+      "traditions": "Pratiques et traditions",
+      "figures": "Figures et récits",
+      "chaptersHeading": "Choisir un chapitre",
+      "relatedHeading": "À explorer aussi"
+    }
+  },
+  "potager": {
+    "indexIntro": "Cette rubrique donne accès aux pages distinctes sur l’histoire du potager et sur ses insignes.",
+    "historyDescription": "Repères issus du code national et notice de provenance de la source locale.",
+    "badgesDescription": "Consulter les fiches du catalogue national consacrées aux insignes du potager."
+  },
+  "colors": {
+    "indexIntro": "L’article VI du code national 137 décrit les couleurs associées aux disciplines et aux rubans du circulaire. Les quatre rubriques ci-dessous sont des regroupements éditoriaux du site.",
+    "rulesHeading": "Discipline principale et double inscription",
+    "mainDiscipline": "Le code indique que le ruban circulaire porte les couleurs de la discipline principale.",
+    "secondaryDiscipline": "En cas de double inscription, la seconde discipline est indiquée par un ruban plus mince placé sur le bord supérieur du circulaire.",
+    "groupsHeading": "Parcourir quelques regroupements",
+    "editorialGroup": "Regroupement éditorial",
+    "notExhaustive": "Ces groupes de navigation ne sont pas des catégories officielles du code et ne couvrent pas toutes les disciplines. Consultez le catalogue complet des emblèmes en satin.",
+    "allSatin": "Voir tous les emblèmes en satin",
+    "backToIndex": "Revenir à l’index des couleurs",
+    "disciplineUnspecified": "Discipline non précisée dans cette fiche",
+    "dutEmblemNote": "L’article VI indique le satin blanc pour le DUT. Le statut « à vérifier » de cette fiche concerne son emblème à l’article VII, pas la couleur.",
+    "groups": {
+      "sciences": {
+        "intro": "Cette sélection retient la ligne Sciences de l’article VI : satin violet. Elle n’englobe pas automatiquement les autres disciplines dont le nom contient « sciences ».",
+        "description": "La ligne Sciences du code indique le satin violet."
+      },
+      "lettres": {
+        "intro": "Cette sélection reprend les lignes explicitement citées par l’article VI pour Lettres, Langues et Sciences sociales.",
+        "description": "Lettres, Langues et Sciences sociales : satin jaune selon l’article VI."
+      },
+      "commerce": {
+        "intro": "L’article VI distingue plusieurs lignes : les écoles mentionnées en rouge et vert, la gestion universitaire en orange, l’AES en vert clair et la communication selon sa filière de rattachement.",
+        "description": "Parcourir les couleurs distinctes liées au commerce, à la gestion et aux disciplines voisines."
+      },
+      "technique": {
+        "intro": "Ce regroupement éditorial rassemble quelques lignes techniques de l’article VI, sans constituer une catégorie officielle du code.",
+        "description": "Écoles d’ingénieurs, formations listées en blanc et autres lignes retenues par l’article VI."
+      }
+    }
+  },
+  "faluches": {
+    "eyebrow": "Les formes de la faluche",
+    "indexIntro": "Six façons de confectionner une faluche, chacune reconnaissable à un détail de son circulaire ou de son velours.",
+    "indexScope": "Pour les distinguer, regarde le circulaire qui entoure la coiffe, la largeur du velours, les passants qui tiennent le ruban et, à Montpellier, les crevés de satin. Les coutures ne définissent pas ces six types.",
+    "ribbonsLink": "Comprendre les rubans",
+    "indexHeading": "Choisir un type à explorer",
+    "typeCount": "6 types",
+    "keyFeature": "Le détail à retenir",
+    "onThisPage": "Sur cette page",
+    "compareWith": "À comparer avec",
+    "backToIndex": "Tous les types de faluches",
+    "focus": {
+      "circulaire": "Le circulaire",
+      "velours": "Le velours",
+      "passants": "Les passants",
+      "creves": "Les crevés"
+    },
+    "lilloise": {
+      "signal": "Un circulaire rigide, renforcé de plastique et gainé de cuir.",
+      "intro": "La forme la plus courante, également appelée faluche nationale.",
+      "construction": {
+        "title": "Un circulaire qui garde sa forme",
+        "text": "Le circulaire de la lilloise est rigide. Il est renforcé de plastique et gainé de cuir : c’est ce montage qui la distingue dans la famille des faluches."
+      },
+      "recognition": {
+        "title": "Comment la reconnaître",
+        "text": "Observe d’abord la tenue du circulaire. Le contraste le plus simple est la tourangelle, dont le circulaire est souple."
+      }
+    },
+    "montpellieraines": {
+      "signal": "Quatre crevés de satin réunis par un bouton central.",
+      "intro": "Un velours plus large, partagé en quatre par des crevés aux couleurs de la discipline principale.",
+      "rabelaisLink": "Explorer l’histoire de Rabelais",
+      "diagramAlt": "Schéma vu de dessus : quatre crevés rejoignent un bouton central et partagent le velours en quatre.",
+      "diagramCaption": "Vue de dessus : les quatre crevés partent du bouton central.",
+      "construction": {
+        "title": "Quatre crevés sur le velours",
+        "text": "Les quatre bandes de satin rejoignent un bouton au centre du velours. Elles séparent le velours noir en quatre parties égales. Leur couleur suit la discipline principale étudiée."
+      },
+      "colors": {
+        "title": "Les couleurs médicales",
+        "text": "Pour les disciplines médicales, les combinaisons traditionnelles sont :",
+        "points": {
+          "medicine": "Médecine : quatre crevés bordeaux.",
+          "pharmacy": "Pharmacie : quatre crevés verts.",
+          "dentistry": "Chirurgie dentaire : deux crevés bordeaux et deux violets.",
+          "paramedical": "Paramédical : quatre crevés roses."
+        }
+      },
+      "history": {
+        "title": "Une particularité montpelliéraine",
+        "text": "Les crevés datent de 1889 et ont été décidés par l’AGEM. Ils sont réservés aux étudiants de l’Université de Montpellier. Trois raisons sont avancées : l’ancienneté de cette université, la toque à quatre cornes portée autrefois par ses étudiants et l’hommage à Rabelais, qui y étudia la médecine à partir de 1530."
+      },
+      "legends": {
+        "title": "Les récits autour des crevés",
+        "text": "Plusieurs récits cherchent à expliquer leur forme. Ce sont des légendes et des interprétations, pas une origine historique établie.",
+        "points": {
+          "ambush": "Une légende raconte que la toque de Rabelais aurait été déchirée lors d’une embuscade, puis recousue en dessinant les crevés.",
+          "blood": "Une autre version attribue leur forme au sang répandu sur la toque de Rabelais.",
+          "cross": "Certains y voient une évocation de la croix occitane."
+        }
+      }
+    },
+    "perpignanaise": {
+      "signal": "Un ruban de circulaire maintenu par cinq passants.",
+      "intro": "Cinq passants autour du circulaire : c’est son repère distinctif.",
+      "construction": {
+        "title": "Cinq passants",
+        "text": "Le ruban qui fait le tour du circulaire est maintenu par cinq passants. Pour le retenir, compare-la à l’alsacienne, qui en porte six."
+      },
+      "scope": {
+        "title": "Ce qui est précisé",
+        "text": "Aucune autre caractéristique de confection n’est précisée pour ce type dans la description nationale de 2025."
+      }
+    },
+    "tourangelle": {
+      "signal": "Un circulaire souple, à l’opposé de la lilloise.",
+      "intro": "Là où la lilloise est rigide, la tourangelle conserve un circulaire souple.",
+      "bitardLink": "Découvrir l’Ordre du Vénéré Bitard",
+      "construction": {
+        "title": "Un circulaire souple",
+        "text": "Sa différence avec la lilloise tient à la souplesse du circulaire. C’est le repère donné pour reconnaître cette confection."
+      },
+      "wearers": {
+        "title": "Qui la porte ?",
+        "text": "Elle est notamment portée par des membres de l’Ordre du Vénéré Bitard. Ce lien ne signifie pas que son port leur soit réservé."
+      }
+    },
+    "marseillaise": {
+      "signal": "Un velours réputé beaucoup plus large que celui de la nationale.",
+      "intro": "La largeur du velours la distingue de la faluche nationale.",
+      "construction": {
+        "title": "Un velours plus ample",
+        "text": "La marseillaise est réputée pour son velours beaucoup plus large que celui de la lilloise, dite nationale."
+      },
+      "scope": {
+        "title": "Une comparaison sans mesure",
+        "text": "La description ne donne ni largeur chiffrée ni autre critère de confection. La comparaison porte sur l’ampleur du velours."
+      }
+    },
+    "alsacienne": {
+      "signal": "Un ruban de circulaire maintenu par six passants.",
+      "intro": "Aussi appelée strasbourgeoise, elle se repère aux six passants qui maintiennent le ruban du circulaire.",
+      "diagramAlt": "Schéma vu de dessus d’une faluche alsacienne avec six passants autour du circulaire.",
+      "diagramCaption": "Vue de dessus : six passants maintiennent le ruban du circulaire.",
+      "construction": {
+        "title": "Six passants autour du circulaire",
+        "text": "Le ruban du circulaire est maintenu par six passants. C’est la caractéristique décrite pour cette faluche ; la perpignanaise en compte cinq."
+      },
+      "stories": {
+        "title": "Ce que l’on raconte des six passants",
+        "text": "Ils seraient peut-être les vestiges des premières faluches. D’autres interprétations existent, sans qu’une origine unique soit établie :",
+        "points": {
+          "bock": "Les six côtés d’un bock de bière.",
+          "grapes": "Les six cépages d’Alsace.",
+          "regions": "Les six régions d’Alsace.",
+          "prison": "Les barreaux d’une prison pendant l’occupation allemande, en écho à la répression des idées."
+        }
+      },
+      "photoAlt": "Faluche d’un étudiant alsacien photographiée en 2013.",
+      "photoCaption": "Faluche d’un étudiant alsacien photographiée en 2013."
+    }
+  },
+  "stories": {
+    "bacchusIntro": "Bacchus est un insigne décernable inscrit dans le code national.",
+    "bacchusHeading": "Un insigne décerné",
+    "bacchusMeaning": "Le code 137 associe Bacchus à la dignité dans l’ivresse. L’insigne peut être retourné ou retiré.",
+    "bacchusAward": "Les deux nouveaux livrets contiennent des récits mythologiques attribués à leurs auteurs. Ils ne sont pas repris ici tant que les droits de publication ne sont pas établis ; cette page reste centrée sur le code national 137.",
+    "viewAwarded": "Voir les insignes décernés",
+    "gambrinusIntro": "Deux documents du dépôt rapportent une légende de Gambrinus sous des versions très proches, sans établir son indépendance ni sa véracité historique.",
+    "gambrinusSourcesHeading": "Sources recensées dans le dépôt",
+    "gambrinusSource": "Transmission-falucharde.pdf, p. 31–32 (pagination physique; p. 30–31 imprimées), et Code de la faluche Sciences Dijon 27_04_2024.pdf, p. 10–11 physiques et imprimées, contiennent des versions apparentées de cette légende.",
+    "gambrinusRights": "Les droits de ces versions contemporaines et de l’illustration présente auparavant sur cette page ne sont pas établis. Le récit et l’image restent donc absents du site.",
+    "potagerIntro": "La place des légumes à l’intérieur de la faluche est décrite par le code national.",
+    "potagerHeading": "À l’intérieur de la faluche",
+    "potagerText": "L’article XII énumère la carotte, le poireau, le navet et la betterave, ainsi que leur usage dans le potager.",
+    "potagerAnnexHeading": "Contexte présenté dans l’annexe 4.d",
+    "potagerNationalAnnex": "L’annexe rattache le potager à une tradition canularesque et à une intention de protection. Elle évoque le consentement mutuel et expose des modalités de décernement. Cette présentation est attribuée au code national 137; elle ne corrobore pas les récits d’origine rapportés dans le livret local.",
+    "potagerLocalHeading": "Source locale recensée",
+    "potagerLocalSource": "Le document de Sciences Dijon contient une rubrique consacrée aux origines du potager. Son récit n’est pas reproduit ici dans l’attente d’une validation éditoriale.",
+    "transcripts": {
+      "bacchus": {
+        "intro": "Les deux documents racontent une présentation mythologique et culturelle de Bacchus. Les textes sont reproduits séparément; ils ne décrivent ni une règle ni une signification d’insigne.",
+        "nationalHeading": "Insigne du code national",
+        "nationalMeaning": "Le code national 137 associe l’insigne Bacchus à la dignité dans l’ivresse. Cette règle nationale reste distincte des récits ci-dessous.",
+        "versions": {
+          "transmission": {
+            "title": "Transmission falucharde",
+            "edition": "Édition et date non établies",
+            "source": "IV. Histoires — Bacchus. PDF p.30–31; pagination imprimée p.29–30.",
+            "paragraphs": {
+              "p01": "Dieu Romain, équivalent de Dionysos dans l’Antiquité Grecque, il est dans la mythologie romaine, le dieu du vin, de l’ivresse, des débordements et de la nature et est considéré comme une autre facette de Liber Pater, le dieu latin de la fécondité. Il est l’une des représentations parfaites des trois B de la faluche (Bonne Baise, Bonne Bouffe, Bonne Boisson); en effet, représentant l’amour de la consommation du vin (en toute modération...ou non), consommation pouvant entraîner déboires et histoires abracadabrantes. Le vin rassemblant autour d’une table et libérant les mœurs, il n’est pas incongru de relier Bacchus au festoiement faluchard. Bacchus est aussi le père du théâtre et de la tragédie associant au plaisir du vin ceux de l’esprit et de l’amusement."
+            },
+            "imageAlt": "Peinture figurant sur la page consacrée à Bacchus dans Transmission falucharde.",
+            "imageCaption": "Illustration extraite de Transmission falucharde, p.30 du PDF / p.29 imprimée."
+          },
+          "dijon": {
+            "title": "Code de la faluche Sciences Dijon 27_04_2024",
+            "edition": "Date d’édition non établie; la date du nom de fichier n’est pas traitée comme date de publication",
+            "source": "IV. Histoires — Bacchus. PDF p.10; pagination imprimée p.10.",
+            "paragraphs": {
+              "p01": "Dieu Romain, équivalent de Dionysos dans l’Antiquité Grecque, il est dans la mythologie romaine, le dieu du vin, de l’ivresse, des débordements et de la nature et est considéré comme une autre facette de Liber Pater, le dieu latin de la fécondité. Il est l’une des représentations parfaites des trois B de la faluche (Bonne Baise, Bonne Bouffe, Bonne Boisson); en effet, représentant l’amour de la consommation du vin (en toute modération...ou non), consommation pouvant entraîner déboires et histoires abracadabrantes. Le vin rassemblant autour d’une table et libérant les mœurs, il n’est pas incongru de relier Bacchus au festoiement faluchard. Bacchus est aussi le père du théâtre et de la tragédie associant au plaisir du vin ceux de l’esprit et de l’amusement."
+            },
+            "imageAlt": "Peinture placée avec le récit de Bacchus dans le livret Sciences Dijon.",
+            "imageCaption": "Illustration extraite de Code de la faluche Sciences Dijon 27_04_2024, p.10 du PDF et imprimée."
+          }
+        }
+      },
+      "gambrinus": {
+        "intro": "Les deux livrets racontent une légende de Gambrinus. Leur proximité ne constitue pas une corroboration historique; chaque version est transcrite séparément.",
+        "versions": {
+          "transmission": {
+            "title": "Transmission falucharde",
+            "edition": "Édition et date non établies",
+            "source": "IV. Histoires — Gambrinus. PDF p.31–32; pagination imprimée p.30–31.",
+            "paragraphs": {
+              "p01": "Héros du Houblon et symbole des amateurs de bière.",
+              "p02": "La légende raconte que Gambrinus habitant à Fresnes-sur-Escaut, une petite ville des Flandres françaises, et exerçant le métier de carillonneur, était amoureux de Flandrine, la fille de son maître, qui était verrier. Hélas, cet amour était à sens unique. On dit que malade de tristesse, il se mit à trembler, au point de ne plus pouvoir jouer correctement du carillon et à pleurer de désespoir et ce à n’importe quelle heure du jour ou de la nuit, et les habitants de Fresnes le mirent en prison pour tapage nocturne non sans l’avoir insulté et roué de coups.",
+              "p03": "Lorsqu’il fut sorti de prison, un mois plus tard, il tenta de se suicider mais le diable lui apparut, lui proposant un pacte afin d’oublier la belle en échange de son âme que le diable viendrait chercher trente ans plus tard. Gambrinus accepta le Pacte et s’enrichit par des jeux d’argent et devint bientôt riche au point de pouvoir s’offrir de nombreux trésors mais il ne parvenait toujours pas à oublier la fille du verrier.",
+              "p04": "Il choisit de rencontrer de nouveau le diable, qui lui donna des graines de houblon afin de créer un breuvage digne du diable et lui montra comment fabriquer un carillon auquel nul ne pourrait résister. Gambrinus organisa alors une fête où tous étaient conviés. Les habitants de Fresnes trouvèrent la bière fort amère. Gambrinus commença dans le but d’accomplir sa vengeance, à jouer du carillon et tous dansèrent jusqu'à épuisement, sautant et se démenant comme des diables sur la piste. La vengeance de Gambrinus était enfin accomplie, les villageois étaient tombés, incapable de résister au carillon de celui qu’ils avaient enfermé pour tapage nocturne. Après avoir été épuisés par cette danse endiablée, les habitants se précipitèrent sur la bière pour se rafraîchir et se rendirent compte que plus on en buvait, plus elle était douce.",
+              "p05": "La boisson se fit connaître au-delà des frontières du pays et le roi des Flandres, pour récompenser Gambrinus de ce succès, le nomma duc, comte et seigneur. Mais il préféra le titre de « Héros du Houblon » que lui avaient donné les habitants de Fresnes. Peu de temps après, Flandrine se décida à lui parler venant l’aborder dans la taverne qu’il possédait alors mais il ne fit que lui servir une chope de bière, sans même lui adresser un regard ou une parole, certainement trop habitué à servir les nombreux clients qui se pressaient au comptoir de son établissement... il l’avait oubliée.",
+              "p06": "Lorsque les trente années furent passées et que le diable revint, Gambrinus joua du carillon jusqu’à ce que le diable, épuisé, ne boive de la bière en quantité suffisante pour oublier qu’il était venu chercher l’âme de Gambrinus et ne parte sans la récupérer. Gambrinus vécut heureux cent ans encore, tout en continuant à boire de la bière et à jouer du carillon. Lorsqu’il mourut, on retrouva à sa place un tonneau de bière : c’est pourquoi aucune tombe ne porte son nom."
+            },
+            "imageAlt": "Statue représentant un personnage associé au récit de Gambrinus dans le livret.",
+            "imageCaption": "Illustration extraite de Transmission falucharde, p.31 du PDF / p.30 imprimée."
+          },
+          "dijon": {
+            "title": "Code de la faluche Sciences Dijon 27_04_2024",
+            "edition": "Date d’édition non établie; la date du nom de fichier n’est pas traitée comme date de publication",
+            "source": "IV. Histoires — Gambrinus. PDF p.10–11; pagination imprimée p.10–11.",
+            "paragraphs": {
+              "p01": "Héros du Houblon et symbole des amateurs de bière. La légende raconte que Gambrinus habitant à Fresnes-sur-Escaut, une petite ville des Flandres françaises, et exerçant le métier de carillonneur, était amoureux de Flandrine, la fille de son maître, qui était verrier. Hélas, cet amour était à sens unique. On dit que malade de tristesse, il se mit à trembler, au point de ne plus pouvoir jouer correctement du carillon et à pleurer de désespoir et ce à n’importe quelle heure du jour ou de la nuit, et les habitants de Fresnes le mirent en prison pour tapage nocturne non sans l’avoir insulté et roué de coups.",
+              "p02": "Lorsqu’il fut sorti de prison, un mois plus tard, il tenta de se suicider mais le diable lui apparu, lui proposant un pacte afin d’oublier la belle en échange de son âme que le diable viendrait chercher trente ans plus tard. Gambrinus accepta le Pacte et s’enrichit par des jeux d’argent et devint bientôt riche au point de pouvoir s’offrir de nombreux trésors mais il ne parvenait toujours pas à oublier la fille du verrier.",
+              "p03": "Il choisit de rencontrer de nouveau le diable, qui lui donna des graines de houblon afin de créer un breuvage digne du diable et lui montra comment fabriquer un carillon auquel nul ne pourrait résister. Gambrinus organisa alors une fête où tous étaient conviés. Les habitants de Fresnes trouvèrent la bière fort amère. Gambrinus commença dans le but d’accomplir sa vengeance, à jouer du carillon et tous dansèrent jusqu'à épuisement, sautant et se démenant comme des diables sur la piste. La vengeance de Gambrinus était enfin accomplie, les villageois étaient tombés, incapable de résister au carillon de celui qu’ils avaient enfermé pour tapage nocturne. Après avoir été épuisés par cette danse endiablée, les habitants se précipitèrent sur la bière pour se rafraîchir et se rendirent compte que plus on en buvait, plus elle était douce. ",
+              "p04": "La boisson se fit connaître au-delà des frontières du pays et le roi des Flandres, pour récompenser Gambrinus de ce succès, le nomma duc, comte et seigneur. Mais il préféra le titre de « Héros du Houblon » que lui avaient donné les habitants de Fresnes. Peu de temps après, Flandrine se décida à lui parler venant l’aborder dans la taverne qu’il possédait alors mais il ne fit que lui servir une chope de bière, sans même lui adresser un regard ou une parole, certainement trop habitué à servir les nombreux clients qui se pressaient au comptoir de son établissement… il l’avait oubliée. ",
+              "p05": "Lorsque les trente années furent passées et que le diable revint, Gambrinus joua du carillon jusqu’à ce que le diable, épuisé, ne boive de la bière en quantité suffisante pour oublier qu’il était venu chercher l’âme de Gambrinus et ne parte sans la récupérer. Gambrinus vécut heureux cent ans encore, tout en continuant à boire de la bière et à jouer du carillon. Lorsqu’il mourut, on retrouva à sa place un tonneau de bière : c’est pourquoi aucune tombe ne porte son nom."
+            },
+            "imageAlt": "Figurine représentée à côté du récit de Gambrinus dans le livret Sciences Dijon.",
+            "imageCaption": "Illustration extraite de Code de la faluche Sciences Dijon 27_04_2024, p.10 du PDF et imprimée."
+          }
+        }
+      },
+      "rabelais": {
+        "intro": "Les deux livrets donnent une notice biographique attribuée à Rabelais. Les textes sont reproduits séparément et ne constituent pas une vérification biographique.",
+        "difference": "Les notices donnent 1494 dans les deux cas (avec « vers » dans Transmission) et datent Gargantua de 1534 dans Transmission, contre 1535 dans le livret de Sciences Dijon. Ces divergences sont conservées sans arbitrage.",
+        "versions": {
+          "transmission": {
+            "title": "Transmission falucharde",
+            "edition": "Édition et date non établies",
+            "source": "IV. Histoires — François Rabelais. PDF p.29–30; pagination imprimée p.28–29.",
+            "paragraphs": {
+              "p01": "Né à La Devinière, près de Chinon, vers 1494.",
+              "p02": "François Rabelais entrerait en noviciat, vers la fin de 1510, d’abord au monastère des Cordeliers (ordre des frères mineurs, ou franciscains) de la Baumette, construit devant la Maine, près du roc de Chanzé à Angers, puis Rabelais achève son noviciat chez les Cordeliers de Fontenay-le-Comte, passe par tous les degrés de la cléricature et reçoit les ordres vers 1520.",
+              "p03": "Il s’adonne avec ferveur aux études et reçoit une formation de théologie. Devenu bénédictin, Rabelais s’attache à la personne de Geoffroy d’Estissac, et devient son secrétaire. Il l’accompagne ainsi au cours des tournées d’inspection de ses terres et abbayes. Il séjourne ensuite au prieuré de Ligugé, résidence habituelle de Geoffroy d’Estissac. Rabelais ne se plie pas facilement aux règles monacales et ne reste pas cloîtré dans son monastère.",
+              "p04": "Vers 1528, il prend l’habit de prêtre séculier pour se rendre dans diverses universités. A Paris (entre 1524 et 1530), où il commence ses études de médecine, vit en concubinage et devient père de deux enfants. Le 17 septembre 1530, il s’inscrit à la Faculté de Médecine de Montpellier, où il donne des cours sur Hippocrate et Galien. Il y est reçu bachelier le 1er novembre suivant.",
+              "p05": "Au printemps 1532, Rabelais s’installe à Lyon, grand centre culturel où fleurit le commerce de la librairie. Le 1er novembre, il est nommé médecin de l’Hôtel-Dieu de Notre Dame de la Pitié du Pont du-Rhône (Lyon). Il y enseigne également la médecine et publie des critiques de traités médicaux antiques. Rabelais publie Pantagruel en 1532 sous le pseudonyme d’Alcofribas Nasier (anagramme de François Rabelais).",
+              "p06": "Il écrit une lettre à Érasme dans laquelle il se déclare le fils spirituel de l’humaniste, en ce qu’il a voulu réconcilier la pensée païenne avec la pensée chrétienne, construisant ainsi ce qu’on a appelé l’Humanisme chrétien. Mais en même temps, Rabelais, pour écrire ses premiers textes, s’inspire directement du folklore et de la tradition orale populaire.",
+              "p07": "Après le succès de son premier ouvrage, Rabelais publie Gargantua en 1534, sous le même pseudonyme, utile précaution puisque tous ses livres sont ensuite condamnés par la Sorbonne. En 1534 paraissent à Lyon les Grandes et inévitables chroniques de l’énorme géant Gargantua, un recueil anonyme de contes populaires à la fois épiques et comiques. Ces contes tirent eux-mêmes leurs sources dans les romans de chevalerie du Moyen Âge, en particulier le cycle arthurien. Ce recueil obtient un grand succès.",
+              "p08": "Rabelais se met alors à écrire un texte qui reprend la trame narrative des Chroniques. Il raconte l’histoire de Pantagruel, fils du Gargantua des Chroniques. Pantagruel est donc très marqué par ses sources populaires. Fort du succès de Pantagruel, Rabelais entreprend de réécrire à sa façon l’histoire de Gargantua. S’écartant de ses sources populaires initiales, Rabelais rédige un Gargantua littérairement plus marqué d’humanisme que la première version.",
+              "p09": "En 1540, François et Junie, les enfants bâtards de frère Rabelais, sont légitimés par Paul III. Le 19 septembre 1545, Rabelais obtient un privilège royal pour l’impression du Tiers Livre ; édité en 1546, Rabelais le signe de son propre nom. Le livre est aussitôt censuré pour hérésie.",
+              "p10": "En mars 1546, Rabelais se retire à Metz, ville de l’Empire, chez Étienne Laurens, et est nommé médecin de la ville de Metz. En 1547, le roi Henri II succède à François Ier. Jean du Bellay est maintenu au Conseil Royal, et obtient la surintendance générale des affaires du royaume en Italie. Vers juillet 1547, Rabelais revient à Paris en tant que médecin du cardinal, qu’il accompagne dans ses voyages. En 1548, onze chapitres du Quart Livre sont publiés; la version intégrale ne paraît qu’en 1552.",
+              "p11": "Le 6 août 1550, Rabelais obtient du roi un privilège d’édition pour toutes ses œuvres, avec interdiction à quiconque de les imprimer ou de les modifier sans son consentement. Le 18 janvier 1551, le cardinal du Bellay octroie à Rabelais les cures de Meudon et de Saint Christophe-du-Jambet. Rabelais ne fut curé de Meudon que l’espace de deux ans moins quelques jours. Il n’est pas sûr qu’il ait rempli jamais les fonctions curiales. Le nouvel évêque de Paris, Eustache du Bellay, faisant sa première visite pastorale, au mois de juin 1551, est reçu à Meudon par Pierre Richard, vicaire, et quatre autres prêtres; il n’est pas question de Rabelais. En tout cas, il est évident qu’il ne put laisser dans le pays ces profondes traces, ces souvenirs vivaces qu’auraient retrouvés cent ans plus tard les Antoine Leroy, les Bernier, les Colletet. La légende du curé de Meudon s’est formée après coup. Le 1er mars 1552, le Quart livre est censuré par les théologiens.",
+              "p12": "Le 7 janvier 1553, Rabelais résigne ses cures. Il meurt à Paris en avril 1553."
+            },
+            "imageAlt": "Portrait placé avec la notice de François Rabelais dans Transmission falucharde.",
+            "imageCaption": "Illustration extraite de Transmission falucharde, p.29 du PDF / p.28 imprimée.",
+            "imageAlt2": "Illustration ancienne figurant auprès de la notice sur François Rabelais.",
+            "imageCaption2": "Illustration extraite de Transmission falucharde, p.29 du PDF / p.28 imprimée."
+          },
+          "dijon": {
+            "title": "Code de la faluche Sciences Dijon 27_04_2024",
+            "edition": "Date d’édition non établie; la date du nom de fichier n’est pas traitée comme date de publication",
+            "source": "IV. Histoires — Rabelais. PDF p.11; pagination imprimée p.11.",
+            "paragraphs": {
+              "p01": "Né à Chinon en 1494, fils d’avocat, François RABELAIS entre à 16 ans chez les",
+              "p02": "Franciscains de Fontenay-Le-Comte qu’il quitte à 29 ans pour l’ordre des Bénédictins.",
+              "p03": "Moine-étudiant en droit, attaché à l’évêque de Poitiers, il opte bientôt pour la médecine à laquelle il s’initie à Montpellier. On le retrouve médecin-chef à l’Hôtel-Dieu de Lyon où il publie PANTAGRUEL en 1532, récit de hauts faits en apparence peu sérieux du fils du Géant GARGANTUA, héros de la littérature que diffusent les colporteurs.",
+              "p04": "Bien que la Sorbonne - alors faculté de Théologie - ait condamné le livre pour obscénité, son auteur est devenu médecin particulier de l'évêque de Paris, le cardinal du Bellay, qu’il accompagne dans ses déplacements à Rome. Entre deux voyages en Italie, il publie Gargantua en 1535 qui connaît le même succès et la même censure. F. Rabelais n’en est pas moins autorisé par le Pape à réintégrer l'ordre des Bénédictins avec le droit de pratiquer la médecine à l’exception de la chirurgie – l’église craignait de blesser les âmes en ouvrant les corps - ce qui ne l’empêche pas de pratiquer des dissections clandestines. Entre temps il avait obtenu du Saint-Père la légitimation de ses deux enfants, nés d’une veuve parisienne.",
+              "p05": "Poursuivant ses activités de médecin, d’ecclésiastique et d’écrivain, il donne une suite à son œuvre (le Tiers Livre et le Quart Livre) et meurt à Paris en 1553."
+            },
+            "imageAlt": "Portrait peint placé avec la notice de François Rabelais dans le livret Sciences Dijon.",
+            "imageCaption": "Illustration extraite de Code de la faluche Sciences Dijon 27_04_2024, p.11 du PDF et imprimée.",
+            "imageAlt2": "Gravure figurant à côté de la notice de François Rabelais dans le livret Sciences Dijon.",
+            "imageCaption2": "Illustration extraite de Code de la faluche Sciences Dijon 27_04_2024, p.11 du PDF et imprimée."
+          }
+        }
+      }
+    },
+    "heraldryIntro": "Dans les armoiries, les couleurs ont leur propre vocabulaire. Apprends à distinguer émaux, métaux et fourrures avant de lire un blason.",
+    "heraldryGuide": {
+      "eyebrow": "Petit guide de lecture",
+      "start": "Commencer à lire",
+      "sectionsLabel": "Lire les armoiries",
+      "illustrationCaption": "Écu composé pour cette page : l’azur et l’or sont des exemples d’émail et de métal, pas des armoiries historiques.",
+      "meaningTitle": "Que veut dire « émail » ?",
+      "meaningBroad": "Au sens large, « émail » peut désigner les couleurs des armoiries, y compris les métaux chez certains auteurs. Les fourrures sont parfois regroupées avec les couleurs, selon la terminologie choisie.",
+      "meaningNarrow": "Au sens plus précis, les émaux forment une famille distincte des métaux et des fourrures. C’est ce sens que suit la palette ci-dessous.",
+      "wordOrigin": "Le mot rappelle les couleurs des objets émaillés : c’est une analogie de vocabulaire, pas une indication sur la matière d’un blason.",
+      "paletteTitle": "La palette héraldique",
+      "paletteIntro": "La note du ministère de la Culture du 12 juillet 2001 présente cinq émaux et deux métaux usuels.",
+      "enamelsTitle": "Les émaux",
+      "metalsTitle": "Les métaux",
+      "colors": {
+        "gueules": { "name": "Gueules", "plain": "Rouge" },
+        "azur": { "name": "Azur", "plain": "Bleu" },
+        "sable": { "name": "Sable", "plain": "Noir" },
+        "sinople": { "name": "Sinople", "plain": "Vert" },
+        "pourpre": { "name": "Pourpre", "plain": "Violet pourpré" },
+        "or": { "name": "Or", "plain": "Jaune ou doré" },
+        "argent": { "name": "Argent", "plain": "Blanc ou argenté" }
+      },
+      "shadeNote": "Les nuances montrées ici servent uniquement à reconnaître les familles : les sources citées ne fixent pas ces valeurs numériques de couleur.",
+      "fursTitle": "Et les fourrures ?",
+      "fursIntro": "Les fourrures sont une troisième famille de remplissages héraldiques. La même note cite quatre formes :",
+      "furs": { "hermine": "Hermine", "contreHermine": "Contre-hermine", "vair": "Vair", "contreVair": "Contre-vair" },
+      "composeTitle": "Composer pour être lisible",
+      "composeText": "La note ministérielle conseille d’alterner métal et émail : éviter de placer un émail sur un autre émail, ou un métal sur un autre métal, aide à distinguer les figures du fond.",
+      "exampleLabel": "Exemple dessiné d’un métal sur un émail",
+      "exampleTitle": "De l’or sur de l’azur",
+      "exampleText": "Une figure jaune sur un fond bleu montre le contraste recherché. Cet exemple est une illustration, pas un blason attribué.",
+      "scopeNote": "Cette convention concerne la composition des armoiries. Elle ne définit ni les couleurs des filières ni la couture des rubans de la Faluche.",
+      "ribbonsLink": "Lire les rubans de la Faluche",
+      "sourcesTitle": "Sources et portée",
+      "sourcesIntro": "Ce guide reformule les définitions de l’article encyclopédique indiqué et les listes de la note ministérielle. La note s’adresse aux collectivités qui créent des armoiries ; elle est utilisée ici comme repère héraldique.",
+      "wikipediaSource": "« Émail (héraldique) », Wikipédia",
+      "wikipediaDetail": "Version du 26 août 2023 (oldid 207283507) ; définitions et analogie du terme reformulées. Licence :",
+      "ministrySource": "Ministère de la Culture, « Conseils pour la création d’armoiries par des collectivités »",
+      "ministryDetail": "Note du 12 juillet 2001, p. 2 : liste des émaux, métaux et fourrures, et conseil de contraste."
+    },
+    "ribbonIntro": "Une faluche se lit en deux parties : le ruban circulaire raconte les études ; les rubans sur le velours situent les villes et les engagements.",
+    "circularRibbon": "Le ruban circulaire",
+    "circularText": "Il porte les couleurs de la discipline principale et les emblèmes du cursus. Une discipline secondaire peut être indiquée par un ruban plus mince.",
+    "upperRibbons": "Les rubans supérieurs",
+    "upperText": "L’article X décrit notamment les rubans de ville de faculté, d’association, d’élu, de province et de ville de naissance.",
+    "ribbonLimit": "Les couleurs précises des provinces qui figuraient auparavant sur cette page ne sont pas établies par les trois PDF : elles ne sont plus présentées comme règles.",
+    "cityRibbon": "Ruban de ville de faculté",
+    "cityRibbonText": "Il porte les couleurs de la ville de faculté et un écusson. En cas de changement de ville, un second ruban et l’année du changement sont ajoutés.",
+    "associationRibbon": "Rubans d’association et de représentation",
+    "associationRibbonText": "Le ruban d’association indique la place occupée. Les représentants régionaux, nationaux, européens et internationaux portent les rubans prévus par l’article X selon leur mandat.",
+    "ribbonSearchPlaceholder": "Ville, association, élu…",
+    "electedRibbon": "Le ruban d’élu",
+    "provinceRibbon": "Le ruban de province",
+    "birthCityRibbon": "Le ruban de ville de naissance",
+    "ribbonGuide": {
+      "lead": "Une couleur, un écusson, un insigne : chaque élément donne un indice sur le parcours de la personne qui porte la faluche. Voici comment lire les rubans, du bord vers le velours.",
+      "sectionsLabel": "Parcours de lecture des rubans",
+      "readDiagram": "Lire la faluche",
+      "twoZonesHeading": "Deux espaces, deux récits",
+      "twoZonesText": "Le code distingue le ruban circulaire, autour de la coiffe, et le velours noir portant les rubans supérieurs et les insignes. Le premier suit le cursus ; les autres rendent visibles d’autres appartenances et fonctions.",
+      "photoAlt": "Vraie faluche photographiée de dessus, avec des rubans colorés cousus sur le velours noir et des écussons.",
+      "photoCaption": "Exemple photographique d’une faluche, qui ne sert pas de modèle de couture national.",
+      "sewingEyebrow": "Code national 137 · annexe 1",
+      "sewingHeading": "La couture, vue de dessus",
+      "sewingText": "L’annexe 1 « La couture » place sur un même dessin les rubans et écussons du velours. Chaque lettre est expliquée dans la section du ruban auquel elle se rapporte, à côté du dessin qui reste visible pendant la lecture.",
+      "sewingScope": "Le circulaire entoure la base de la faluche : il n’apparaît pas sur cette vue du velours. L’annexe complète la culture générale et précise qu’elle ne constitue pas un ajout à apprendre par cœur pour un baptême.",
+      "sewingSource": "Source : Code national de la Faluche, 137e anniversaire (2025), annexe 1 « La couture », p. 1 des annexes (p. 18 du PDF).",
+      "sewingAlt": "Dessin de l’annexe 1 du code national 137 : vue de dessus du velours avec les repères a à h des rubans et écussons, et les zones A à D.",
+      "sewingCaption": "Illustration extraite de l’annexe 1 du code national 137. Les lettres renvoient aux rubans et écussons listés dans le texte de l’annexe.",
+      "sewingMarkerLabel": "Repères de l’annexe 1",
+      "sewingZonesHeading": "Les zones A à D du velours",
+      "annexLetters": {
+        "a": "Ruban aux couleurs de la ville de faculté, surmonté de son écusson en toile (i).",
+        "b": "Ruban d’association.",
+        "b1": "Ruban d’un simple adhérent de l’association.",
+        "b2": "Ruban d’une personne élue ou cooptée au sein de l’association.",
+        "c": "Ruban des représentants d’associations nationales.",
+        "d": "Ruban d’élu étudiant.",
+        "e": "Couleur de la ville natale.",
+        "f": "Couleur de la province natale.",
+        "g": "Écusson de la ville natale.",
+        "h": "Écusson de la province natale.",
+        "i": "Écusson en toile de la ville de faculté, placé sur le ruban a.",
+        "A": "Échanges et cadeaux.",
+        "B": "Pin’s d’événements estudiantins.",
+        "C": "Partie personnelle (articles VIII §2 à 4 et X §4).",
+        "D": "Voyages estudiantins."
+      },
+      "circularOutsideDiagram": "Circulaire : autour de la base, hors de ce dessin",
+      "originEyebrow": "D’où ça vient ?",
+      "originHeading": "Pourquoi ces couleurs ?",
+      "originText": "L’article VI du code national 137 indique que les couleurs des disciplines ont été inspirées, à l’origine, par celles des toges doctorales et professorales des universités françaises. Le ruban permet ainsi de reconnaître la discipline étudiée, tandis que les signes cousus dessus retracent le cursus.",
+      "originLimit": "Le code ne date pas l’apparition de chaque ruban ni l’adoption de chaque couleur. La naissance de la faluche est racontée séparément dans la section Histoire.",
+      "historyLink": "Découvrir les origines de la faluche",
+      "upperHeading": "Sur le velours",
+      "circularQuestion": "Qu’étudie cette personne ?",
+      "circularBody": "Le circulaire prend la couleur de la discipline principale. En cas de double inscription, une discipline secondaire est indiquée par un ruban plus mince sur son bord supérieur.",
+      "circularDetail": "Le circulaire accueille aussi les emblèmes et les signes du cursus décrits à l’article VII. C’est la partie à lire pour comprendre la filière et le parcours d’études.",
+      "cityQuestion": "Où étudie-t-elle ?",
+      "cityBody": "Le ruban de ville de faculté porte les couleurs de la ville universitaire et un écusson. Il est perpendiculaire au ruban d’association.",
+      "cityDetail": "Lors d’un changement de ville, un autre ruban est ajouté en arrière du premier, avec l’écusson de la nouvelle ville et l’année du changement.",
+      "associationQuestion": "À quoi participe-t-elle ?",
+      "associationBody": "Le ruban d’association reprend ses couleurs et précise la place occupée par l’étudiant. Les rubans de représentation associative distinguent ensuite les mandats régionaux, nationaux, européens ou internationaux.",
+      "associationDetail": "À l’échelle nationale, le code distingue notamment le conseil d’administration, le bureau et la présidence par des variantes du ruban tricolore.",
+      "electedQuestion": "A-t-elle un mandat étudiant ?",
+      "electedBody": "Les élus des conseils portent un ruban jaune allant du frontal à l’occipital, avec une extrémité libre à l’arrière.",
+      "electedDetail": "Les insignes placés sur cette extrémité indiquent les mandats : grenouilles, tortues, initiales, étoiles ou glaive et balance selon le conseil et la fonction.",
+      "provinceQuestion": "De quelle province vient-elle ?",
+      "provinceBody": "Le ruban de province est un signe d’origine. L’article X prévoit qu’il soit surmonté de l’écusson en toile correspondant.",
+      "provinceDetail": "Le code national 137 ne donne pas, dans cet article, une liste de couleurs par province : leur correspondance reste à vérifier dans une source pertinente.",
+      "birthCityQuestion": "Dans quelle ville est-elle née ?",
+      "birthCityBody": "Le ruban de ville de naissance est distinct du ruban de la ville où la personne étudie. Il renvoie à la ville d’origine, avec l’écusson en toile correspondant.",
+      "birthCityDetail": "La ville de naissance et la ville d’études peuvent être différentes ; leurs rubans ne racontent donc pas la même chose."
+    },
+    "potagerLocalReference": "Code de la faluche Sciences Dijon 27_04_2024, rubrique XI, p. 45 imprimée. Date d’édition non établie."
+  },
+  "dijon": {
+    "cityIndexIntro": "Chaque ville possède ses usages et ses sources. Dijon est la première ville documentée dans cette section.",
+    "cityIndexEyebrow": "Ville documentée",
+    "cityIndexDescription": "Lire les particularités de Dijon ou s’entraîner avec le quiz local.",
+    "overviewIntro": "Explorez les usages locaux de Dijon, puis entraînez-vous à retrouver les mots du texte. Les autres villes pourront rejoindre ce parcours avec leurs propres sources.",
+    "choosePath": "Explorer Dijon",
+    "read": "Lire",
+    "practice": "S’entraîner",
+    "readDescription": "{{count}} particularités classées par filière ou groupe et accompagnées de leur source.",
+    "quizDescription": "Trois niveaux pour apprendre les particularités locales, mot après mot.",
+    "sourceIntro": "Corpus utilisé pour cette section :",
+    "intro": "Les 130 mentions de « Particularités Dijon », édition du 15/10/2025, sont présentées comme 123 particularités : les huit mentions IUT forment une seule particularité avec ses déclinaisons. Cherchez un mot ou suivez l’index.",
+    "warning": "Une particularité dijonnaise ne remplace pas une règle nationale. Les mentions « non officielle », « filière morte » et « à revoir » sont conservées.",
+    "searchPlaceholder": "Filière, insigne, usage local…",
+    "translationNote": "Le texte anglais résume la source française. La page citée contient la formulation complète.",
+    "tryQuiz": "Passer au quiz Dijon",
+    "resultCount_one": "{{count}} particularité trouvée",
+    "resultCount_other": "{{count}} particularités trouvées",
+    "groupIndex": "Accès aux groupes",
+    "rulesInGroup_one": "{{count}} particularité",
+    "rulesInGroup_other": "{{count}} particularités",
+    "officialLocal": "Section officielle de la source locale",
+    "viewSource": "Voir la source",
+    "quiz": {
+      "intro": "Retrouvez les mots des particularités de Dijon ou rédigez votre réponse, puis comparez-la au texte source. Chaque carte conserve sa progression par niveau et par langue.",
+      "scope": "Quiz fondé sur « Particularités Dijon » (15/10/2025). Les entrées non officielles, à revoir ou de filières inactives et la mention « Pas de particularité » sont exclues. Les thèmes sont des aides de lecture, pas des règles supplémentaires.",
+      "level1": "Filière ou groupe et thème visibles",
+      "level2": "Filière ou groupe visible",
+      "level3": "Aucun indice initial",
+      "groupField": "Filière ou groupe",
+      "ruleField": "Particularité",
+      "topicLabel": "Thème",
+      "guessLabel": "Un mot, plusieurs mots ou une phrase",
+      "guessHelp": "Les mots présents dans la particularité se dévoilent ; les autres sont ignorés.",
+      "feedback": {
+        "empty": "Écrivez au moins un mot.",
+        "alreadyTried": "Ces mots ont déjà été trouvés.",
+        "noMatch": "Aucun nouveau mot de la particularité trouvé.",
+        "wordsFound_one": "{{count}} nouveau mot trouvé !",
+        "wordsFound_other": "{{count}} nouveaux mots trouvés !"
+      },
+      "written": {
+        "title": "Réponse rédigée",
+        "help": "Rédigez ce que vous retenez. Votre réponse reste à valider jusqu’à ce que vous la compariez au texte source et décidiez vous-même.",
+        "inputLabel": "Ma réponse",
+        "submit": "Mettre ma réponse à valider",
+        "empty": "Écrivez une réponse avant de l’envoyer.",
+        "submitted": "Réponse placée à valider.",
+        "compare": "Comparer avec le texte source",
+        "reference": "Texte source",
+        "accept": "Je valide ma réponse",
+        "reject": "À corriger",
+        "accepted": "Réponse validée.",
+        "rejected": "Réponse à corriger.",
+        "status": { "pending": "À valider", "accepted": "Validée", "rejected": "À corriger" }
+      },
+      "readRules": "Lire toutes les particularités et leurs sources",
+      "topics": { "insignes": "Insignes", "rubans": "Rubans", "fonctionnement": "Fonctionnement", "filieres": "Filières", "emblemes": "Emblèmes" }
+    }
+  },
+  "folklore": {
+    "guide": {
+      "eyebrow": "D’autres manières de vivre la vie étudiante",
+      "indexIntro": "Des confréries, des coiffes, des blouses et des groupes musicaux : neuf traditions à explorer au-delà de la faluche.",
+      "indexScope": "Ces pratiques ne forment pas un code commun. Chaque page situe un exemple, ses signes visibles et ce que les sources permettent réellement d’affirmer.",
+      "france": "En France",
+      "europe": "En Europe",
+      "related": "À relier avec",
+      "imageSource": {
+        "booklet": "Image reproduite du livret local, p. {{pages}} du PDF.",
+        "diagram": "Schéma original établi d’après le livret local, p. {{pages}} du PDF."
+      },
+      "back": "Tous les folklores",
+      "onThisPage": "Sur cette page",
+      "sourcesHeading": "Sources pour aller plus loin",
+      "localSource": "Livret « Code de la faluche Sciences Dijon 27_04_2024.pdf », chapitre « Autres folklores », p. {{pages}} du PDF. Date d’édition non établie.",
+      "continue": "Continuer la découverte",
+      "next": "À découvrir ensuite",
+      "bitard": {
+        "summary": "À Poitiers, un ordre étudiant, une semaine de fête et une chasse légendaire.",
+        "intro": "À Poitiers, l’Ordre du Vénéré Bitard (Loué soit-il !) entretient un folklore étudiant fait de récits, de capes, de fanfare et de rencontres. Son Bitard est un être légendaire, au centre d’une chasse rituelle.",
+        "imageAlt": "Membres de l’Ordre du Vénéré Bitard portant faluches et capes lors d’une rencontre à Poitiers",
+        "imageCaption": "Faluches et capes rendent visible le folklore de l’ordre.",
+        "origins": {
+          "title": "Une histoire poitevine",
+          "text": "L’ordre se forme dans les années 1920 autour d’un imaginaire étudiant inspiré de Rabelais et des récits de chasse au Bitard. La légende situe cette créature près de Poitiers ; elle fait partie du folklore, pas de l’histoire naturelle. Une étude historique de Manuel Ségura retrace l’évolution de l’ordre et de ses liens avec les associations étudiantes de la ville."
+        },
+        "week": {
+          "title": "La Semaine estudiantine",
+          "text": "Chaque printemps, la Semaine estudiantine anime Poitiers, appelée « Bitardbourg » pendant les festivités. Le programme associe rencontres, musique et lieux emblématiques de la ville. La chasse au Bitard en est un temps fort : dans le récit de l’ordre, la personne qui retrouve le Vénéré devient Grand Bitardier. Les étapes exactes changent selon les années."
+        },
+        "roles": {
+          "title": "Novices et dignitaires",
+          "text": "Le vocabulaire de l’ordre distingue plusieurs places. Ces noms sont ceux décrits par le livret local et par une présentation de l’ordre publiée en 2008 ; les modalités actuelles d’entrée ou de nomination sont à vérifier auprès de l’ordre.",
+          "points": {
+            "novice": "Les novices découvrent les usages de l’ordre.",
+            "dignitaries": "Les chevaliers et commandeurs figurent parmi les dignitaires ; le Grand Maistre dirige l’ordre dans les descriptions consultées.",
+            "council": "Le Grand Bitardier est lié à la chasse ; le Grand Chantre, le Grand Escriturier, le Grand Intendant et le Grand Argentier ont des fonctions nommées dans le livret local."
+          }
+        },
+        "dress": {
+          "title": "La cape et la faluche",
+          "text": "La cape colorée rend les fonctions visibles : la présentation de 2008 décrit notamment le blanc des novices, le rouge des chevaliers et le bleu du Grand Maistre. Les membres portent aussi la faluche. Le Code national de la Faluche, 137e anniversaire (2025), article XI, indique que la forme tourangelle au circulaire souple est notamment portée par des membres de l’ordre ; ce lien vestimentaire ne confond pas l’ordre avec la faluche."
+        }
+      },
+      "basochards": {
+        "imageAlt": "Balance de justice et masque de théâtre dans une illustration de la Basoche",
+        "imageCaption": "Le droit et le théâtre, deux repères de la Basoche.",
+        "summary": "De la Basoche des juristes aux spectacles étudiants.",
+        "intro": "Un nom hérité des gens de justice, repris par des étudiants pour jouer avec les codes du droit et du théâtre.",
+        "roots": {
+          "title": "La Basoche historique",
+          "text": "Sous l’Ancien Régime, la Basoche rassemblait des clercs et praticiens de justice. Ses membres élisaient un « roi » et cultivaient les farces et représentations théâtrales. Plusieurs basoches ont existé : il ne s’agit pas d’une seule organisation étudiante restée identique jusqu’à aujourd’hui."
+        },
+        "today": {
+          "title": "Des reprises contemporaines",
+          "text": "À Rouen, des étudiants en droit ont créé en 2016 un spectacle appelé « La Basoche ». Les Basochards y rapprochent étudiants, enseignants et professionnels par des scènes humoristiques. C’est un exemple actuel de reprise du nom et de l’esprit théâtral."
+        },
+        "scope": {
+          "title": "Et à Poitiers ?",
+          "text": "Le livret dijonnais évoque aussi un « Royaume de la Basoche » à Poitiers et une histoire liée au sacre de Bokassa en 1977. Faute de source indépendante vérifiée pour cet épisode, il reste ici un récit rapporté, pas un fait établi."
+        }
+      },
+      "gadzarts": {
+        "imageAlt": "Élèves des Arts et Métiers portant des biaudes décorées",
+        "imageCaption": "Des biaudes décorées lors d’une rencontre des Arts et Métiers.",
+        "summary": "La communauté des Arts et Métiers, sa biaude et son uniforme.",
+        "intro": "Les Gadzarts forment la communauté étudiante et diplômée des Arts et Métiers, avec ses propres mots, vêtements et cérémonies.",
+        "community": {
+          "title": "Une communauté d’école",
+          "text": "« Gadzart » désigne les élèves et anciens élèves des Arts et Métiers. Les promotions, les chants et la transmission entre générations occupent une place importante dans leur vie collective."
+        },
+        "dress": {
+          "title": "La biaude et l’uniforme",
+          "text": "La biaude est une blouse associée à ce folklore ; l’uniforme en est un autre signe visible. Les deux apparaissent lors des cérémonies d’accueil des nouvelles promotions. Il ne faut pas confondre cette biaude avec la blouse troyenne décrite sur la page voisine."
+        },
+        "campuses": {
+          "title": "Des pratiques selon les campus",
+          "text": "Les cérémonies ne suivent pas partout le même calendrier ni le même nom. Le compte rendu des Arts et Métiers de 2019 décrit des baptêmes sur plusieurs campus, une journée d’engagement à Bordeaux et des « fignos » ailleurs."
+        }
+      },
+      "blouse": {
+        "imageAlt": "Schéma d’une blouse peinte montrant la poitrine, les manches et les poches",
+        "imageCaption": "Une blouse pensée comme un support de parcours et de liens.",
+        "summary": "Une blouse peinte qui raconte le parcours de son porteur.",
+        "intro": "À Troyes, une pratique de blouse personnalisée est décrite dans le livret de Sciences Dijon. Elle appartient à un contexte local.",
+        "origin": {
+          "title": "Une transmission locale",
+          "text": "Le livret attribue l’arrivée de cette blouse à une transmission depuis Belfort par une personne appelée Willou. Cette origine n’a pas été recoupée ; elle est conservée comme témoignage local. La blouse y est achetée par son porteur, puis personnalisée."
+        },
+        "layout": {
+          "title": "Ce que raconte la blouse",
+          "text": "Les emplacements décrits servent à relire le parcours et les liens du porteur :",
+          "points": {
+            "chest": "Sur la poitrine : cursus et écusson de promotion, avec un compteur d’années d’études.",
+            "pockets": "Sur les poches basses : noms des fillots et des parrains ou marraines de blouse.",
+            "sleeves": "Sur les bras : ville d’attache et villes d’études.",
+            "back": "Dans le dos : un dessin personnel, surmonté d’un surnom."
+          }
+        },
+        "scope": {
+          "title": "Des usages à vérifier sur place",
+          "text": "Le livret présente aussi le fait de peindre les inscriptions et de ne pas laver, prêter ou fermer la blouse comme des usages troyens. Leur portée actuelle n’est pas précisée ; ils ne sont pas présentés comme des règles valables pour toutes les blouses."
+        }
+      },
+      "germany": {
+        "imageAlt": "Trois coiffes colorées de sociétés étudiantes allemandes",
+        "imageCaption": "Les couleurs et les coiffes varient selon les associations.",
+        "summary": "Associations étudiantes, couleurs, coiffes et parfois Mensur.",
+        "intro": "Les Studentenverbindungen réunissent des étudiants autour d’une association, de couleurs et de traditions qui varient selon le groupe.",
+        "groups": {
+          "title": "Une pluralité d’associations",
+          "text": "« Studentenverbindung » désigne une association étudiante, pas un groupe unique. Chaque association peut avoir son histoire, ses signes et ses pratiques ; certaines ne portent pas de couleurs."
+        },
+        "dress": {
+          "title": "Couleurs et coiffes",
+          "text": "De nombreuses associations portent un ruban aux couleurs du groupe et une coiffe, souvent appelée Mütze. Le livret dijonnais montre aussi d’autres formes de coiffes, mais elles ne constituent pas une liste exhaustive."
+        },
+        "mensur": {
+          "title": "La Mensur n’est pas universelle",
+          "text": "Certaines associations pratiquent la Mensur, une escrime étudiante ritualisée. D’autres la refusent ou ne l’imposent pas : on ne peut pas en faire un trait de toutes les Studentenverbindungen."
+        }
+      },
+      "italy": {
+        "imageAlt": "Feluca noire décorée d’insignes et de cordons",
+        "imageCaption": "Une feluca, coiffe du folklore goliardique italien.",
+        "summary": "La Goliardia italienne et la feluca des fêtes étudiantes.",
+        "intro": "La Goliardia regroupe des formes de sociabilité et de fête étudiantes ; la feluca en est une coiffe bien documentée.",
+        "goliardia": {
+          "title": "Fêtes et satire",
+          "text": "Les archives de l’Université de Bologne conservent des photographies de fêtes de matricules, de défilés et de groupes goliardiques du XXe siècle. Elles montrent une tradition collective et festive, dont les formes changent selon les lieux et les époques."
+        },
+        "feluca": {
+          "title": "La feluca",
+          "text": "La feluca est une coiffe liée à cette culture étudiante. Dans les archives bolonaises, une photographie de 1951 montre trois étudiantes qui la portent lors d’une fête de matricules."
+        },
+        "scope": {
+          "title": "D’autres coiffes ?",
+          "text": "Le livret dijonnais cite aussi l’orsina et le zucchetto, mais son auteur exprime lui-même une incertitude. Leur place et leur fréquence ne sont pas établies ici."
+        }
+      },
+      "belgium": {
+        "imageAlt": "Calotte étudiante belge brodée",
+        "imageCaption": "Une calotte brodée, parmi les coiffes étudiantes belges.",
+        "summary": "Deux coiffes connues, la penne et la calotte.",
+        "intro": "La Belgique étudiante ne se résume pas à une seule coiffe : penne et calotte racontent des milieux et des parcours différents.",
+        "penne": {
+          "title": "La penne",
+          "text": "À l’ULB, la penne est une casquette à visière longue ou courte remise après le baptême dans certains cercles folkloriques. L’université précise que d’autres cercles s’ouvrent sans baptême."
+        },
+        "calotte": {
+          "title": "La calotte",
+          "text": "À l’UCLouvain, la calotte est un signe d’appartenance et de parcours étudiant. L’université situe sa création en 1895 dans un milieu catholique et décrit aujourd’hui une coiffe chargée de symboles personnels et collectifs."
+        },
+        "scope": {
+          "title": "Deux histoires, pas une frontière absolue",
+          "text": "Opposer simplement « penne laïque » et « calotte catholique » résume leur contexte d’origine, mais ne décrit pas toute la diversité des cercles et des usages actuels."
+        }
+      },
+      "spainPortugal": {
+        "imageAlt": "Groupe de musiciens étudiants jouant de la guitare",
+        "imageCaption": "La musique est au cœur de la vie des tunas.",
+        "summary": "Des groupes étudiants qui chantent et jouent de la musique.",
+        "intro": "En Espagne et au Portugal, les tunas relient musique, vie étudiante, costumes et voyages, avec des histoires locales distinctes.",
+        "music": {
+          "title": "Des collectifs musicaux",
+          "text": "Une tuna est un groupe musical étudiant. Chants, instruments et prestations publiques comptent davantage ici qu’une coiffe unique. Les pratiques d’accueil varient selon les groupes."
+        },
+        "spain": {
+          "title": "Un exemple espagnol : Salamanque",
+          "text": "La Tuna Universitaria de Salamanca rattache son histoire aux anciens étudiants chanteurs appelés sopistas. Elle situe des traces de sa propre activité à la fin du XIXe siècle, dont un voyage à Coimbra en 1889."
+        },
+        "portugal": {
+          "title": "Un exemple portugais : Coimbra",
+          "text": "La Tuna Académica de l’Université de Coimbra a été fondée officiellement en 1888. Sa propre histoire la présente comme une association culturelle dédiée à la musique, avec des concerts et des voyages."
+        }
+      },
+      "poland": {
+        "imageAlt": "Czapka étudiante polonaise bleue avec visière",
+        "imageCaption": "Une czapka à visière, exemple de coiffe étudiante polonaise.",
+        "summary": "La czapka, une coiffe étudiante dont la forme dépend du milieu.",
+        "intro": "La czapka étudiante polonaise n’est pas un modèle unique porté par tous les étudiants. L’exemple de la SGGW montre une tradition précise.",
+        "cap": {
+          "title": "Une coiffe d’établissement",
+          "text": "Le musée de la SGGW à Varsovie décrit une casquette étudiante en velours, avec visière, issue de la tradition de l’école. Elle servait de signe d’appartenance à la communauté académique."
+        },
+        "colors": {
+          "title": "Des couleurs et des signes",
+          "text": "Autrefois, les couleurs du bandeau distinguaient les trois plus anciennes facultés de la SGGW : brun pour l’agriculture, vert pour la forêt et gris pour l’horticulture. Un petit insigne métallique pouvait indiquer la faculté."
+        },
+        "today": {
+          "title": "Un usage devenu surtout symbolique",
+          "text": "Selon le musée, le port quotidien a largement disparu. La coiffe subsiste dans des cérémonies et peut être remise aux docteurs honoris causa de l’établissement. Cet exemple ne décrit pas toutes les universités polonaises."
+        }
+      }
+    }
+  },
+  "status": {
+    "official": "Officielle",
+    "unofficial": "Non officielle",
+    "review": "À revoir",
+    "inactive": "Filière morte",
+    "conflict": "À confirmer",
+    "historical": "Historique · non courant"
+  },
+  "quiz": {
+    "chooseTitle": "Choisir un quiz",
+    "chooseIntro": "Deux catalogues, trois niveaux et des indices à votre rythme. Chaque carte garde ses propres réponses.",
+    "emblemesDescription": "Retrouvez l’emblème et ses couleurs avec plus ou moins d’indices sur la filière et la matière.",
+    "insignesDescription": "Retrouvez le nom et la signification avec plus ou moins d’indices sur la catégorie.",
+    "instructions": "Choisissez un niveau et une carte. Proposez des mots, demandez une lettre ou affichez la solution. Votre progression est conservée par niveau et par langue.",
+    "chooseLevel": "Niveau de difficulté",
+    "level": "Niveau {{number}}",
+    "emblemesLevel1": "Matière, filière et image visibles",
+    "emblemesLevel2": "Matière et filière visibles",
+    "emblemesLevel3": "Aucun indice initial",
+    "insignesLevel1": "Catégorie et image visibles",
+    "insignesLevel2": "Catégorie visible",
+    "insignesLevel3": "Aucun indice initial",
+    "progress": "Cartes complétées : {{count}} / {{total}}",
+    "chooseCard": "Choisir une carte",
+    "cardNumber": "Carte {{number}}",
+    "completedLabel": "terminée",
+    "solutionLabel": "solution affichée",
+    "imageClue": "Illustration de l’élément à retrouver",
+    "activeCard": "Carte sélectionnée",
+    "cardComplete": "Carte terminée. Vous pouvez la recommencer ou en choisir une autre.",
+    "solutionComplete": "Solution affichée. Vous pouvez recommencer cette carte ou en choisir une autre.",
+    "persistenceUnavailable": "La progression ne peut pas être enregistrée sur cet appareil.",
+    "guessLabel": "Un mot à proposer",
+    "submit": "Valider",
+    "hint": "Indice : une lettre",
+    "hintRevealed": "Une lettre de plus est affichée.",
+    "solution": "Voir la solution",
+    "solutionRevealed": "Solution affichée.",
+    "resetCard": "Recommencer cette carte",
+    "nextCard": "Carte suivante",
+    "resetAll": "Tout recommencer",
+    "oneWord": "Saisissez un seul mot.",
+    "alreadyTried": "Mot déjà proposé pour cette carte.",
+    "noMatch": "Ce mot ne figure pas sur cette carte.",
+    "correct": "Mot trouvé !",
+    "fieldEmbleme0": "Filière",
+    "fieldEmbleme1": "Emblème",
+    "fieldEmbleme2": "Couleur",
+    "fieldEmbleme3": "Matière",
+    "fieldInsigne0": "Insigne",
+    "fieldInsigne1": "Signification",
+    "fieldInsigne2": "Catégorie"
+  },
+  "materials": {
+    "satin": "Satin",
+    "velours": "Velours",
+    "variable": "Variable"
   }
 }

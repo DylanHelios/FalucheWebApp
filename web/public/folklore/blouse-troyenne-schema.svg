@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Schéma de blouse troyenne peinte</title>
+  <desc id="desc">Une blouse blanche avec motifs peints sur la poitrine, les poches et les manches.</desc>
+  <rect width="720" height="480" fill="#f4ecd8"/>
+  <path d="M34 34h652v412H34z" fill="none" stroke="#c5a059" stroke-width="2"/>
+  <path d="M54 54h612v372H54z" fill="none" stroke="#d4c5a9"/>
+  <path d="M305 110l-51 19-57 47-27 127 59 18 27-80v153h208V241l27 80 59-18-27-127-57-47-51-19-55 34z" fill="#fffdf8" stroke="#2c2c2c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M305 110l55 34 55-34m-55 34v249" fill="none" stroke="#c5a059" stroke-width="3"/>
+  <path d="M274 146l43 29m129-29l-43 29" stroke="#d4c5a9" stroke-width="2"/>
+  <path d="M281 213h49v43h-49zm109 0h49v43h-49zM277 306h55v58h-55zm111 0h55v58h-55z" fill="#f4ecd8" stroke="#800020" stroke-width="2"/>
+  <path d="M294 227l22 16m-22 0l22-16m86 0l12-11 12 11-12 16z" fill="none" stroke="#800020" stroke-width="3"/>
+  <path d="M287 327q17-14 35 8m76 0q17-14 35 8" fill="none" stroke="#800020" stroke-width="3"/>
+  <path d="M212 199l20 8m265-8l-20 8" stroke="#c5a059" stroke-width="6" stroke-linecap="round"/>
+  <path d="M125 148h60m350 0h60M125 378h100m270 0h100" stroke="#c5a059" stroke-width="2"/>
+  <circle cx="149" cy="148" r="5" fill="#800020"/><circle cx="571" cy="148" r="5" fill="#800020"/>
+</svg>

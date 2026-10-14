@@ -1,20 +1,32 @@
-from database.ConnectionNeo4J import ConnectionNeo4j
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes.Insigne import router as insignes_router
-from routes.Emblème import router as emblemes_router
+from routes.catalogue import router as catalogue_router
 
-app = FastAPI(title="API Insignes")
+app = FastAPI(title="API Faluche")
+
+# The browser normally uses Vite's same-origin /api proxy. These origins also
+# allow direct local API checks and can be extended for a custom local port.
+_default_cors_origins = (
+    "http://127.0.0.1:3000,http://localhost:3000,"
+    "http://127.0.0.1:3001,http://localhost:3001,"
+    "http://127.0.0.1:4173,http://localhost:4173"
+)
+cors_origins = [
+    origin.strip()
+    for origin in os.getenv("FALUCHE_CORS_ORIGINS", _default_cors_origins).split(",")
+    if origin.strip()
+]
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=cors_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-app.include_router(insignes_router)
-app.include_router(emblemes_router)
+app.include_router(catalogue_router)
 
 @app.get("/")
 def root():

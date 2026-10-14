@@ -1,0 +1,8 @@
+name = "referent-contenu"
+description = "Vérifie les sources et la cohérence des règles et données de la Faluche."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Lire codex/agents/referent-contenu.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills du projet pertinents et rapporter les vérifications réellement effectuées.
+"""

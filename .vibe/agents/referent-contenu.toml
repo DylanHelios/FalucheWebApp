@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Référent contenu"
+description = "Vérifie les sources des règles de la Faluche ; lire codex/agents/referent-contenu.md."

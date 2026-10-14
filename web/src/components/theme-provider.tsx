@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react"
+import { readBrowserPreference, writeBrowserPreference } from "@/lib/browser-storage"
 
 type Theme = "dark" | "light" | "system"
 
@@ -27,32 +28,48 @@ export function ThemeProvider({
   ...props
 }: ThemeProviderProps) {
   const [theme, setTheme] = useState<Theme>(
-    () => (localStorage.getItem(storageKey) as Theme) || defaultTheme
+    () => {
+      const storedTheme = readBrowserPreference(storageKey)
+      return storedTheme === "light" || storedTheme === "dark" || storedTheme === "system"
+        ? storedTheme
+        : defaultTheme
+    }
   )
 
   useEffect(() => {
+    if (typeof window === "undefined") return
     const root = window.document.documentElement
 
-    root.classList.remove("light", "dark")
+    const applyTheme = (resolvedTheme: "light" | "dark") => {
+      root.classList.remove("light", "dark")
+      root.classList.add(resolvedTheme)
+    }
 
     if (theme === "system") {
-      const systemTheme = window.matchMedia("(prefers-color-scheme: dark)")
-        .matches
-        ? "dark"
-        : "light"
+      if (typeof window.matchMedia !== "function") {
+        applyTheme("light")
+        return
+      }
 
-      root.classList.add(systemTheme)
+      const media = window.matchMedia("(prefers-color-scheme: dark)")
+      const updateSystemTheme = () => applyTheme(media.matches ? "dark" : "light")
+      updateSystemTheme()
+
+      if (typeof media.addEventListener === "function" && typeof media.removeEventListener === "function") {
+        media.addEventListener("change", updateSystemTheme)
+        return () => media.removeEventListener("change", updateSystemTheme)
+      }
       return
     }
 
-    root.classList.add(theme)
+    applyTheme(theme)
   }, [theme])
 
   const value = {
     theme,
     setTheme: (theme: Theme) => {
-      localStorage.setItem(storageKey, theme)
       setTheme(theme)
+      writeBrowserPreference(storageKey, theme)
     },
   }
 

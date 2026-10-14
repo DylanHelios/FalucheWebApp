@@ -1,0 +1,8 @@
+name = "testeur-unitaire"
+description = "Conçoit et exécute des tests ciblés pour les comportements modifiés."
+model = "gpt-6-luna"
+model_reasoning_effort = "high"
+developer_instructions = """
+Lire codex/agents/testeur-unitaire.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills du projet pertinents et rapporter les vérifications réellement effectuées.
+"""
