@@ -186,6 +186,11 @@ pyrightconfig.json
 
 ### Web / React (scopé sur /web) ###
 
+# Le motif Python global `lib/` ne doit pas masquer ces modules front requis.
+!/web/src/lib/
+!/web/src/lib/browser-storage.ts
+!/web/src/lib/utils.ts
+
 # Dépendances
 /web/node_modules/
 /web/bower_components/

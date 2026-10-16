@@ -1,0 +1,8 @@
+name = "developpeur"
+description = "Implémente des changements ciblés dans le front, l’API et leurs contrats."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Lire codex/agents/developpeur.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills du projet pertinents et rapporter les vérifications réellement effectuées.
+"""

@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Planificateur"
+description = "Prépare un plan ; lire codex/agents/planificateur.md."

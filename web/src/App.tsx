@@ -1,37 +1,20 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom"
+import { lazy } from "react"
+import { BrowserRouter, Route, Routes } from "react-router-dom"
 import { ThemeProvider } from "@/components/theme-provider"
 import { SidebarProvider } from "@/components/ui/sidebar"
+import Layout from "@/components/layout/Layout"
+import { siteRoutes } from "@/site-map"
+import { pageLoaders } from "@/routing/page-loaders"
 import "./i18n"
 
-import Layout from "./components/layout/Layout"
-import Home from "./pages/home/Home"
-
-import Insigne from "./pages/insignes/Insigne"
-import InsignesCirculaire from "./pages/insignes/circulaire/InsigneCirculaire"
-import InsignesAutodecerne from "./pages/insignes/autodecerne/InsigneAutodecerne"
-import InsignesCroix from "./pages/insignes/croix/InsigneCroix"
-import InsignesPartenaire from "./pages/insignes/partenaire/InsignePartenaire"
-import InsignesElu from "./pages/insignes/élu/InsignesElu"
-import InsignesRegion from "./pages/insignes/region/InsignesRegion"
-
-import Embleme from "./pages/emblèmes/Embleme"
-import EmblemeSatin from "./pages/emblèmes/satin/EmblemeSatin"
-import EmblemeVelour from "./pages/emblèmes/velour/EmblemeVelour"
-import QuizEmblemesPage from "./pages/quiz/QuizEmblemes"
-import QuizInsignesPage from "./pages/quiz/QuizInsignes"
-
-
-import HistoryPotager from "./pages/potager/history/HistoryPotager"
-import InsignesPotager from "./pages/potager/Insigne/InsignePotager"
-
-import Heraldique from "./pages/heraldique/Heraldique"
-
-import Bacchus from "./pages/histoire/bacchus/Bacchus"
-import Gambrinus from "./pages/histoire/gambrinus/Gambrinus"
-import ProvincesPage from "./pages/ruban/Region"
+const routeComponents = Object.fromEntries(siteRoutes.map(({ path }) => {
+  const loadPage = pageLoaders[path]
+  if (!loadPage) throw new Error(`Missing page module for ${path}`)
+  return [path, lazy(loadPage)]
+}))
 
 export default function App() {
-  return (
+  /*return (
     <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
       <SidebarProvider>
         <BrowserRouter basename="/proxy.php/quizz">
@@ -67,5 +50,11 @@ export default function App() {
         </BrowserRouter>
       </SidebarProvider>
     </ThemeProvider>
-  )
+  )*/
+  return <BrowserRouter><ThemeProvider defaultTheme="light" storageKey="faluche-theme"><SidebarProvider><Routes><Route element={<Layout />}>
+    {siteRoutes.map(({ path }) => {
+      const Page = routeComponents[path]
+      return <Route key={path} path={path} element={<Page />} />
+    })}
+  </Route></Routes></SidebarProvider></ThemeProvider></BrowserRouter>
 }

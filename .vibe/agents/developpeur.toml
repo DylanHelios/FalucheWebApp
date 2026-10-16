@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Développeur"
+description = "Implémente un changement ; lire codex/agents/developpeur.md."

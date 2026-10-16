@@ -2,6 +2,7 @@
   "sidebar": {
     "title": "The Faluche",
     "discover": "Discover",
+    "more": "More to explore",
     "history": {
       "label": "History of the faluche",
       "origins": "Origins",
@@ -76,5 +77,1124 @@
     "unknown": "An unknown error occurred",
     "occurred": "An error occurred",
     "retry": "Retry"
+  },
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "actors": "People of the Faluche",
+    "origins": "Origins",
+    "evolution": "Evolution",
+    "traditions": "Traditions",
+    "bacchus": "Bacchus",
+    "gambrinus": "Gambrinus",
+    "insignes": "Insignia",
+    "emblemes": "Emblems",
+    "quiz": "Quiz",
+    "quizEmblemes": "Emblem quiz",
+    "quizInsignes": "Insignia quiz",
+    "dijon": "Dijon",
+    "localParticularities": "City particularities",
+    "dijonParticularities": "Dijon particularities",
+    "dijonQuiz": "Dijon quiz",
+    "couleurs": "Field colours",
+    "sciences": "Sciences",
+    "lettres": "Literature",
+    "commerce": "Business",
+    "technique": "Technology",
+    "potager": "Potager",
+    "potagerHistory": "History of the potager",
+    "potagerInsignes": "Potager insignia",
+    "ordres": "The orders",
+    "tocards": "Order of the Tocards",
+    "geraldines": "Order of the Géraldines",
+    "lucioles": "Order of the Lucioles",
+    "faluches": "Types of faluche",
+    "lilloise": "Lille faluche",
+    "montpellieraines": "Montpellier faluche",
+    "perpignanaise": "Perpignan faluche",
+    "tourangelle": "Touraine faluche",
+    "marseillaise": "Marseille faluche",
+    "alsacienne": "Alsace faluche",
+    "rubans": "Ribbons",
+    "heraldique": "Heraldry",
+    "folklore": "Other folklore",
+    "bitard": "Order of the Vénéré Bitard",
+    "basochards": "Basochards",
+    "gadzarts": "Gadzarts",
+    "blouse": "Troyes blouse",
+    "germany": "Germany",
+    "italy": "Italy",
+    "belgium": "Belgium",
+    "spainPortugal": "Spain and Portugal",
+    "poland": "Poland",
+    "rabelais": "Rabelais"
+  },
+  "actors": {
+    "eyebrow": "The community and its roles",
+    "intro": "Who joins the faluchards, who supports a baptism, and who looks after traditions? Seven figures explain the people around the Faluche, the cross offices and honoris causa recognition.",
+    "indexLabel": "Jump to a role",
+    "readingNote": "The first stages help navigate the roles: someone may remain a sympathisant. PM, GC and GM involve separate choices. Honoris causa is a separate recognition, not a baptism stage.",
+    "readRole": "Explore this role",
+    "backToIndex": "All the people",
+    "detailIndexLabel": "On this page",
+    "relatedLabel": "Explore related roles",
+    "roles": {
+      "sympathisant": {
+        "group": "Around the community",
+        "title": "Sympathisant",
+        "lead": "Discover the Faluche, meet its members and enjoy time with them.",
+        "pageLead": "A sympathisant joins faluchard gatherings to meet people, discover traditions and enjoy their company.",
+        "sections": {
+          "meaning": {
+            "title": "A place in the community",
+            "text": "A student or non-student may enjoy faluchards’ company and take part in their events without wearing a faluche. They can join community life without preparing for baptism."
+          },
+          "moments": {
+            "title": "Discover at your own pace",
+            "text": "Conversations, gatherings and events offer a way to meet people and discover the folklore. No learning programme, distinctive sign or baptism duty is specified for a sympathisant."
+          },
+          "transition": {
+            "title": "Choosing to go further",
+            "text": "A sympathisant becomes an impétrant by asking a faluchard to become their parrain. They then start learning traditions and preparing for baptism. In Dijon, an impétrant has at least one parrain or marraine; having been a sympathisant first is not mandatory."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossary, pp. 8–9 (edition unverified). National Code of the Faluche, 137th anniversary (2025): term not specified.",
+        "scope": "The transition into impétrance describes the journey requested here; it is not a quotation from the Dijon glossary."
+      },
+      "impetrant": {
+        "group": "Preparing",
+        "title": "Impétrant",
+        "lead": "Learn the traditions and prepare for baptism to receive a faluche.",
+        "pageLead": "An impétrant wants to join the faluchard community and prepares for baptism with a parrain or marraine.",
+        "sections": {
+          "meaning": {
+            "title": "Beginning preparation",
+            "text": "An impétrant is a student learning Faluche traditions. In Dijon they have at least one parrain or marraine. Asking for this support marks, in this journey, the move from discovery to baptism preparation."
+          },
+          "learning": {
+            "title": "What they learn",
+            "text": "Their PM teaches the code, traditions and songs. They also discover how a faluche records a course of study and student life. The history of the crosses helps explain the folklore but does not have to be memorised for baptism."
+          },
+          "support": {
+            "title": "Preparation tailored to the person",
+            "text": "The PM learns their personality and limits, helps with songs, and checks that they feel ready. The GC can connect impétrants with the GM. Preparation and possible games are not a uniform national list of tests."
+          },
+          "baptism": {
+            "title": "Baptism and what follows",
+            "text": "After impétrants declare themselves, the GM organises their baptism within a reasonable period of four to six months at most. The GM or a legitimate representative baptises the cap under the elders’ supervision, and the oath is recited at the end. A student wearing their baptised faluche is then a faluchard."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossary, p. 8 (edition unverified); National Code of the Faluche, 137th anniversary (2025), article XIV, annex introduction, annex 2 (2021 version, p. 2) and annex 3 (pp. 5–6).",
+        "scope": "The minimum of one PM comes from the Dijon glossary; PM and GM responsibilities come from the national annexes."
+      },
+      "faluchard": {
+        "group": "After baptism",
+        "title": "Faluchard",
+        "lead": "Wear a faluche after baptism and record a student story on it.",
+        "pageLead": "A faluchard wears a baptised faluche, a visible record of their path and a sign of belonging.",
+        "sections": {
+          "meaning": {
+            "title": "After baptism",
+            "text": "A faluchard is a student who has worn their faluche since baptism. In Dijon, someone wearing an unbaptised cap is called a “faluché”. The GM or a legitimate representative baptises the cap under the elders’ supervision."
+          },
+          "faluche": {
+            "title": "Wearing a readable story",
+            "text": "The cap records the student’s life, studies and experiences under Faluche rules. Its history is linked to a student visit to Bologna in 1888 and formal adoption in Paris on 20 December that year. It is worn at student events, ceremonies, meals, parties and outings. Independent of political, religious and union affiliations, it should represent its wearer; the GM may ask for an insignia that does not do so to be removed."
+          },
+          "conduct": {
+            "title": "Representing the community",
+            "text": "A faluchard represents the community, its traditions and its history. They respect others; conduct harming a person or the community may be considered by PMs, crosses or elders. Participation in baptisms also follows local customs."
+          },
+          "transmission": {
+            "title": "Passing knowledge on",
+            "text": "Any faluchard may become a parrain or marraine if they accept its responsibilities. They may share what they have learnt, welcome newcomers and join community life. GC and GM positions require a separate choice or election; baptism does not automatically confer them."
+          }
+        },
+        "source": "Code de la faluche Sciences Dijon, glossary, p. 8 (edition unverified); National Code of the Faluche, 137th anniversary (2025), articles I–IV, XIII–XV and XVII, annex 3 pp. 5–6.",
+        "scope": "The local glossary defines the word; national articles describe the cap, its use and wearers’ responsibilities."
+      },
+      "pm": {
+        "group": "Passing on knowledge",
+        "title": "Parrain or marraine (PM)",
+        "lead": "A faluchard who supports their filleul or filleule.",
+        "pageLead": "A parrain or marraine supports someone before, during and after baptism through trust and the passing on of knowledge.",
+        "sections": {
+          "commitment": {
+            "title": "Accepting responsibility",
+            "text": "Any faluchard may become a PM. This role needs genuine availability: having many filleuls is not a contest.",
+            "points": {
+              "1": "Accept it only if able to support the person properly.",
+              "2": "Build trust and learn what they expect from the Faluche."
+            }
+          },
+          "before": {
+            "title": "Preparing together",
+            "text": "Sponsorship begins before baptism and is shaped around the person.",
+            "points": {
+              "1": "Teach the code and traditions one knows oneself.",
+              "2": "Know their personality and limits to adapt preparation and any challenges.",
+              "3": "Check shortly before baptism that they know the code and songs and feel ready."
+            }
+          },
+          "songs": {
+            "title": "Learning the songs",
+            "text": "A PM should not ask a filleul to do what they cannot do themselves.",
+            "points": {
+              "1": "Know the songs, help if memory fails and bring the words if useful.",
+              "2": "Encourage exploration of other songs in faluchard tradition."
+            }
+          },
+          "during": {
+            "title": "Being there during baptism",
+            "text": "The PM supports their filleul while the GM or legitimate representative officiates.",
+            "points": {
+              "1": "Look after their well-being, especially if they are cold or have wet clothes.",
+              "2": "Remain sober enough to help and respect their limits.",
+              "3": "Avoid turning baptism into a drinking contest; a PM may drink in the filleul’s place to prevent them from drinking more."
+            }
+          },
+          "after": {
+            "title": "Looking after the end of the ceremony",
+            "text": "Support continues while the new faluchard enjoys the end of baptism.",
+            "points": {
+              "1": "Help find a nickname that fits and that they like.",
+              "2": "Keep the baptism bottle and cork intended for the faluche.",
+              "3": "Make sure the faluche has been baptised and help the filleul get home."
+            }
+          },
+          "sewing": {
+            "title": "Helping to sew the faluche",
+            "text": "The PM teaches how to sew a durable, readable cap and can bring other faluchards together to help.",
+            "points": {
+              "1": "Check that stitching and insignia follow Faluche rules.",
+              "2": "Set an example and pay attention to later additions."
+            }
+          },
+          "lasting": {
+            "title": "Keeping the bond",
+            "text": "The role continues beyond baptism as the filleul discovers faluchard life.",
+            "points": {
+              "1": "Share events, attend when possible and introduce other faluchards.",
+              "2": "Point out possible missteps with care and advise without lecturing.",
+              "3": "Stay available, including when the filleul first becomes a PM."
+            }
+          }
+        },
+        "source": "National Code of the Faluche, 137th anniversary (2025), annex 3 “Le rôle des Parrains Marraines”, pp. 5–6, signed Gala (Paris); article XIV. Sciences Dijon code, glossary, p. 9 (edition unverified).",
+        "scope": "Annex 3 offers ten guides for supporting a filleul; it does not date the historical origin of sponsorship."
+      },
+      "gc": {
+        "group": "The crosses",
+        "title": "Grand Chambellan (GC)",
+        "lead": "The faluchard who assists the Grand Maître.",
+        "pageLead": "The Grand Chambellan supports the GM, connects impétrants with them and helps with welcome, baptisms and knowledge.",
+        "sections": {
+          "history": {
+            "title": "Milestones in its history",
+            "text": "The GC cross and office took shape through several stages. The date of their very first practice is unspecified.",
+            "points": {
+              "1": "1986: a transmission chronology places the appearance of GM and GC crosses during the harmonisation of Faluche rules.",
+              "2": "1997, Montpellier: the GC was formally recognised at the 109th Faluche anniversary.",
+              "3": "2009, Strasbourg: the GC office entered the national rules at the 121st anniversary. The cross’s reported appearance, recognition of the office and inclusion in those rules are different milestones."
+            }
+          },
+          "purpose": {
+            "title": "Why is there a GC?",
+            "text": "The GC supports the GM in baptisms, the passing on of knowledge and community life. They can stand in when the GM is absent, connect impétrants with the GM and welcome newcomers. The precise historical reason why the title was created remains unspecified."
+          },
+          "appointment": {
+            "title": "How does someone become a GC?",
+            "text": "The active GM chooses the GC who will assist and, when needed, stand in for them.",
+            "points": {
+              "1": "Be a faluchard with qualities close to those expected of a GM, since the GC may stand in for them.",
+              "2": "Not be honoris causa, a correspondence student or a faluchard who has received a reprimand: these are the same exclusions as for the GM.",
+              "3": "Elder status is recommended before taking the office, but its absence does not prohibit the choice. Local practice may specify the appointment."
+            }
+          },
+          "missions": {
+            "title": "Eight practical duties",
+            "text": "In daily practice, the GC helps the GM and community members.",
+            "points": {
+              "1": "Help organise and officiate baptisms.",
+              "2": "Award certain insignia under their rules and with the GM’s agreement.",
+              "3": "Connect the GM and impétrants.",
+              "4": "Set an example within the community.",
+              "5": "Answer questions about the Faluche.",
+              "6": "Represent their field and city while travelling.",
+              "7": "Welcome newcomers.",
+              "8": "Advise the GM and suggest ideas."
+            }
+          },
+          "cross": {
+            "title": "Identifying the GC cross",
+            "text": "The GC wears a non-enamelled merit cross on a ribbon matching the colour and material of their field or city. Its model is a school merit cross. While in office, it hangs from the left of the faluche; its finish distinguishes it from the GM’s white-enamelled cross."
+          },
+          "mandate": {
+            "title": "At the end of office",
+            "text": "The GC passes the cross to the successor and keeps a reminder ribbon with a moon on the right. The cross may be removed for failure of duty by the GM or at the community’s request."
+          }
+        },
+        "source": "National Code of the Faluche, 137th anniversary (2025), article XIII and annex 2 “Les rôles du GM et du GC”, 2021 version, p. 4, Archivistes de la Faluche; Transmission Falucharde, Psykola, p. 20 (publication date unverified).",
+        "scope": "The booklet dates the crosses to 1986; the national annex distinguishes the GC’s recognition in 1997 and inclusion in the code in 2009. Its first practice is unspecified, and local customs may differ.",
+        "crossAlt": "Non-enamelled Grand Chambellan merit cross.",
+        "crossCaption": "The non-enamelled cross worn by the GC during their term."
+      },
+      "gm": {
+        "group": "The crosses",
+        "title": "Grand Maître (GM)",
+        "lead": "The elected faluchard who looks after traditions and baptisms.",
+        "pageLead": "Elected by the community, the Grand Maître looks after traditions, organises baptisms and carries faluchards’ views to other crosses.",
+        "sections": {
+          "history": {
+            "title": "From elders to the Grand Maître",
+            "text": "The faluche existed long before today’s organisation of the crosses. In 1986, faluchards began a reunification in Reims around shared rules; this does not date the creation of the GM office.",
+            "points": {
+              "1": "Before that harmonisation, baptisms took place under the eyes of elders and an assembly of faluchards from the city.",
+              "2": "1986: GM and GC crosses appear in a transmission chronology. Today the GM office is provided for in each faculty, school or city.",
+              "3": "The GM’s white cross follows the model of a school merit cross. The first date of the office remains unspecified."
+            }
+          },
+          "purpose": {
+            "title": "What is the GM for?",
+            "text": "Elected by the community’s faluchards, the GM watches over the rules and the passing on of traditions. They organise baptisms, prepare succession and connect their community with decisions made among crosses."
+          },
+          "election": {
+            "title": "How does someone become a GM?",
+            "text": "Faluchards in the faculty, school or city elect a GM for their merits.",
+            "points": {
+              "1": "After a statement of intent, the community votes. The previous GM may recommend a faluchard but cannot appoint a successor directly.",
+              "2": "The term lasts one or two years at most to allow renewal; the active GM organises the next election.",
+              "3": "Honoris causa, correspondence students and faluchards who received a reprimand cannot stand. Candidacy before becoming an elder is discouraged, not prohibited."
+            }
+          },
+          "baptisms": {
+            "title": "Organising and officiating baptisms",
+            "text": "The GM oversees baptisms in the community and passes on the oath.",
+            "points": {
+              "1": "Organise baptism within a reasonable period of four to six months at most after impétrants declare themselves.",
+              "2": "The GM officiates or, if unable, is replaced by a GC or three designated elders.",
+              "3": "The GM or legitimate representative baptises the cap under the elders’ supervision; the oath is recited at the end."
+            }
+          },
+          "traditions": {
+            "title": "Keeping traditions readable",
+            "text": "The GM knows the code and national decisions, passes them on objectively even when personally disagreeing and watches over their application.",
+            "points": {
+              "1": "They aim for impartiality, an example to others and sobriety when the group’s well-being requires it.",
+              "2": "They moderate additional insignia and local features so that caps remain readable between cities and generations.",
+              "3": "When unsure, they seek an answer from working groups or point people to the public cross forum."
+            }
+          },
+          "national": {
+            "title": "Connecting with national discussions",
+            "text": "The GM represents the community in exchanges among crosses.",
+            "points": {
+              "1": "They join the cross forum, relay national decisions locally and inform other communities of local news.",
+              "2": "Before a cross meeting they share the agenda with elders and gather the community’s views to present there.",
+              "3": "Normally only an active GM attends; a former GM or GC may substitute if necessary."
+            }
+          },
+          "decisions": {
+            "title": "Awards and limits",
+            "text": "The GM protects the image of the Faluche. Decisions on insignia and sanctions follow specific rules and limits.",
+            "points": {
+              "1": "They award insignia under their conditions; with elders’ or other GMs’ agreement they may remove an attribute contrary to Faluche values.",
+              "2": "A reprimand or withdrawal of wearing rights requires evidence and a judgment. The GM is neither judge nor lawyer and does not physically seize the cap.",
+              "3": "Community decisions are announced on the cross forum. The “file for insulting a GM” is not a national insignia."
+            }
+          },
+          "cross": {
+            "title": "Identifying the GM cross",
+            "text": "The white-enamelled merit cross hangs from a ribbon matching the colour and material of the field or city of office. Its model is a school merit cross. While in office it hangs from the left of the faluche."
+          },
+          "mandate": {
+            "title": "After the term",
+            "text": "The GM passes the cross to a successor and keeps only a reminder ribbon with a sun on the right.",
+            "points": {
+              "1": "The office is not permanent: serious failure of duty can lead, after discussion, to a removal vote by the field.",
+              "2": "If difficulties arise, the community may refer the matter to the Très Grand Conseil through the cross forum."
+            }
+          }
+        },
+        "source": "National Code of the Faluche, 137th anniversary (2025), preamble, articles III, XIII and XIV, annex 2 “Les rôles du GM et du GC”, 2021 version, pp. 2–4, Archivistes de la Faluche; Transmission Falucharde, Psykola, p. 20 (publication date unverified).",
+        "scope": "The booklet places the appearance of the crosses in 1986; neither that account nor annex 2 establishes the first date of the GM office. Local practices may differ.",
+        "crossAlt": "White-enamelled Grand Maître merit cross.",
+        "crossCaption": "The white-enamelled cross worn by the GM during their term."
+      },
+      "honoris-causa": {
+        "group": "A separate recognition",
+        "title": "Honoris causa",
+        "lead": "An honorary faluche offered to thank someone close to the community.",
+        "pageLead": "Honoris causa recognises help given to a faluchard community. Its place depends on local customs: it is not a stage between impétrant and faluchard.",
+        "sections": {
+          "meaning": {
+            "title": "An honorary recognition",
+            "text": "The name refers both to an honorary faluche and to its recipient. It generally recognises someone who has never undertaken higher education but has substantially helped faluchards. Someone who did study may wear a faluche linked to their own studies, even long afterwards."
+          },
+          "history": {
+            "title": "How the practice evolved",
+            "text": "The expression appeared in the Faluche in the mid-1990s to thank people outside higher education. Cities later discussed its place without establishing one status for every community.",
+            "points": {
+              "1": "At the 118th anniversary, offering an honorary faluche to a non-student prompted debate; the decision was left to cities.",
+              "2": "Discussions resumed at the 119th, 120th and 122nd anniversaries without creating a shared status.",
+              "3": "At the 125th anniversary, one limit was agreed: an honoris causa recipient cannot have a parrain or marraine, or a filleul or filleule."
+            }
+          },
+          "recognition": {
+            "title": "Who receives it, and how?",
+            "text": "An honoris causa faluche thanks someone for real help given to the group. It is not requested for oneself and there is no identical list of criteria for every city.",
+            "points": {
+              "1": "Help may take many forms: lending a venue, providing equipment or donations, organising events, offering a place to stay or driving faluchards home.",
+              "2": "The community considers the person’s contribution in its local context; an honorary cap is not compensation for missing out on a student faluche.",
+              "3": "The decision to offer it should come from the community collectively, not just a few faluchards."
+            }
+          },
+          "ceremony": {
+            "title": "Presentation and possible baptism",
+            "text": "Presentation thanks the person for what they have done. It normally involves neither an impétrant period nor baptism challenges.",
+            "points": {
+              "1": "Familiarity with the traditions is welcome, without imposing the preparation or code learning expected of an impétrant.",
+              "2": "Very exceptionally, a community may choose to baptise the cap; the oath is recited in a small ceremony.",
+              "3": "After this exceptional baptism, the person becomes a faluchard, but still cannot have a parrain, marraine or filleul."
+            }
+          },
+          "place": {
+            "title": "Their place in the community",
+            "text": "An honorary faluche is usually unbaptised and does not give its wearer the same role as a faluchard. Participation in events varies between cities.",
+            "points": {
+              "1": "They do not enter a faluchard sponsorship or filiation relationship.",
+              "2": "They do not take part in city decisions, including GM elections or elections of other representatives.",
+              "3": "The honoris causa title does not qualify someone to become a GC or GM; those offices have separate entry conditions."
+            }
+          },
+          "faluche": {
+            "title": "A cap that varies by city",
+            "text": "An honoris causa faluche has no single national appearance. Its colour, stitching and ribbons reflect the customs of the community offering it.",
+            "points": {
+              "1": "Velvet may be amaranth, burgundy, orange, white or black, often with a white band bearing the honorary name embroidered in gold.",
+              "2": "Badges and ribbons vary by city. An unbaptised cap is generally identifiable by the absence of a cork at the back.",
+              "3": "In Dijon, it is described with loops and a white satin band embroidered in gold; only a faluchard may add stitching, an insignia or a pin."
+            }
+          }
+        },
+        "source": "National Code of the Faluche, 137th anniversary (2025), annex 5 “Les Honoris Causa”, pp. 12–14; Code de la faluche Sciences Dijon, glossary, p. 8 (edition unverified).",
+        "scope": "Annex 5 describes common practices but leaves the status and its form to local communities. The Dijon description is a local example."
+      }
+    },
+    "afterwordEyebrow": "Keep exploring",
+    "afterwordTitle": "Read the roles in context",
+    "afterwordText": "Discovery may lead to preparation, baptism and faluchard life. Some faluchards then pass on knowledge as PMs or hold a cross office. Honoris causa thanks someone close to the community through a separate path.",
+    "traditionsLink": "Explore the traditions",
+    "insignesLink": "See awarded insignia"
+  },
+  "categories": {
+    "autodecerne": "Self-awarded",
+    "circulaire": "Academic course and circular ribbon",
+    "gm": "Insignia awarded by a cross holder",
+    "partenaire": "Awarded by a partner",
+    "elu": "Elected representative ribbon",
+    "region": "Regional",
+    "potager": "Potager",
+    "historique": "Former insignia",
+    "satin": "Satin",
+    "velours": "Velvet",
+    "variable": "Depends on the programme"
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "brandTagline": "The code and its stories",
+    "menu": "Open menu",
+    "breadcrumb": "Breadcrumbs",
+    "article": "article",
+    "reference": "Reference",
+    "originalReference": "Original French reference",
+    "placement": "Placement",
+    "search": "Search",
+    "searchPlaceholder": "Name, programme, meaning…",
+    "categories": "Categories",
+    "all": "View all",
+    "loading": "Loading data…",
+    "loadError": "Could not load the local data. Please try again.",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "nationalCode": "National code · 137th anniversary",
+    "localCode": "Local code · Dijon",
+    "sourceNeeded": "Source needed",
+    "backHome": "Back to home",
+    "comingSoon": "Section in preparation",
+    "waitingDescription": "This section appears in the navigation, but documented content is not yet available.",
+    "waitingSource": "No unsourced rule or story is published here.",
+    "notFound": "Page not found",
+    "notFoundText": "This address does not match a page on the site.",
+    "footer": "FalucheWebApp · Repository sources · National code 137 and Dijon particularities",
+    "expand": "Expand",
+    "award": "Award",
+    "iconography": "Depicted motif",
+    "falseInsignia": "Misnamed insignia",
+    "close": "Close",
+    "clickToOpenNavigation": "Click to open navigation",
+    "clickToCloseNavigation": "Click to close navigation",
+    "sidebarTitle": "Navigation",
+    "sidebarDescription": "Mobile navigation menu.",
+    "collapse": "Collapse",
+    "imageUnavailable": "Image unavailable",
+    "material": "Material"
+  },
+  "catalogue": {
+    "insignesIntro": "Explore insignia from the 137th national code, their meaning and placement. Local usages have a separate Dijon view.",
+    "emblemesIntro": "The colours and emblems of the circular ribbon represent fields of study. These rules come from articles VI and VII of code 137.",
+    "historiqueIntro": "Annex 4 §3 of national code 137 lists these formerly awarded insignia. They are shown for historical context and are excluded from current-rule quizzes.",
+    "elu": {
+      "intro": "The insignia on the elected representative ribbon record student representation mandates defined in Article X of code 137.",
+      "ribbonTitle": "A yellow ribbon with a free end",
+      "ribbonText": "The yellow ribbon runs from the front to the back of the cap. Its rear end remains free: the insignia are placed on this hanging end.",
+      "mandateTitle": "An insignia for each mandate",
+      "mandateText": "Frogs distinguish faculty and university councils; turtles distinguish CROUS and CNOUS councils. Other councils are shown by their initials (CNESER, OVE, COMUE…). Stars represent student vice-presidencies: the CROUS student vice-president’s star sits on a red ribbon. The sword and scales represent the disciplinary council."
+    },
+    "partenaire": {
+      "intro": "Article VIII states the meanings of sexual insignia; Annex 4 explains who awards them.",
+      "meaningTitle": "The meaning of the insignia",
+      "meaningText": "The sword and pansy share the meaning “skilled lover”. Code 137 leaves the choice between these two insignia to the recipient. The arrow and file retain their own meanings, shown on their cards.",
+      "awardTitle": "The partner’s assessment",
+      "awardText": "The partner awards the insignia at their own discretion. A cap may carry the same insignia several times. The annex allows a GM to be appointed to award it, or to act after receiving several accounts of the same event. It also states that an insignia cannot be imposed, except for the funnel and monkey."
+    },
+    "gm": {
+      "intro": "This catalogue groups insignia awarded by a Grand Master or legitimate representative, alongside the special awards in code 137.",
+      "awardTitle": "Read award conditions alongside the meaning",
+      "awardText": "Article VIII lists meanings. Annex 4 describes the most widespread awarding practices while allowing communities to retain their specific customs. Apart from the funnel and monkey, an insignia cannot be imposed. Bacchus may be turned over or removed.",
+      "particularTitle": "Special awards",
+      "particularText": "The bee sits on the association ribbon: a GM or legitimate representative awards it at the president’s request, or the board’s if the president is concerned. The treble clef and mammoth follow the special conditions described in the annex and on their cards.",
+      "historyTitle": "Distinguish current rules from historical awards",
+      "historyText": "Annex 4 §3 lists formerly awarded insignia, including the owl, bat and paper hen. They are not presented here as current national rules. Contradictions between the main text and annexes of code 137 are marked “needs confirmation” and excluded from quizzes."
+    }
+  },
+  "home": {
+    "eyebrow": "Student archives and traditions since 1888",
+    "title": "The Faluche, a student memory",
+    "intro": "Explore its history like an open book: from its origins to practices passed on today, then discover the stories told by ribbons, emblems and insignia.",
+    "originText": "The idea of establishing a student headpiece arose on the return from a trip to Bologna in June 1888.",
+    "explore": "Begin with the history",
+    "contentsLabel": "Turn the pages",
+    "navigationTitle": "Contents",
+    "archiveNote": "National code 137 (2025) is the current reference. Code 136 (2024) remains a historical source."
+  },
+  "faluches": {
+    "eyebrow": "Faluche shapes",
+    "indexIntro": "Six ways to make a faluche, each recognised by a detail of its band or velvet top.",
+    "indexScope": "To tell them apart, look at the band around the cap, the width of the velvet, the loops holding the ribbon and, in Montpellier, the satin strips. Stitching does not define these six types.",
+    "ribbonsLink": "Understand the ribbons",
+    "indexHeading": "Choose a type to explore",
+    "typeCount": "6 types",
+    "keyFeature": "Key feature",
+    "onThisPage": "On this page",
+    "compareWith": "Compare with",
+    "backToIndex": "All faluche types",
+    "focus": {
+      "circulaire": "The band",
+      "velours": "The velvet",
+      "passants": "The loops",
+      "creves": "The satin strips"
+    },
+    "lilloise": {
+      "signal": "A rigid band, reinforced with plastic and covered in leather.",
+      "intro": "The most common shape, also known as the national faluche.",
+      "construction": {
+        "title": "A band that holds its shape",
+        "text": "The Lilloise has a rigid band. It is reinforced with plastic and covered in leather; this construction distinguishes it from the other types."
+      },
+      "recognition": {
+        "title": "How to recognise it",
+        "text": "Look first at the firmness of the band. The clearest contrast is the Tourangelle, which has a soft band."
+      }
+    },
+    "montpellieraines": {
+      "signal": "Four satin strips joined by a central button.",
+      "intro": "A wider velvet top divided into four by satin strips in the colours of the main field of study.",
+      "rabelaisLink": "Explore the story of Rabelais",
+      "diagramAlt": "Top-view diagram: four satin strips meet at a central button and divide the velvet into four.",
+      "diagramCaption": "Top view: the four strips extend from the central button.",
+      "construction": {
+        "title": "Four strips across the velvet",
+        "text": "Four satin strips meet at a button in the centre of the velvet. They divide the black velvet into four equal parts. Their colour follows the student's main field of study."
+      },
+      "colors": {
+        "title": "Medical field colours",
+        "text": "For medical fields, the traditional combinations are:",
+        "points": {
+          "medicine": "Medicine: four burgundy strips.",
+          "pharmacy": "Pharmacy: four green strips.",
+          "dentistry": "Dentistry: two burgundy and two purple strips.",
+          "paramedical": "Paramedical studies: four pink strips."
+        }
+      },
+      "history": {
+        "title": "A Montpellier feature",
+        "text": "The strips date from 1889 and were decided upon by AGEM. They are reserved for students of the University of Montpellier. Three reasons are given: the age of the university, the four-cornered cap once worn by its students, and a tribute to Rabelais, who studied medicine there from 1530."
+      },
+      "legends": {
+        "title": "Stories about the strips",
+        "text": "Several stories try to explain their shape. These are legends and interpretations, not an established historical origin.",
+        "points": {
+          "ambush": "One legend says that Rabelais's cap was torn in an ambush and repaired with seams forming the strips.",
+          "blood": "Another version attributes their shape to blood spilled on Rabelais's cap.",
+          "cross": "Some see an echo of the Occitan cross."
+        }
+      }
+    },
+    "perpignanaise": {
+      "signal": "A ribbon held around the band by five loops.",
+      "intro": "Five loops around the band are its distinguishing feature.",
+      "construction": {
+        "title": "Five loops",
+        "text": "Five loops hold the ribbon around the band. Compare it with the Alsacienne, which has six."
+      },
+      "scope": {
+        "title": "What is specified",
+        "text": "The national description from 2025 gives no other construction feature for this type."
+      }
+    },
+    "tourangelle": {
+      "signal": "A soft band, the opposite of the Lilloise.",
+      "intro": "Where the Lilloise is rigid, the Tourangelle has a soft band.",
+      "bitardLink": "Discover the Order of the Vénéré Bitard",
+      "construction": {
+        "title": "A soft band",
+        "text": "Its difference from the Lilloise is the softness of its band. This is the feature used to identify its construction."
+      },
+      "wearers": {
+        "title": "Who wears it?",
+        "text": "It is worn notably by members of the Order of the Vénéré Bitard. This does not mean that they alone may wear it."
+      }
+    },
+    "marseillaise": {
+      "signal": "Velvet reputedly much wider than on the national faluche.",
+      "intro": "Its velvet is distinguished by its width compared with the national faluche.",
+      "construction": {
+        "title": "A broader velvet top",
+        "text": "The Marseillaise is reputed to have a much wider velvet top than the Lilloise, also called the national faluche."
+      },
+      "scope": {
+        "title": "A comparison without measurements",
+        "text": "The description gives neither a numerical width nor another construction criterion. The comparison concerns the breadth of the velvet."
+      }
+    },
+    "alsacienne": {
+      "signal": "A ribbon held around the band by six loops.",
+      "intro": "Also called the Strasbourg faluche, it is recognised by the six loops holding the ribbon around the band.",
+      "diagramAlt": "Top-view diagram of an Alsatian faluche with six loops around the band.",
+      "diagramCaption": "Top view: six loops hold the ribbon around the band.",
+      "construction": {
+        "title": "Six loops around the band",
+        "text": "Six loops hold the ribbon around the band. This is the feature described for this type; the Perpignanaise has five."
+      },
+      "stories": {
+        "title": "Stories about the six loops",
+        "text": "They may be remnants of the earliest faluches. Other interpretations exist, but no single origin is established:",
+        "points": {
+          "bock": "The six sides of a beer mug.",
+          "grapes": "The six grape varieties of Alsace.",
+          "regions": "The six regions of Alsace.",
+          "prison": "Prison bars during the German occupation, evoking the repression of ideas."
+        }
+      },
+      "photoAlt": "Faluche of an Alsatian student, photographed in 2013.",
+      "photoCaption": "Faluche of an Alsatian student, photographed in 2013."
+    }
+  },
+  "stories": {
+    "bacchusIntro": "Bacchus is an awardable insignia in the national code.",
+    "bacchusHeading": "An awarded insignia",
+    "bacchusMeaning": "Code 137 links Bacchus to dignity while intoxicated. The badge may be turned over or removed.",
+    "bacchusAward": "The two new booklets contain mythological narratives attributed to their authors. They are omitted here until publication rights are established; this page remains focused on national code 137.",
+    "viewAwarded": "View awarded insignia",
+    "gambrinusIntro": "Two documents in the repository record closely related versions of a Gambrinus legend; they do not establish independent accounts or historical truth.",
+    "gambrinusSourcesHeading": "Sources found in the repository",
+    "gambrinusSource": "Transmission-falucharde.pdf, pp. 31–32 (physical pages; pp. 30–31 printed), and Code de la faluche Sciences Dijon 27_04_2024.pdf, pp. 10–11 (physical and printed pages), contain related versions of this legend.",
+    "gambrinusRights": "The rights to these contemporary versions and to the illustration previously shown here are not established. The retelling and image are therefore omitted from the site.",
+    "potagerIntro": "The national code describes the vegetables placed inside the faluche.",
+    "potagerHeading": "Inside the faluche",
+    "potagerText": "Article XII lists the carrot, leek, turnip and beetroot and their uses in the potager.",
+    "potagerNationalAnnex": "Annex 4.d of the national code separately describes awarding practices and emphasises consent and protection.",
+    "potagerLocalHeading": "Local source on record",
+    "potagerLocalSource": "The Sciences Dijon document has a section about the origins of the potager. Its story is not reproduced here pending editorial review.",
+    "heraldryIntro": "Coats of arms have their own language for colour. Learn to distinguish enamels, metals and furs before reading a shield.",
+    "heraldryGuide": {
+      "eyebrow": "A reading guide",
+      "start": "Start reading",
+      "sectionsLabel": "Reading coats of arms",
+      "illustrationCaption": "Shield drawn for this page: azure and or illustrate an enamel and a metal, not a historical coat of arms.",
+      "meaningTitle": "What does “enamel” mean?",
+      "meaningBroad": "In a broad sense, “enamel” can refer to colours used in coats of arms, including metals for some authors. Furs are sometimes grouped with colours, depending on the terminology used.",
+      "meaningNarrow": "In a narrower sense, enamels form a group separate from metals and furs. The palette below uses this meaning.",
+      "wordOrigin": "The word recalls the colours of enamelled objects. This is an analogy in language, not a claim about the material of a shield.",
+      "paletteTitle": "The heraldic palette",
+      "paletteIntro": "A French Ministry of Culture note dated 12 July 2001 lists five common enamels and two metals.",
+      "enamelsTitle": "Enamels",
+      "metalsTitle": "Metals",
+      "colors": {
+        "gueules": { "name": "Gueules", "plain": "Red" },
+        "azur": { "name": "Azur", "plain": "Blue" },
+        "sable": { "name": "Sable", "plain": "Black" },
+        "sinople": { "name": "Sinople", "plain": "Green" },
+        "pourpre": { "name": "Pourpre", "plain": "Purple" },
+        "or": { "name": "Or", "plain": "Yellow or gold" },
+        "argent": { "name": "Argent", "plain": "White or silver" }
+      },
+      "shadeNote": "These shades only help identify the groups: the cited sources do not set these numerical colour values.",
+      "fursTitle": "What about furs?",
+      "fursIntro": "Furs form a third group of heraldic fields. The same note names four forms:",
+      "furs": { "hermine": "Ermine", "contreHermine": "Counter-ermine", "vair": "Vair", "contreVair": "Counter-vair" },
+      "composeTitle": "Composing for clarity",
+      "composeText": "The ministry note advises alternating metal and enamel. Avoiding enamel on enamel and metal on metal helps distinguish a figure from its field.",
+      "exampleLabel": "Drawn example of a metal on an enamel",
+      "exampleTitle": "Or on azure",
+      "exampleText": "A yellow figure on a blue field shows the intended contrast. This is an illustration, not an attributed coat of arms.",
+      "scopeNote": "This convention concerns the composition of coats of arms. It does not define the colours of Faluche courses or how its ribbons are sewn.",
+      "ribbonsLink": "Read the Faluche ribbons",
+      "sourcesTitle": "Sources and scope",
+      "sourcesIntro": "This guide paraphrases the definitions in the linked encyclopedia article and the lists in the ministry note. The note is addressed to local authorities creating coats of arms; it is used here as heraldic guidance.",
+      "wikipediaSource": "“Émail (héraldique)”, French Wikipedia",
+      "wikipediaDetail": "Version dated 26 August 2023 (oldid 207283507); definitions and word analogy paraphrased. Licence:",
+      "ministrySource": "French Ministry of Culture, “Conseils pour la création d’armoiries par des collectivités”",
+      "ministryDetail": "Note dated 12 July 2001, p. 2: enamels, metals and furs, and advice on contrast."
+    },
+    "ribbonIntro": "A faluche can be read in two parts: the circular ribbon tells the story of study; the ribbons on the velvet show cities and commitments.",
+    "circularRibbon": "The circular ribbon",
+    "circularText": "It carries the colours of the main field of study and the emblems of the academic course. A secondary field can appear on a narrower ribbon.",
+    "upperRibbons": "Upper ribbons",
+    "upperText": "Article X describes ribbons for the study city, association, elected representatives, home province and home city.",
+    "ribbonLimit": "The precise provincial colours previously shown here are not established by the three PDFs and are no longer presented as rules.",
+    "cityRibbon": "University city ribbon",
+    "cityRibbonText": "It bears the colours and crest of the university city. A move to another city adds a second ribbon and the year of the move.",
+    "associationRibbon": "Association and representative ribbons",
+    "associationRibbonText": "The association ribbon shows the student’s role. Regional, national, European and international representatives wear the ribbons specified in Article X for their mandate.",
+    "ribbonSearchPlaceholder": "City, association, elected role…",
+    "electedRibbon": "The elected representative ribbon",
+    "provinceRibbon": "The home province ribbon",
+    "birthCityRibbon": "The home city ribbon",
+    "ribbonGuide": {
+      "lead": "A colour, a crest, an insignia: each detail offers a clue to the wearer's path. Here is how to read the ribbons, from the edge to the velvet.",
+      "sectionsLabel": "Ribbon reading guide",
+      "readDiagram": "Read the faluche",
+      "twoZonesHeading": "Two areas, two stories",
+      "twoZonesText": "The code distinguishes the circular ribbon around the cap from the black velvet bearing the upper ribbons and insignia. The first follows the course of study; the others show affiliations and roles.",
+      "photoAlt": "A real faluche photographed from above, with colourful ribbons sewn onto the black velvet and several crests.",
+      "photoCaption": "Photographic example of a faluche; it is not a national sewing pattern.",
+      "sewingEyebrow": "National code 137 · annex 1",
+      "sewingHeading": "Sewing, seen from above",
+      "sewingText": "Annex 1, ‘La couture’, places the ribbons and crests of the velvet on one drawing. Each letter is explained in the section for its ribbon, beside the drawing that stays visible as you read.",
+      "sewingScope": "The circular ribbon runs around the base of the faluche, so it is not shown in this view of the velvet. The annex adds general background and says it is not extra material to memorise for a baptism.",
+      "sewingSource": "Source: National Code of the Faluche, 137th anniversary (2025), annex 1 ‘La couture’, p. 1 of the annexes (PDF p. 18).",
+      "sewingAlt": "Drawing from annex 1 of national code 137: top view of the velvet with markers a to h for the ribbons and crests, and areas A to D.",
+      "sewingCaption": "Illustration from annex 1 of national code 137. The letters refer to the ribbons and crests listed in the annex text.",
+      "sewingMarkerLabel": "Markers in annex 1",
+      "sewingZonesHeading": "Areas A to D of the velvet",
+      "annexLetters": {
+        "a": "Ribbon in the university city's colours, topped by its cloth crest (i).",
+        "b": "Association ribbon.",
+        "b1": "Ribbon for an ordinary association member.",
+        "b2": "Ribbon for someone elected or co-opted within the association.",
+        "c": "Ribbon for representatives of national associations.",
+        "d": "Elected student ribbon.",
+        "e": "Colour of the home city.",
+        "f": "Colour of the home province.",
+        "g": "Crest of the home city.",
+        "h": "Crest of the home province.",
+        "i": "Cloth crest of the university city, placed on ribbon a.",
+        "A": "Exchanges and gifts.",
+        "B": "Student event pins.",
+        "C": "Personal area (Articles VIII §2–4 and X §4).",
+        "D": "Student travel."
+      },
+      "circularOutsideDiagram": "Circular ribbon: around the base, outside this drawing",
+      "originEyebrow": "Where does it come from?",
+      "originHeading": "Why these colours?",
+      "originText": "Article VI of national code 137 says that the colours of fields of study were originally inspired by the doctoral and professorial gowns of French universities. The ribbon therefore identifies the student's field, while the signs sewn on it record their academic path.",
+      "originLimit": "The code does not date the appearance of each ribbon or the adoption of each colour. The birth of the faluche is covered separately in the History section.",
+      "historyLink": "Explore the origins of the faluche",
+      "upperHeading": "On the velvet",
+      "circularQuestion": "What does this person study?",
+      "circularBody": "The circular ribbon takes the colour of the main field of study. For a double enrolment, a secondary field is shown by a narrower ribbon along its upper edge.",
+      "circularDetail": "The circular ribbon also carries the emblems and academic marks described in Article VII. Read it to understand the field and study path.",
+      "cityQuestion": "Where do they study?",
+      "cityBody": "The university city ribbon carries that city's colours and a crest. It runs perpendicular to the association ribbon.",
+      "cityDetail": "When a student changes city, another ribbon is added behind the first, with the new city's crest and the year of the move.",
+      "associationQuestion": "What are they involved in?",
+      "associationBody": "The association ribbon uses its colours and states the student's role. Association representative ribbons then distinguish regional, national, European or international mandates.",
+      "associationDetail": "At national level, the code distinguishes board members, officers and presidents through variations of the tricolour ribbon.",
+      "electedQuestion": "Do they hold a student mandate?",
+      "electedBody": "Elected council representatives wear a yellow ribbon running from the front to the back, with a loose end at the back.",
+      "electedDetail": "The insignia on that loose end show the mandates: frogs, turtles, initials, stars or sword and scales, depending on the council and role.",
+      "provinceQuestion": "Which province are they from?",
+      "provinceBody": "The province ribbon marks an origin. Article X provides for the corresponding cloth crest above it.",
+      "provinceDetail": "National code 137 does not give a province-by-province colour list in this article; the correspondence needs a suitable source.",
+      "birthCityQuestion": "In which city were they born?",
+      "birthCityBody": "The birth city ribbon is distinct from the ribbon of the city where the person studies. It points to their home city, with its corresponding cloth crest.",
+      "birthCityDetail": "The home city and university city may differ, so their ribbons tell different stories."
+    },
+    "potagerAnnexHeading": "Context given in annex 4.d",
+    "potagerLocalReference": "Sciences Dijon Faluche code 27_04_2024, section XI, printed p. 45. Publication date not established."
+  },
+  "dijon": {
+    "cityIndexIntro": "Each city has its own customs and sources. Dijon is the first documented city in this section.",
+    "cityIndexEyebrow": "Documented city",
+    "cityIndexDescription": "Read Dijon’s particularities or practise with the local quiz.",
+    "overviewIntro": "Explore Dijon’s local customs, then practise recalling the words of the source. Other cities can join this section when their sources are available.",
+    "choosePath": "Explore Dijon",
+    "read": "Read",
+    "practice": "Practise",
+    "readDescription": "{{count}} particularities grouped by programme or section and linked to their source.",
+    "quizDescription": "Three levels to learn local particularities, word by word.",
+    "sourceIntro": "Source used in this section:",
+    "intro": "The 130 source entries from “Particularités Dijon”, dated 15 October 2025, are presented as 123 particularities: the eight IUT entries form one particularity with its variations. Search for a word or use the index.",
+    "warning": "A Dijon particularity does not replace a national rule. “Unofficial”, “inactive programme” and “to review” notices are retained.",
+    "searchPlaceholder": "Programme, badge, local custom…",
+    "translationNote": "The English text summarizes the French source. The cited page contains the full wording.",
+    "tryQuiz": "Go to the Dijon quiz",
+    "resultCount_one": "{{count}} particularity found",
+    "resultCount_other": "{{count}} particularities found",
+    "groupIndex": "Jump to a group",
+    "rulesInGroup_one": "{{count}} particularity",
+    "rulesInGroup_other": "{{count}} particularities",
+    "officialLocal": "Official section of the local source",
+    "viewSource": "View source",
+    "quiz": {
+      "intro": "Recall the words of Dijon’s local particularities or write your own answer, then compare it with the source text. Each card keeps its progress by level and language.",
+      "scope": "Based on “Particularités Dijon” (15 October 2025). Unofficial, review and inactive entries, and the “No particularity” entry, are excluded. Themes are reading aids, not additional rules.",
+      "level1": "Programme or group and theme visible",
+      "level2": "Programme or group visible",
+      "level3": "No starting clues",
+      "groupField": "Programme or group",
+      "ruleField": "Particularity",
+      "topicLabel": "Theme",
+      "guessLabel": "One word, several words or a sentence",
+      "guessHelp": "Words from the particularity are revealed; other words are ignored.",
+      "feedback": {
+        "empty": "Enter at least one word.",
+        "alreadyTried": "These words have already been found.",
+        "noMatch": "No new words from this particularity were found.",
+        "wordsFound_one": "{{count}} new word found!",
+        "wordsFound_other": "{{count}} new words found!"
+      },
+      "written": {
+        "title": "Written answer",
+        "help": "Write what you remember. Your answer stays pending until you compare it with the source text and decide for yourself.",
+        "inputLabel": "My answer",
+        "submit": "Send my answer for review",
+        "empty": "Write an answer before submitting it.",
+        "submitted": "Answer marked for review.",
+        "compare": "Compare with the source text",
+        "reference": "Source text",
+        "accept": "I accept my answer",
+        "reject": "Needs correction",
+        "accepted": "Answer accepted.",
+        "rejected": "Answer needs correction.",
+        "status": { "pending": "To review", "accepted": "Accepted", "rejected": "Needs correction" }
+      },
+      "readRules": "Read all particularities and their sources",
+      "topics": { "insignes": "Insignia", "rubans": "Ribbons", "fonctionnement": "How it works", "filieres": "Programmes", "emblemes": "Emblems" }
+    }
+  },
+  "folklore": {
+    "guide": {
+      "eyebrow": "Other ways of experiencing student life",
+      "indexIntro": "Societies, caps, blouses and musical groups: nine traditions to explore beyond the faluche.",
+      "indexScope": "These practices do not share one common code. Each page places an example in context, shows its visible signs and states what the sources actually support.",
+      "france": "In France",
+      "europe": "Across Europe",
+      "related": "Read alongside",
+      "imageSource": {
+        "booklet": "Image reproduced from the local booklet, PDF p. {{pages}}.",
+        "diagram": "Original diagram based on the local booklet, PDF p. {{pages}}."
+      },
+      "back": "All folklore traditions",
+      "onThisPage": "On this page",
+      "sourcesHeading": "Sources and further reading",
+      "localSource": "Local booklet “Code de la faluche Sciences Dijon 27_04_2024.pdf”, “Autres folklores”, PDF p. {{pages}}. Edition date unverified.",
+      "continue": "Continue exploring",
+      "next": "Explore next",
+      "bitard": {
+        "summary": "In Poitiers, a student order, a festive week and a legendary hunt.",
+        "intro": "In Poitiers, the Order of the Vénéré Bitard (Loué soit-il !) sustains a student tradition of stories, capes, bands and gatherings. Its Bitard is a legendary creature at the centre of a ritual hunt.",
+        "imageAlt": "Members of the Order of the Vénéré Bitard wearing faluches and capes at a gathering in Poitiers",
+        "imageCaption": "Faluches and capes make the order’s traditions visible.",
+        "origins": {
+          "title": "A Poitiers story",
+          "text": "The order took shape in the 1920s around a student imagination inspired by Rabelais and stories of hunting the Bitard. Legend places the creature near Poitiers; it belongs to folklore, not natural history. A historical study by Manuel Ségura traces the order’s development and its links with the city’s student associations."
+        },
+        "week": {
+          "title": "Student Week",
+          "text": "Each spring, Student Week animates Poitiers, renamed “Bitardbourg” during the festivities. Gatherings, music and the city’s symbolic places feature in the programme. The Bitard hunt is a key event: in the order’s account, whoever finds the Vénéré becomes Grand Bitardier. The exact programme varies by year."
+        },
+        "roles": {
+          "title": "Novices and dignitaries",
+          "text": "The order has names for several positions. These are described in the local booklet and in a 2008 presentation of the order; current admission and appointment practices should be checked with the order.",
+          "points": {
+            "novice": "Novices discover the order’s practices.",
+            "dignitaries": "Knights and commanders are among its dignitaries; the Grand Maistre leads the order in the consulted descriptions.",
+            "council": "The Grand Bitardier is linked to the hunt; the Grand Chantre, Grand Escriturier, Grand Intendant and Grand Argentier have named functions in the local booklet."
+          }
+        },
+        "dress": {
+          "title": "Capes and faluches",
+          "text": "Coloured capes make roles visible: the 2008 presentation describes white for novices, red for knights and blue for the Grand Maistre. Members also wear faluches. The National Faluche Code, 137th anniversary (2025), article XI, says the soft-banded Tourangelle style is worn notably by members of the order; this clothing link does not make the order and the faluche the same tradition."
+        }
+      },
+      "basochards": {
+        "imageAlt": "Scales of justice and a theatre mask illustrating the Basoche",
+        "imageCaption": "Law and theatre are two landmarks of the Basoche.",
+        "summary": "From legal clerks' Basoche to student theatre.",
+        "intro": "A name inherited from legal clerks, later reused by students who play with law and theatre.",
+        "roots": {
+          "title": "The historical Basoche",
+          "text": "Under the Ancien Régime, the Basoche gathered clerks and legal practitioners. Its members elected a “king” and staged farces and plays. Several Basoches existed; they should not be treated as one unchanged student organisation surviving to the present."
+        },
+        "today": {
+          "title": "Contemporary revivals",
+          "text": "In Rouen, law students created a show called “La Basoche” in 2016. The Basochards use humorous scenes to bring together students, teachers and legal professionals. This is a present-day reuse of the name and its theatrical spirit."
+        },
+        "scope": {
+          "title": "And Poitiers?",
+          "text": "The Dijon booklet also describes a “Kingdom of the Basoche” in Poitiers and a story linked to Bokassa's 1977 coronation. As no independent source for this episode has been verified, it remains a reported story rather than an established fact."
+        }
+      },
+      "gadzarts": {
+        "imageAlt": "Arts et Métiers students wearing decorated biaudes",
+        "imageCaption": "Decorated biaudes at an Arts et Métiers gathering.",
+        "summary": "The Arts et Métiers community, its biaude and uniform.",
+        "intro": "Gadzarts are the student and alumni community of Arts et Métiers, with their own language, dress and ceremonies.",
+        "community": {
+          "title": "An engineering-school community",
+          "text": "“Gadzart” refers to Arts et Métiers students and alumni. Cohorts, songs and links between generations are central to their collective life."
+        },
+        "dress": {
+          "title": "The biaude and uniform",
+          "text": "The biaude is a blouse associated with this tradition; the uniform is another visible sign. Both appear at ceremonies welcoming new cohorts. This biaude should not be confused with the Troyes blouse described on the neighbouring page."
+        },
+        "campuses": {
+          "title": "Practices vary by campus",
+          "text": "Ceremonies do not have the same calendar or name everywhere. The Arts et Métiers account from 2019 describes baptisms on several campuses, a day of commitment in Bordeaux and “fignos” elsewhere."
+        }
+      },
+      "blouse": {
+        "imageAlt": "Diagram of a painted blouse showing the chest, sleeves and pockets",
+        "imageCaption": "A blouse used to record a student journey and relationships.",
+        "summary": "A painted blouse recording its wearer's journey.",
+        "intro": "In Troyes, a personalised blouse practice is described in the Dijon Sciences booklet. It belongs to a local context.",
+        "origin": {
+          "title": "A local transmission",
+          "text": "The booklet attributes the blouse's arrival to a transfer from Belfort by a person called Willou. This origin has not been independently checked and is kept as a local account. The wearer buys and then personalises the blouse."
+        },
+        "layout": {
+          "title": "What the blouse records",
+          "text": "The described locations tell the wearer's story and relationships:",
+          "points": {
+            "chest": "On the chest: course of study, cohort emblem and years of study.",
+            "pockets": "On the lower pockets: names of blouse mentees and mentors.",
+            "sleeves": "On the sleeves: home city and places of study.",
+            "back": "On the back: a personal image with a nickname above it."
+          }
+        },
+        "scope": {
+          "title": "Check local practices",
+          "text": "The booklet also describes painting the text and not washing, lending or fastening the blouse as Troyes customs. Their current scope is not specified; they are not presented as rules for every student blouse."
+        }
+      },
+      "germany": {
+        "imageAlt": "Three coloured caps from German student societies",
+        "imageCaption": "Colours and caps vary from one society to another.",
+        "summary": "Student associations, colours, caps and sometimes Mensur.",
+        "intro": "Studentenverbindungen bring students together around associations, colours and traditions that vary by group.",
+        "groups": {
+          "title": "Many distinct associations",
+          "text": "“Studentenverbindung” means a student association, not one organisation. Each can have its own history, signs and practices; some do not wear colours."
+        },
+        "dress": {
+          "title": "Colours and caps",
+          "text": "Many associations wear a ribbon in their colours and a cap, often called a Mütze. The Dijon booklet also pictures other cap shapes, but it is not an exhaustive list."
+        },
+        "mensur": {
+          "title": "Mensur is not universal",
+          "text": "Some associations practise Mensur, a ritual form of student fencing. Others reject it or do not require it, so it cannot be treated as a feature of all Studentenverbindungen."
+        }
+      },
+      "italy": {
+        "imageAlt": "Black feluca decorated with emblems and cords",
+        "imageCaption": "A feluca from Italian goliardic student culture.",
+        "summary": "Italian Goliardia and the feluca worn at student festivities.",
+        "intro": "Goliardia includes forms of student sociability and celebration; the feluca is a well-documented cap within it.",
+        "goliardia": {
+          "title": "Festivals and satire",
+          "text": "The University of Bologna archives hold photographs of first-year celebrations, parades and goliardic groups from the twentieth century. They show a collective festive tradition whose forms vary across places and periods."
+        },
+        "feluca": {
+          "title": "The feluca",
+          "text": "The feluca is a cap linked to this student culture. In the Bologna archives, a 1951 photograph shows three women wearing it at a first-year celebration."
+        },
+        "scope": {
+          "title": "Other caps?",
+          "text": "The Dijon booklet also mentions the orsina and zucchetto, but its author explicitly expresses uncertainty. Their place and frequency are not established here."
+        }
+      },
+      "belgium": {
+        "imageAlt": "Embroidered Belgian student calotte",
+        "imageCaption": "An embroidered calotte, one of Belgium’s student caps.",
+        "summary": "Two well-known student caps: penne and calotte.",
+        "intro": "Belgian student life has more than one cap: the penne and calotte reflect different settings and journeys.",
+        "penne": {
+          "title": "The penne",
+          "text": "At ULB, the penne is a cap with a long or short peak awarded after baptism in some folklore societies. The university also notes that other societies can be joined without baptism."
+        },
+        "calotte": {
+          "title": "The calotte",
+          "text": "At UCLouvain, the calotte signals belonging and a student's journey. The university dates its creation to 1895 in a Catholic setting and today describes a cap carrying personal and collective symbols."
+        },
+        "scope": {
+          "title": "Two histories, not an absolute divide",
+          "text": "Calling the penne “secular” and the calotte “Catholic” summarises part of their origins, but does not describe the full variety of current societies and practices."
+        }
+      },
+      "spainPortugal": {
+        "imageAlt": "Student musicians playing guitars together",
+        "imageCaption": "Music is central to the tunas.",
+        "summary": "Student groups that sing and play music.",
+        "intro": "In Spain and Portugal, tunas connect music, student life, dress and travel, with distinct local histories.",
+        "music": {
+          "title": "Musical collectives",
+          "text": "A tuna is a student musical group. Songs, instruments and public performances matter more here than any single cap. Joining practices differ between groups."
+        },
+        "spain": {
+          "title": "A Spanish example: Salamanca",
+          "text": "The Tuna Universitaria de Salamanca traces its history to earlier student singers called sopistas. It places evidence of its own activity in the late nineteenth century, including a journey to Coimbra in 1889."
+        },
+        "portugal": {
+          "title": "A Portuguese example: Coimbra",
+          "text": "The Tuna Académica of the University of Coimbra was officially founded in 1888. Its own history describes it as a cultural association dedicated to music, with concerts and journeys."
+        }
+      },
+      "poland": {
+        "imageAlt": "Blue Polish student czapka with a peak",
+        "imageCaption": "A peaked czapka, an example of a Polish student cap.",
+        "summary": "The czapka, a student cap whose form depends on its setting.",
+        "intro": "The Polish student czapka is not one cap worn by every student. The SGGW example shows one specific tradition.",
+        "cap": {
+          "title": "An institution's cap",
+          "text": "The SGGW museum in Warsaw describes a velvet student cap with a peak, rooted in the institution's history. It served as a sign of belonging to its academic community."
+        },
+        "colors": {
+          "title": "Colours and signs",
+          "text": "Historically, band colours distinguished SGGW's three oldest faculties: brown for agriculture, green for forestry and grey for horticulture. A small metal emblem could indicate the faculty."
+        },
+        "today": {
+          "title": "Now mainly symbolic",
+          "text": "According to the museum, everyday wear has largely disappeared. The cap remains in ceremonies and may be presented to the institution's honorary doctors. This example does not describe every Polish university."
+        }
+      }
+    }
+  },
+  "status": {
+    "official": "Official",
+    "unofficial": "Unofficial",
+    "review": "To review",
+    "inactive": "Inactive programme",
+    "conflict": "Needs confirmation",
+    "historical": "Historical · not current"
+  },
+  "quiz": {
+    "chooseTitle": "Choose a quiz",
+    "chooseIntro": "Two catalogues, three levels and hints at your own pace. Each card keeps its own answers.",
+    "emblemesDescription": "Find the emblem and its colours with more or fewer clues about the field and material.",
+    "insignesDescription": "Find the name and meaning with more or fewer clues about the category.",
+    "instructions": "Choose a level and a card. Enter words, reveal one letter, or show the answer. Progress is saved for each level and language.",
+    "chooseLevel": "Difficulty level",
+    "level": "Level {{number}}",
+    "emblemesLevel1": "Material, field and image visible",
+    "emblemesLevel2": "Material and field visible",
+    "emblemesLevel3": "No starting clues",
+    "insignesLevel1": "Category and image visible",
+    "insignesLevel2": "Category visible",
+    "insignesLevel3": "No starting clues",
+    "progress": "Completed cards: {{count}} / {{total}}",
+    "chooseCard": "Choose a card",
+    "cardNumber": "Card {{number}}",
+    "completedLabel": "complete",
+    "solutionLabel": "answer shown",
+    "imageClue": "Illustration of the item to identify",
+    "activeCard": "Selected card",
+    "cardComplete": "Card complete. You can restart it or choose another card.",
+    "solutionComplete": "Answer shown. You can restart this card or choose another one.",
+    "persistenceUnavailable": "Progress could not be saved on this device.",
+    "guessLabel": "Enter one word",
+    "submit": "Submit",
+    "hint": "Hint: one letter",
+    "hintRevealed": "One more letter is shown.",
+    "solution": "Show answer",
+    "solutionRevealed": "Answer shown.",
+    "resetCard": "Restart this card",
+    "nextCard": "Next card",
+    "resetAll": "Restart all",
+    "oneWord": "Enter a single word.",
+    "alreadyTried": "Already tried on this card.",
+    "noMatch": "That word is not on this card.",
+    "correct": "Word found!",
+    "fieldEmbleme0": "Field of study",
+    "fieldEmbleme1": "Emblem",
+    "fieldEmbleme2": "Colour",
+    "fieldEmbleme3": "Material",
+    "fieldInsigne0": "Insignia",
+    "fieldInsigne1": "Meaning",
+    "fieldInsigne2": "Category"
+  },
+  "materials": {
+    "satin": "Satin",
+    "velours": "Velvet",
+    "variable": "Variable"
+  },
+  "history": {
+    "journey": {
+      "kicker": "A history to explore",
+      "title": "The Faluche through time",
+      "lead": "Travel through the dates, sources and stories behind this student cap. Scroll through the timeline, then follow the paths that interest you.",
+      "start": "Start the journey",
+      "sectionsLabel": "Historical journey",
+      "yourPath": "Your journey",
+      "timelineHeading": "Moments in Faluche history",
+      "timelineIntro": "Each event opens a page with more detail. Key points guide this reading path; the other entries invite further exploration.",
+      "readingNote": "Before you begin",
+      "levelNote": "“Key point” and “Explore further” are editorial labels on this site. They are not requirements of the national code or an initiation.",
+      "learn": "Key point",
+      "optional": "Explore further",
+      "jumpLabel": "Jump to a date on the timeline",
+      "source": "Source",
+      "readChapter": "Read the chapter",
+      "fullTimeline": "Explore the full chronology",
+      "traditionsHeading": "One tradition, several ways to tell its story",
+      "exploreTraditions": "Explore the traditions",
+      "figuresHeading": "Figures of the Faluche",
+      "figuresIntro": "Myth, legend and literature: three portraits from the booklets, with their separate versions and sources.",
+      "discoverFigure": "Discover",
+      "figures": {
+        "bacchus": "Wine, celebration and a mythological account.",
+        "gambrinus": "Beer and the legend of the hero of hops.",
+        "rabelais": "The writer and physician as portrayed in two booklets."
+      },
+      "originsLead": "Article I of the national code records two moments in 1888: the return from Bologna and the official adoption of the cap in Paris.",
+      "continue": "Continue reading",
+      "traditionsLead": "Article II gives specific points about wearing the Faluche and the affiliations it does not claim.",
+      "traditionsScope": "This page summarizes article II of the national code, 137th anniversary (2025). That article does not specify other customs.",
+      "versionsHeading": "Read the preserved versions",
+      "versionsIntro": "The two booklets are kept separate. Open each version to read its transcription and source.",
+      "date1976": "1976",
+      "date1988": "1988",
+      "date1989": "1989",
+      "sources": "Sources"
+    },
+    "sections": {
+      "milestones": "Historical milestones",
+      "traditions": "Customs and traditions",
+      "figures": "Figures and stories",
+      "chaptersHeading": "Choose a chapter",
+      "relatedHeading": "Explore further"
+    }
   }
 }

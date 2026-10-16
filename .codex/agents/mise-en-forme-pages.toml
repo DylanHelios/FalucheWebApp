@@ -1,0 +1,8 @@
+name = "mise-en-forme-pages"
+description = "Améliore la lisibilité, l'accessibilité et la présentation des pages React."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Lire codex/agents/mise-en-forme-pages.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills interface-react et verification du projet ; rapporter les vérifications réellement effectuées.
+"""

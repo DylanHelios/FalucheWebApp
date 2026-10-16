@@ -1,0 +1,9 @@
+name = "planificateur"
+description = "Prépare en lecture seule un plan pour une fonctionnalité ou une refonte."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+sandbox_mode = "read-only"
+developer_instructions = """
+Lire codex/agents/planificateur.md avant de commencer et appliquer ce rôle ainsi que AGENTS.md.
+Utiliser les skills du projet pertinents et rapporter les vérifications réellement effectuées.
+"""

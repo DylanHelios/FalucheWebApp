@@ -1,0 +1,3 @@
+agent_type = "subagent"
+display_name = "Mise en forme des pages"
+description = "Soigne la présentation du site ; lire codex/agents/mise-en-forme-pages.md."
