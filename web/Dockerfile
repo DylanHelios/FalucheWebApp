@@ -1,14 +1,14 @@
 FROM node:20-bullseye-slim
-
 WORKDIR /app
+ENV npm_config_platform=linux
+ENV npm_config_arch=arm64
 
-# Install deps
-COPY package.json package-lock.json* ./
+COPY package.json ./
 RUN npm install --legacy-peer-deps
 
-# Copy source
 COPY . .
 
-EXPOSE 3000
+RUN npm run build
 
-CMD ["sh", "-c", "if [ ! -d node_modules ] || [ -z \"$(ls -A node_modules)\" ]; then npm install --legacy-peer-deps; fi && node node_modules/vite/bin/vite.js"]
+EXPOSE 3003
+CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "3003"]

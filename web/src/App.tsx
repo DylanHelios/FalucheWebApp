@@ -34,7 +34,7 @@ export default function App() {
   return (
     <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
       <SidebarProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/proxy.php/quizz">
           <Routes>
             <Route element={<Layout />}>
               <Route path="/" element={<Home />} />
