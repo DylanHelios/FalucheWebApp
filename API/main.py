@@ -11,6 +11,7 @@ app = FastAPI(title="API Faluche")
 _default_cors_origins = (
     "http://127.0.0.1:3000,http://localhost:3000,"
     "http://127.0.0.1:3001,http://localhost:3001,"
+    "http://127.0.0.1:3003,http://localhost:3003,"
     "http://127.0.0.1:4173,http://localhost:4173"
 )
 cors_origins = [

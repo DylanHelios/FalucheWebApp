@@ -55,7 +55,7 @@ export default function HistoryOverviewPage() {
     <section id="frise" className="history-chronology" aria-labelledby="history-frise-title">
       <div className="history-section-heading"><p className="eyebrow">01 / {t("history.journey.sectionsLabel")}</p><h2 id="history-frise-title">{t("history.journey.timelineHeading")}</h2><p>{t("history.journey.timelineIntro")}</p></div>
       <HistoryTimeline items={journeyItems} journey />
-      <p className="history-afterword"><Link className="history-text-link" to="/histoire/evolution">{t("history.journey.fullTimeline")} <span aria-hidden="true">↗</span></Link></p>
+      <p className="history-afterword"><Link className="history-text-link" to="/histoire/evolution#chronologie-dijon">{t("history.journey.fullTimeline")} <span aria-hidden="true">↗</span></Link></p>
     </section>
     <section id="traditions" className="history-feature" aria-labelledby="history-traditions-title">
       <p className="eyebrow">02 / {t("history.journey.sectionsLabel")}</p>

@@ -1,3 +1,7 @@
+# Deux modes pour le front, choisis par COMPOSE_PROFILES dans .env :
+#   dev  (défaut, poste local) : serveur Vite avec rechargement à chaud
+#   prod (serveur)             : build Node + `vite preview`
+# Neo4j, db-seed et fastapi sont communs aux deux modes.
 services:
   neo4j:
     image: ${NEO4J_IMAGE:-neo4j:latest}
@@ -16,19 +20,34 @@ services:
       - neo4j_logs:/logs
       - neo4j_import:/import
       - neo4j_plugins:/plugins
+    healthcheck:
+      test: ["CMD-SHELL", "wget -O /dev/null -q http://localhost:7474 || curl -sf -o /dev/null http://localhost:7474 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
     networks:
       - app_network
 
-  seed:
+  # Importe automatiquement les données du site (catalogue d'insignes/emblèmes et
+  # règles de Dijon, depuis Database/seed/*.json) dans Neo4j au premier lancement.
+  # Idempotent : il s'arrête sans rien faire si la base est déjà à jour
+  # (sauf FORCE_REIMPORT=true dans .env).
+  db-seed:
     build:
       context: ./Database
       dockerfile: Dockerfile
+    container_name: db-seed
+    restart: "no"
     environment:
       - NEO4J_URI=bolt://neo4j:7687
       - NEO4J_USER=${NEO4J_USER_DB:-neo4j}
       - NEO4J_PASSWORD=${NEO4J_PWD_DB:-password}
+      - FORCE_REIMPORT=${FORCE_REIMPORT:-false}
+      - IMPORT_LEGACY_GRAPH=${IMPORT_LEGACY_GRAPH:-false}
     depends_on:
-      - neo4j
+      neo4j:
+        condition: service_healthy
     networks:
       - app_network
 
@@ -39,15 +58,18 @@ services:
     container_name: fastapi
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${FASTAPI_PORT:-8000}:8000"
+      - "${BIND_ADDRESS:-127.0.0.1}:${FASTAPI_PORT:-8082}:${FASTAPI_PORT:-8082}"
     depends_on:
-      seed:
+      neo4j:
+        condition: service_healthy
+      db-seed:
         condition: service_completed_successfully
     volumes:
       - ./API:/app
       - ./Database/images:/data/images:ro
     environment:
       - PYTHONPATH=/app
+      - FASTAPI_PORT=${FASTAPI_PORT:-8082}
       - NEO4J_URI=bolt://neo4j:7687
       - NEO4J_USER=${NEO4J_USER_DB:-neo4j}
       - NEO4J_PASSWORD=${NEO4J_PWD_DB:-password}
@@ -55,17 +77,44 @@ services:
     networks:
       - app_network
 
+  # Mode dev : serveur Vite, sources montées. Toujours limité à 127.0.0.1.
   web:
+    profiles: ["dev"]
     build:
       context: .
       dockerfile: web/Dockerfile
+      target: dev
     container_name: web
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${FRONTEND_PORT:-3000}:3000"
+      - "127.0.0.1:${FRONTEND_PORT:-3003}:${FRONTEND_PORT:-3003}"
+    environment:
+      - FRONTEND_PORT=${FRONTEND_PORT:-3003}
     volumes:
       - ./web:/app/web
       - web_node_modules:/app/web/node_modules
+    networks:
+      - app_network
+
+  # Mode prod : build statique servi par `vite preview` (BIND_ADDRESS=0.0.0.0 pour
+  # l'exposer au proxy du serveur).
+  web-prod:
+    profiles: ["prod"]
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+      target: prod
+    container_name: web
+    restart: unless-stopped
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${FRONTEND_PORT:-3003}:${FRONTEND_PORT:-3003}"
+    environment:
+      - FRONTEND_PORT=${FRONTEND_PORT:-3003}
+      - FALUCHE_ALLOWED_HOSTS=${FALUCHE_ALLOWED_HOSTS:-}
+    depends_on:
+      - fastapi
+    networks:
+      - app_network
 
 volumes:
   neo4j_data:
