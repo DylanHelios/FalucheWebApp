@@ -14,23 +14,26 @@ cp .env.exemple .env   # puis ajuster les valeurs si besoin
 docker compose up -d --build
 ```
 
-Ça démarre 4 services :
+Ça démarre 4 services (ports inchangés : web 3003, API 8082, Neo4j 7474/7687 en local) :
 - `neo4j` : la base de données graphe
-- `db-seed` : **importe automatiquement** toutes les données (Faluche, Insignes,
-  Rubans, Emblèmes, etc.) dans Neo4j dès que celui-ci est prêt (healthcheck),
-  puis s'arrête (exit 0). Plus besoin de lancer le notebook `Neo4J.ipynb` à la
-  main : c'est fait tout seul à la création du conteneur.
-  Cet import est **idempotent** : si la base contient déjà des données, il ne
-  fait rien. Pour forcer un hard reset + réimport complet, mettre
-  `FORCE_REIMPORT=true` dans `.env` puis relancer
-  `docker compose up -d --build db-seed`.
-- `fastapi` : l'API, qui attend que `db-seed` ait terminé avant de démarrer
-- `web` : le frontend
+- `db-seed` : **importe automatiquement** au premier lancement les données du site
+  (`Database/seed/catalog.json` -> `CatalogueItem`, `Database/seed/dijon.json` -> `LocalRule`)
+  dans Neo4j dès que celui-ci est prêt, puis s'arrête (exit 0). L'import est
+  **idempotent** : si la base est déjà à jour, il ne fait rien ; si les JSON ont
+  changé (git pull + rebuild), il se rejoue tout seul sans toucher aux nœuds
+  historiques. `FORCE_REIMPORT=true` dans `.env` force le réimport, puis
+  `docker compose up -d --build db-seed`. `IMPORT_LEGACY_GRAPH=true` importe en
+  plus le graphe historique du notebook (`import_data.py`, inutile pour l'API ;
+  avec `FORCE_REIMPORT=true` il réinitialise toute la base).
+- `fastapi` : l'API, qui attend la fin de `db-seed` avant de démarrer ; les images
+  sont servies depuis `Database/images` (monté en lecture seule)
+- `web` : le frontend, construit depuis la racine du dépôt (il embarque les seeds
+  et les images au build)
 
-Le notebook `Database/Neo4J.ipynb` reste disponible pour le développement /
-l'exploration manuelle des données, mais le script utilisé réellement par
-Docker est `Database/import_data.py` (converti et rendu idempotent à partir
-du notebook).
+Si le volume `neo4j_data` existe déjà avec un autre mot de passe que `.env`,
+`db-seed` s'arrête avec un message explicite : `docker compose down -v` (efface
+les données Neo4j) puis relancer.
+
 Depuis `web/` :
 
 ```sh

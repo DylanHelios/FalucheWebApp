@@ -1,7 +1,7 @@
 import axios from "axios"
 
 function buildApiBaseUrl() {
-  const raw = import.meta.env.VITE_API_BASE_URL ?? "https://afreb.fr/proxy.php/quizz/api"
+  const raw = import.meta.env.VITE_API_BASE_URL ?? "https://api-quizz.afreb.fr"
   const normalized = raw.replace(/\/+$/, "")
 
   if (normalized.endsWith("/api")) {

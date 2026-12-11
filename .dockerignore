@@ -1,5 +1,13 @@
-.git
 web/node_modules
 web/dist
 web/.vite
+.git
 *.pdf
+*.ipynb
+API
+Database/TXT
+codex
+.claude
+.codex
+.vibe
+**/__pycache__

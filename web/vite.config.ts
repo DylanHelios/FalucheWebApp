@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react"
 import { defineConfig } from "vite"
 
 export default defineConfig({
-  //base: '/proxy.php/quizz/', // pour que les <script src="..."> générés dans le build pointent au bon endroit
+  base: '/', // pour que les <script src="..."> générés dans le build pointent au bon endroit
   /*server: {
     host: "127.0.0.1",
     port: 3000,
@@ -33,7 +33,7 @@ export default defineConfig({
   },
   preview: {
     host: '0.0.0.0',
-    allowedHosts      : ['.localhost', '.local', '.ngrok.io', 'afreb.fr'], // pour que le preview fonctionne sur ngrok
+    allowedHosts      : ['.localhost', '.local', '.ngrok.io', 'quizz.afreb.fr'], // pour que le preview fonctionne sur ngrok
     port: 3003, // le port de prod que ton proxy.php cible
   },
 })

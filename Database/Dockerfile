@@ -6,13 +6,14 @@ WORKDIR /import
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Données nécessaires à l'import (fichiers texte + images en base64)
+# Données et scripts d'import
+#  - seed/ + import_catalog.py + docker_seed.py : import utilisé par l'API (par défaut)
+#  - TXT/ + images/ + import_data.py : graphe historique, uniquement si IMPORT_LEGACY_GRAPH=true
+COPY seed/ ./seed/
 COPY TXT/ ./TXT/
 COPY images/ ./images/
-COPY import_data.py .
+COPY import_catalog.py import_data.py docker_seed.py ./
 
-# Ce conteneur ne fait qu'importer les données puis se termine (exit 0).
-# Il est lancé une seule fois au démarrage grâce à docker-compose
-# (depends_on: neo4j en state "healthy"), et il est idempotent : si les
-# données sont déjà présentes, il ne fait rien (sauf FORCE_REIMPORT=true).
-CMD ["python", "import_data.py"]
+# Ce conteneur importe les données au premier lancement puis se termine (exit 0).
+# Il est idempotent : si la base est déjà à jour, il ne fait rien (sauf FORCE_REIMPORT=true).
+CMD ["python", "-u", "docker_seed.py"]
