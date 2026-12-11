@@ -2,6 +2,29 @@
 
 Application React/TypeScript/Vite locale pour consulter le code national de la Faluche, les emblèmes, les insignes, les particularités de Dijon et les quiz. Le site lit directement les graines JSON et les images du dépôt. Il fonctionne sans contacter l'API ni Neo4j.
 
+### Commits
+
+Extension VS Code conseillée pour des commits conventionnels : https://marketplace.visualstudio.com/items?itemName=vivaxy.vscode-conventional-commits
+
+## Docker : local et serveur avec le même dépôt
+
+```bash
+cp .env.exemple .env   # puis ajuster si besoin
+docker compose up -d --build
+```
+
+Tout se règle dans `.env`, sans toucher aux fichiers versionnés :
+
+| Variable | Local (défaut) | Serveur |
+|---|---|---|
+| `COMPOSE_PROFILES` | `dev` (Vite, rechargement à chaud) | `prod` (build Node + `vite preview`) |
+| `BIND_ADDRESS` | `127.0.0.1` | `0.0.0.0` (pour le proxy) |
+| `FASTAPI_PORT` / `FRONTEND_PORT` | `8082` / `3003` | idem, modifiables |
+| `FALUCHE_ALLOWED_HOSTS` | vide | hôtes en plus de `quizz.afreb.fr`, `.ngrok.io`… |
+| `FORCE_REIMPORT` | `false` | `true` une fois pour forcer le réimport Neo4j |
+
+Le service `db-seed` importe `Database/seed/*.json` dans Neo4j au démarrage ; il est idempotent et se rejoue seul quand ces JSON changent. Le build `prod` exécute `tsc -b && vite build`.
+
 ## Démarrage
 
 ### Notamment avec l'extension suivante pour les commits : 

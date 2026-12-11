@@ -4,8 +4,10 @@ import { PageHeader, SourceBadge } from "@/components/catalogue"
 import { historyEventSources } from "@/data/national-history"
 import { historyResearchTimeline } from "@/data/history-research"
 import { transmissionHistory, transmissionHistorySource } from "@/data/transmission-history"
+import { dijonHistoryPoints, dijonHistoryPeriods, dijonHistorySource } from "@/data/dijon-history"
 import { HistoryTimeline, type HistoryTimelineItem } from "@/components/history-timeline"
 import transmissionPage20 from "@/assets/history/transmission-page20.jpg"
+import dijonPage46 from "@/assets/history/dijon-code-page46.jpg"
 
 export default function EvolutionPage() {
   const { t } = useTranslation()
@@ -28,6 +30,16 @@ export default function EvolutionPage() {
     source: transmissionHistorySource,
   }))
   const timelineItems = [...researchItems, ...transcriptionItems].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id))
+  const dijonItems = (points: typeof dijonHistoryPoints): HistoryTimelineItem[] => points.map((point) => ({
+    id: point.id,
+    year: point.year,
+    date: point.date,
+    title: t(`history.dijonChronology.points.${point.id}.title`),
+    text: t(`history.dijonChronology.points.${point.id}.text`),
+    source: dijonHistorySource,
+    ...(point.context ? { secondarySource: point.context } : {}),
+    ...(point.to ? { to: point.to } : {}),
+  }))
 
   return <div className="page-container article-page history-reading-page history-evolution-page">
     <PageHeader eyebrow={t("common.nationalCode")} title={t("nav.evolution")} intro={t("history.evolutionIntro")} />
@@ -38,6 +50,19 @@ export default function EvolutionPage() {
     </figure>
     <HistoryTimeline items={timelineItems} />
     <p className="small-note">{t("history.timeline.limit")}</p>
+    <section id="chronologie-dijon" className="article-section history-dijon-chronology" aria-labelledby="history-dijon-title">
+      <p className="eyebrow">{t("nav.history")} · Dijon</p>
+      <h2 id="history-dijon-title">{t("history.dijonChronology.heading")}</h2>
+      <p>{t("history.dijonChronology.intro")}</p>
+      <p className="small-note">{t("history.dijonChronology.sourceNote")}</p>
+      <figure className="article-figure article-figure-wide history-source-figure">
+        <a href={dijonPage46} target="_blank" rel="noreferrer"><img src={dijonPage46} alt={t("history.dijonChronology.imageAlt")} loading="lazy" decoding="async" /></a>
+        <figcaption>{t("history.dijonChronology.imageCaption")}</figcaption>
+      </figure>
+      <HistoryTimeline items={dijonItems(dijonHistoryPoints)} />
+      <div className="history-section-heading"><h2>{t("history.dijonChronology.periodsHeading")}</h2><p>{t("history.dijonChronology.periodsIntro")}</p></div>
+      <HistoryTimeline items={dijonItems(dijonHistoryPeriods)} />
+    </section>
     <section className="article-section" aria-labelledby="history-modifications-title">
       <h2 id="history-modifications-title">{t("history.timeline.modificationsHeading")}</h2>
       <p>{t("history.timeline.modificationsIntro")}</p>

@@ -12,4 +12,5 @@ COPY . .
 # Set PYTHONPATH to ensure the /app directory is searchable
 ENV PYTHONPATH=/app
 
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8082"]
+ENV FASTAPI_PORT=8082
+CMD ["sh", "-c", "uvicorn main:app --host 0.0.0.0 --port ${FASTAPI_PORT}"]
